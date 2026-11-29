@@ -1,35 +1,35 @@
 {
  "ligas": {
   "vpug": {
-   "intento": "2026-11-29T17:04:21+00:00",
+   "intento": "2026-11-29T18:00:46+00:00",
    "ok": "2026-11-29T12:01:26+00:00",
    "error": "https://vpug-liga-api.onrender.com/v1/tabla?temporadaId=7&divisionId=3 -> HTTP 503",
-   "fallos_seguidos": 6,
+   "fallos_seguidos": 7,
    "partidos": 19,
    "tablas": 1
   },
   "vpn": {
-   "intento": "2026-11-29T17:05:21+00:00",
-   "ok": "2026-11-29T17:05:56+00:00",
+   "intento": "2026-11-29T18:01:47+00:00",
+   "ok": "2026-11-29T18:02:25+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 179,
    "tablas": 1
   },
   "lva": {
-   "intento": "2026-11-29T17:05:56+00:00",
-   "ok": "2026-11-29T17:06:06+00:00",
+   "intento": "2026-11-29T18:02:25+00:00",
+   "ok": "2026-11-29T18:02:35+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 170,
    "tablas": 0
   }
  },
- "sync": "2026-11-29T17:06:09+00:00",
+ "sync": "2026-11-29T18:02:41+00:00",
  "fuentes": {
   "ea": {
-   "intento": "2026-11-29T17:06:06+00:00",
-   "ok": "2026-11-29T17:06:09+00:00",
+   "intento": "2026-11-29T18:02:35+00:00",
+   "ok": "2026-11-29T18:02:41+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 15
