@@ -5534,5 +5534,302 @@
     "nota": 6.55
    }
   }
+ },
+ "225268049870386": {
+  "id": "225268049870386",
+  "fecha_utc": "2026-12-01T01:57:54Z",
+  "gf": 2,
+  "gc": 1,
+  "goles_jugadores": [
+   2,
+   1
+  ],
+  "goles_recibidos": [
+   2,
+   1
+  ],
+  "minutos": 91,
+  "abandono": false,
+  "rival": {
+   "nombre": "Interior SAD",
+   "ea_id": "126665"
+  },
+  "jugadores": [
+   {
+    "alias": "VSP-Ch4cKaL",
+    "pos": "forward",
+    "goles": 1,
+    "asistencias": 1,
+    "tiros": 2,
+    "pases": 14,
+    "pases_int": 21,
+    "entradas": 2,
+    "entradas_int": 5,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 8.0,
+    "segundos": 5487,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "PipaMaidana",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 22,
+    "pases_int": 26,
+    "entradas": 0,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.3,
+    "segundos": 5487,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "joaquinporta",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 20,
+    "pases_int": 24,
+    "entradas": 2,
+    "entradas_int": 4,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.5,
+    "segundos": 5487,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "MateoAlvarezIACC",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 20,
+    "pases_int": 24,
+    "entradas": 0,
+    "entradas_int": 5,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.7,
+    "segundos": 5487,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Zk__godd",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 8,
+    "pases_int": 12,
+    "entradas": 1,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 8.2,
+    "segundos": 5487,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "xRagnar-_zZ",
+    "pos": "forward",
+    "goles": 1,
+    "asistencias": 0,
+    "tiros": 2,
+    "pases": 14,
+    "pases_int": 16,
+    "entradas": 0,
+    "entradas_int": 5,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.3,
+    "segundos": 5487,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "-D1rty-Arg",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 23,
+    "pases_int": 24,
+    "entradas": 0,
+    "entradas_int": 1,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.8,
+    "segundos": 5487,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Corona_ruso",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 7,
+    "pases_int": 11,
+    "entradas": 1,
+    "entradas_int": 6,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.7,
+    "segundos": 5487,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "MixaelYT",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 25,
+    "pases_int": 26,
+    "entradas": 1,
+    "entradas_int": 3,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.7,
+    "segundos": 5487,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "tiro_loko12",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 13,
+    "pases_int": 17,
+    "entradas": 0,
+    "entradas_int": 1,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.8,
+    "segundos": 5487,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "MichaelGB1981",
+    "pos": "goalkeeper",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 5,
+    "pases_int": 5,
+    "entradas": 0,
+    "entradas_int": 0,
+    "atajadas": 3,
+    "rojas": 0,
+    "mom": false,
+    "nota": 5.7,
+    "segundos": 5487,
+    "atajadas_tipo": {
+     "ubicacion": 2
+    },
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "equipo": {
+   "nosotros": {
+    "tiros": 4,
+    "pases": 171,
+    "pases_int": 206,
+    "entradas": 7,
+    "entradas_int": 34,
+    "atajadas": 3,
+    "nota": 7.15
+   },
+   "rival": {
+    "tiros": 7,
+    "pases": 100,
+    "pases_int": 132,
+    "entradas": 9,
+    "entradas_int": 22,
+    "atajadas": 0,
+    "nota": 6.81
+   }
+  }
  }
 }
