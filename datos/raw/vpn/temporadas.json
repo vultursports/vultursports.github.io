@@ -35,15 +35,15 @@
    "seasonLabel": "Temporada 11",
    "seasonNumber": 11,
    "seasonShort": "T11",
-   "spanLabel": "nov 2026",
+   "spanLabel": "nov 2026 – dic 2026",
    "year": "2026",
    "active": true,
    "champion": false,
    "finish": {
-    "position": 5,
+    "position": 7,
     "teamsCount": 42,
     "ofLabel": "de 42",
-    "detail": "29 pts"
+    "detail": "30 pts"
    },
    "division": 4,
    "divisionLabel": "División 4",
@@ -58,19 +58,19 @@
    "stats": [
     {
      "label": "PJ",
-     "value": "12"
+     "value": "13"
     },
     {
      "label": "G-E-P",
-     "value": "9-2-1"
+     "value": "9-3-1"
     },
     {
      "label": "Goles",
-     "value": "19:4"
+     "value": "20:5"
     },
     {
      "label": "PTS",
-     "value": "29"
+     "value": "30"
     }
    ],
    "form": [
@@ -85,9 +85,10 @@
     "W",
     "D",
     "D",
-    "W"
+    "W",
+    "D"
    ],
-   "formLabel": "12 partidos: 9 ganados, 2 empatados, 1 perdidos",
+   "formLabel": "13 partidos: 9 ganados, 3 empatados, 1 perdidos",
    "lastMatch": null,
    "squadLabel": "16 jugadores utilizados",
    "stars": [
