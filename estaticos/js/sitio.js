@@ -12,7 +12,7 @@ VS.nocheHoy = () => new Date(Date.now() - 9 * 36e5).toISOString().slice(0, 10);
 VS.diaHoy = () => new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10);
 
 // Próximo partido: cada tarjeta muestra la cuenta regresiva; cuando un partido empieza, su tarjeta dice
-// "En juego" hasta que empieza el siguiente de esa noche (o 30 minutos si es el último, data-fin)
+// "En juego" durante 30 minutos como máximo, o hasta que empieza el siguiente de esa noche (data-fin)
 // y después la página pasa sola al siguiente partido.
 // En las listas, un partido que ya empezó y no tiene resultado muestra "?" con "Ver detalles".
 VS.alCargar(() => {

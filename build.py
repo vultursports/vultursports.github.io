@@ -458,13 +458,13 @@ def main():
 
     for p in partidos:
         p["empezo"] = p["dt"] <= ahora
-    # La tarjeta principal muestra "En juego" hasta que empieza el siguiente partido de la misma
-    # noche; si es el último de la noche, durante 30 minutos. Después pasa sola al siguiente.
+    # La tarjeta principal muestra "En juego" durante 30 minutos como máximo, o hasta que empieza
+    # el siguiente partido de la misma noche si es antes. Después pasa sola al siguiente.
     EN_JUEGO = timedelta(minutes=30)
     orden = sorted(partidos, key=lambda p: p["dt"])
     for p, sig in zip(orden, orden[1:] + [None]):
         mismo_dia = sig is not None and sig["noche"] == p["noche"] and sig["dt"] > p["dt"]
-        p["fin_tarjeta"] = sig["dt"] if mismo_dia else p["dt"] + EN_JUEGO
+        p["fin_tarjeta"] = min(sig["dt"], p["dt"] + EN_JUEGO) if mismo_dia else p["dt"] + EN_JUEGO
     proximos = [p for p in partidos if p["resultado"] is None and p["fin_tarjeta"] > ahora]
     # W.O. que la liga ya cargó por adelantado (equipo dado de baja): no son resultados recientes
     # hasta que llegue su fecha, pero ya están definidos: en el calendario van en "Jugados", como "Por W.O.".
