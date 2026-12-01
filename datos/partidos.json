@@ -43260,6 +43260,50 @@
   "stats": []
  },
  {
+  "id": "lva-f70f5c14-06d0-4bc1-8127-2f454fd3f3ca",
+  "liga": "lva",
+  "competencia_id": "lva-b869d96a",
+  "competencia": "Gloria Eterna",
+  "jornada": "Fecha 1 (Gr. D)",
+  "fecha_utc": "2026-12-02T02:00:00Z",
+  "local": true,
+  "rival": {
+   "nombre": "MQ SAVIO FC",
+   "escudo": "https://i.ibb.co/MvZxVzx/1001517874.jpg"
+  },
+  "gf": null,
+  "gc": null,
+  "estado": "programado",
+  "url_origen": "https://ligavirtualargentina.com/fixture",
+  "temporada": {
+   "clave": "lva-b869d96a",
+   "nombre": "Gloria Eterna"
+  },
+  "stats": []
+ },
+ {
+  "id": "lva-4acfd193-7b2d-4d62-8229-1e7b2331fb02",
+  "liga": "lva",
+  "competencia_id": "lva-b869d96a",
+  "competencia": "Gloria Eterna",
+  "jornada": "Fecha 2 (Gr. D)",
+  "fecha_utc": "2026-12-02T02:30:00Z",
+  "local": false,
+  "rival": {
+   "nombre": "UNITED MITO FC",
+   "escudo": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png"
+  },
+  "gf": null,
+  "gc": null,
+  "estado": "programado",
+  "url_origen": "https://ligavirtualargentina.com/fixture",
+  "temporada": {
+   "clave": "lva-b869d96a",
+   "nombre": "Gloria Eterna"
+  },
+  "stats": []
+ },
+ {
   "id": "vpug-729",
   "liga": "vpug",
   "competencia_id": "vpug-7-3",
@@ -43366,6 +43410,50 @@
   "temporada": {
    "clave": "vpug-7-3",
    "nombre": "Tercera División 2026 T1"
+  },
+  "stats": []
+ },
+ {
+  "id": "lva-4ffe9ab6-9d4c-4e29-ad6f-4af4384d430c",
+  "liga": "lva",
+  "competencia_id": "lva-b869d96a",
+  "competencia": "Gloria Eterna",
+  "jornada": "Fecha 4 (Gr. D)",
+  "fecha_utc": "2026-12-04T02:00:00Z",
+  "local": true,
+  "rival": {
+   "nombre": "Los Andes FC",
+   "escudo": "https://i.ibb.co/KQ805Qf/Whats-App-Image-2026-05-15-at-00-12-08.jpg"
+  },
+  "gf": null,
+  "gc": null,
+  "estado": "programado",
+  "url_origen": "https://ligavirtualargentina.com/fixture",
+  "temporada": {
+   "clave": "lva-b869d96a",
+   "nombre": "Gloria Eterna"
+  },
+  "stats": []
+ },
+ {
+  "id": "lva-b3f08a1f-fe29-4aad-92d9-91e887d81077",
+  "liga": "lva",
+  "competencia_id": "lva-b869d96a",
+  "competencia": "Gloria Eterna",
+  "jornada": "Fecha 5 (Gr. D)",
+  "fecha_utc": "2026-12-04T02:30:00Z",
+  "local": false,
+  "rival": {
+   "nombre": "Celestiales",
+   "escudo": "https://i.ibb.co/SDV2KbHK/1001534294.png"
+  },
+  "gf": null,
+  "gc": null,
+  "estado": "programado",
+  "url_origen": "https://ligavirtualargentina.com/fixture",
+  "temporada": {
+   "clave": "lva-b869d96a",
+   "nombre": "Gloria Eterna"
   },
   "stats": []
  },

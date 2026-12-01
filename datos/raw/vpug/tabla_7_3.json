@@ -51,15 +51,15 @@
     "nombre": "InfinitX",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-904-1793284842685.webp"
    },
-   "pj": 11,
+   "pj": 12,
    "g": 10,
-   "e": 1,
+   "e": 2,
    "p": 0,
    "gf": 19,
    "gc": 2,
    "dg": 17,
    "descuento": 0,
-   "pts": 31,
+   "pts": 32,
    "zona": "ASCENSO"
   },
   {
@@ -69,15 +69,15 @@
     "nombre": "AllBoysCantera",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
    },
-   "pj": 13,
+   "pj": 14,
    "g": 9,
-   "e": 2,
+   "e": 3,
    "p": 2,
    "gf": 13,
    "gc": 2,
    "dg": 11,
    "descuento": 0,
-   "pts": 29,
+   "pts": 30,
    "zona": "REDUCIDO"
   },
   {
@@ -87,13 +87,13 @@
     "nombre": "ALMA CRIOLLA",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
    },
-   "pj": 13,
+   "pj": 14,
    "g": 8,
    "e": 3,
-   "p": 2,
+   "p": 3,
    "gf": 21,
-   "gc": 6,
-   "dg": 15,
+   "gc": 7,
+   "dg": 14,
    "descuento": 0,
    "pts": 27,
    "zona": "REDUCIDO"
@@ -105,19 +105,55 @@
     "nombre": "AtorrantesFC",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-660-1793146525424.webp"
    },
-   "pj": 13,
+   "pj": 14,
    "g": 8,
    "e": 3,
-   "p": 2,
+   "p": 3,
    "gf": 14,
-   "gc": 9,
-   "dg": 5,
+   "gc": 10,
+   "dg": 4,
    "descuento": 0,
    "pts": 27,
    "zona": "REDUCIDO"
   },
   {
    "posicion": 6,
+   "club": {
+    "id": 126,
+    "nombre": "Vidon Bar CBA",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
+   },
+   "pj": 13,
+   "g": 8,
+   "e": 2,
+   "p": 3,
+   "gf": 12,
+   "gc": 6,
+   "dg": 6,
+   "descuento": 0,
+   "pts": 26,
+   "zona": "REDUCIDO"
+  },
+  {
+   "posicion": 7,
+   "club": {
+    "id": 153,
+    "nombre": "NHP 20",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
+   },
+   "pj": 13,
+   "g": 7,
+   "e": 4,
+   "p": 2,
+   "gf": 17,
+   "gc": 7,
+   "dg": 10,
+   "descuento": 0,
+   "pts": 25,
+   "zona": "REDUCIDO"
+  },
+  {
+   "posicion": 8,
    "club": {
     "id": 116,
     "nombre": "Attlas eSports",
@@ -135,7 +171,7 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 7,
+   "posicion": 9,
    "club": {
     "id": 141,
     "nombre": "Vultur Sports",
@@ -153,25 +189,7 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 8,
-   "club": {
-    "id": 126,
-    "nombre": "Vidon Bar CBA",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
-   },
-   "pj": 12,
-   "g": 7,
-   "e": 2,
-   "p": 3,
-   "gf": 11,
-   "gc": 6,
-   "dg": 5,
-   "descuento": 0,
-   "pts": 23,
-   "zona": "REDUCIDO"
-  },
-  {
-   "posicion": 9,
+   "posicion": 10,
    "club": {
     "id": 155,
     "nombre": "La Blanca Fc",
@@ -189,7 +207,7 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 10,
+   "posicion": 11,
    "club": {
     "id": 139,
     "nombre": "Celestiales",
@@ -204,24 +222,6 @@
    "dg": -3,
    "descuento": 0,
    "pts": 23,
-   "zona": "REDUCIDO"
-  },
-  {
-   "posicion": 11,
-   "club": {
-    "id": 153,
-    "nombre": "NHP 20",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
-   },
-   "pj": 12,
-   "g": 6,
-   "e": 4,
-   "p": 2,
-   "gf": 16,
-   "gc": 7,
-   "dg": 9,
-   "descuento": 0,
-   "pts": 22,
    "zona": null
   },
   {

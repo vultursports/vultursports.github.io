@@ -301,12 +301,12 @@
     "allboyscantera": 3,
     "almacriolla": 4,
     "atorrantesfc": 5,
-    "attlasesports": 6,
-    "vultursports": 7,
-    "vidonbarcba": 8,
-    "lablancafc": 9,
-    "celestiales": 10,
-    "nhp20": 11,
+    "vidonbarcba": 6,
+    "nhp20": 7,
+    "attlasesports": 8,
+    "vultursports": 9,
+    "lablancafc": 10,
+    "celestiales": 11,
     "almirantebrown": 12,
     "interiorsad": 13,
     "jovatosjuniors": 14,
@@ -933,6 +933,18 @@
     "estudiantesriocuarto": 21
    },
    "pj_max": 15
+  }
+ },
+ "lva-b869d96a": {
+  "2026-12-01": {
+   "pos": {
+    "celestiales": 1,
+    "mqsaviofc": 2,
+    "vultursports": 3,
+    "unitedmitofc": 4,
+    "losandesfc": 5
+   },
+   "pj_max": 0
   }
  }
 }
