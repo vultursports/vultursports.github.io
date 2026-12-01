@@ -831,6 +831,32 @@
     "estudiantesriocuarto": 21
    },
    "pj_max": 12
+  },
+  "2026-11-30": {
+   "pos": {
+    "arabiateam": 1,
+    "csydlamochila": 2,
+    "dreamteamuy": 3,
+    "vultursports": 4,
+    "flandria": 5,
+    "villadie": 6,
+    "dardoneta": 7,
+    "almagroesports": 8,
+    "realenvido": 9,
+    "allboyscantera": 10,
+    "villasancarlos": 11,
+    "vidonbaresportscba": 12,
+    "caeu": 13,
+    "almirantebrownesport": 14,
+    "torquecity": 15,
+    "complicadossa": 16,
+    "interregional": 17,
+    "espanyolbarcelonafc": 18,
+    "huracanesports": 19,
+    "pocofutbolfc": 20,
+    "estudiantesriocuarto": 21
+   },
+   "pj_max": 15
   }
  }
 }
