@@ -4583,7 +4583,8 @@
   "my_vpn.leave_locked_virtual": "Plantilla del draft",
   "report.images_upload_failed": "No se pudieron subir las capturas, así que el reporte no se guardó. Quítalas o inténtalo de nuevo.",
   "report.images_preparing": "Preparando capturas…",
-  "premium.user_has_active_subscription": "Ya tienes una suscripción a VPN Premium. Puedes verla, o cancelarla, en Ajustes."
+  "premium.user_has_active_subscription": "Ya tienes una suscripción a VPN Premium. Puedes verla, o cancelarla, en Ajustes.",
+  "infraction.team_folded": "Baja de equipo"
  },
  "league": {
   "url": "liga-argentina-4ta-division",
@@ -6880,8 +6881,7 @@
      }
     }
    },
-   "pos": 1,
-   "prevPos": 1
+   "pos": 1
   },
   {
    "team": {
@@ -8954,8 +8954,7 @@
      }
     }
    },
-   "pos": 2,
-   "prevPos": 2
+   "pos": 2
   },
   {
    "team": {
@@ -11028,8 +11027,7 @@
      }
     }
    },
-   "pos": 3,
-   "prevPos": 4
+   "pos": 3
   },
   {
    "team": {
@@ -13102,8 +13100,7 @@
      }
     }
    },
-   "pos": 4,
-   "prevPos": 3
+   "pos": 4
   },
   {
    "team": {
@@ -15176,8 +15173,7 @@
      }
     }
    },
-   "pos": 5,
-   "prevPos": 7
+   "pos": 5
   },
   {
    "team": {
@@ -17250,8 +17246,7 @@
      }
     }
    },
-   "pos": 6,
-   "prevPos": 8
+   "pos": 6
   },
   {
    "team": {
@@ -19324,8 +19319,7 @@
      }
     }
    },
-   "pos": 7,
-   "prevPos": 5
+   "pos": 7
   },
   {
    "team": {
@@ -21398,8 +21392,7 @@
      }
     }
    },
-   "pos": 8,
-   "prevPos": 11
+   "pos": 8
   },
   {
    "team": {
@@ -23472,8 +23465,7 @@
      }
     }
    },
-   "pos": 9,
-   "prevPos": 6
+   "pos": 9
   },
   {
    "team": {
@@ -25546,8 +25538,7 @@
      }
     }
    },
-   "pos": 10,
-   "prevPos": 9
+   "pos": 10
   },
   {
    "team": {
@@ -27620,8 +27611,7 @@
      }
     }
    },
-   "pos": 11,
-   "prevPos": 10
+   "pos": 11
   },
   {
    "team": {
@@ -29694,8 +29684,7 @@
      }
     }
    },
-   "pos": 12,
-   "prevPos": 12
+   "pos": 12
   },
   {
    "team": {
@@ -31768,8 +31757,7 @@
      }
     }
    },
-   "pos": 13,
-   "prevPos": 15
+   "pos": 13
   },
   {
    "team": {
@@ -33842,8 +33830,7 @@
      }
     }
    },
-   "pos": 14,
-   "prevPos": 16
+   "pos": 14
   },
   {
    "team": {
@@ -35916,8 +35903,7 @@
      }
     }
    },
-   "pos": 15,
-   "prevPos": 13
+   "pos": 15
   },
   {
    "team": {
@@ -37990,8 +37976,7 @@
      }
     }
    },
-   "pos": 16,
-   "prevPos": 14
+   "pos": 16
   },
   {
    "team": {
@@ -40064,8 +40049,7 @@
      }
     }
    },
-   "pos": 17,
-   "prevPos": 20
+   "pos": 17
   },
   {
    "team": {
@@ -42138,8 +42122,7 @@
      }
     }
    },
-   "pos": 18,
-   "prevPos": 18
+   "pos": 18
   },
   {
    "team": {
@@ -44212,8 +44195,7 @@
      }
     }
    },
-   "pos": 19,
-   "prevPos": 17
+   "pos": 19
   },
   {
    "team": {
@@ -46286,8 +46268,7 @@
      }
     }
    },
-   "pos": 20,
-   "prevPos": 19
+   "pos": 20
   },
   {
    "team": {
@@ -48360,8 +48341,7 @@
      }
     }
    },
-   "pos": 21,
-   "prevPos": 23
+   "pos": 21
   },
   {
    "team": {
@@ -50434,8 +50414,7 @@
      }
     }
    },
-   "pos": 22,
-   "prevPos": 25
+   "pos": 22
   },
   {
    "team": {
@@ -52508,8 +52487,7 @@
      }
     }
    },
-   "pos": 23,
-   "prevPos": 21
+   "pos": 23
   },
   {
    "team": {
@@ -54582,8 +54560,7 @@
      }
     }
    },
-   "pos": 24,
-   "prevPos": 26
+   "pos": 24
   },
   {
    "team": {
@@ -56656,8 +56633,7 @@
      }
     }
    },
-   "pos": 25,
-   "prevPos": 22
+   "pos": 25
   },
   {
    "team": {
@@ -58730,8 +58706,7 @@
      }
     }
    },
-   "pos": 26,
-   "prevPos": 24
+   "pos": 26
   },
   {
    "team": {
@@ -60804,8 +60779,7 @@
      }
     }
    },
-   "pos": 27,
-   "prevPos": 27
+   "pos": 27
   },
   {
    "team": {
@@ -62878,8 +62852,7 @@
      }
     }
    },
-   "pos": 28,
-   "prevPos": 28
+   "pos": 28
   },
   {
    "team": {
@@ -64952,8 +64925,7 @@
      }
     }
    },
-   "pos": 29,
-   "prevPos": 33
+   "pos": 29
   },
   {
    "team": {
@@ -67026,8 +66998,7 @@
      }
     }
    },
-   "pos": 30,
-   "prevPos": 30
+   "pos": 30
   },
   {
    "team": {
@@ -69100,8 +69071,7 @@
      }
     }
    },
-   "pos": 31,
-   "prevPos": 31
+   "pos": 31
   },
   {
    "team": {
@@ -71174,8 +71144,7 @@
      }
     }
    },
-   "pos": 32,
-   "prevPos": 29
+   "pos": 32
   },
   {
    "team": {
@@ -73248,8 +73217,7 @@
      }
     }
    },
-   "pos": 33,
-   "prevPos": 32
+   "pos": 33
   },
   {
    "team": {
@@ -75322,8 +75290,7 @@
      }
     }
    },
-   "pos": 34,
-   "prevPos": 34
+   "pos": 34
   },
   {
    "team": {
@@ -77396,8 +77363,7 @@
      }
     }
    },
-   "pos": 35,
-   "prevPos": 35
+   "pos": 35
   },
   {
    "team": {
@@ -79470,8 +79436,7 @@
      }
     }
    },
-   "pos": 36,
-   "prevPos": 36
+   "pos": 36
   },
   {
    "team": {
@@ -81544,8 +81509,7 @@
      }
     }
    },
-   "pos": 37,
-   "prevPos": 37
+   "pos": 37
   },
   {
    "team": {
@@ -83618,8 +83582,7 @@
      }
     }
    },
-   "pos": 38,
-   "prevPos": 38
+   "pos": 38
   },
   {
    "team": {
@@ -85692,8 +85655,7 @@
      }
     }
    },
-   "pos": 39,
-   "prevPos": 39
+   "pos": 39
   },
   {
    "team": {
@@ -87766,8 +87728,7 @@
      }
     }
    },
-   "pos": 40,
-   "prevPos": 40
+   "pos": 40
   },
   {
    "team": {
@@ -89840,8 +89801,7 @@
      }
     }
    },
-   "pos": 41,
-   "prevPos": 41
+   "pos": 41
   },
   {
    "team": {
@@ -91914,13 +91874,12 @@
      }
     }
    },
-   "pos": 42,
-   "prevPos": 42
+   "pos": 42
   }
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1796151683104,
+ "now": 1796155262085,
  "language": "es",
  "groups": [
   {

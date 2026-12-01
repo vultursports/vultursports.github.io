@@ -22,7 +22,7 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-904-1793284842685.webp"
    },
    "valor": 8,
-   "partidos": 8
+   "partidos": 9
   },
   {
    "id": 793,
@@ -90,7 +90,7 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-904-1793284842685.webp"
    },
    "valor": 9,
-   "partidos": 9
+   "partidos": 10
   },
   {
    "id": 1841,
