@@ -15,6 +15,22 @@
   "filas": [
    {
     "pos": 1,
+    "equipo": "InfinitX",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-904-1793284842685.webp",
+    "pj": 13,
+    "g": 11,
+    "e": 2,
+    "p": 0,
+    "gf": 20,
+    "gc": 2,
+    "dg": 18,
+    "pts": 35,
+    "zona": "ascenso",
+    "es_vultur": false,
+    "mov": 0
+   },
+   {
+    "pos": 2,
     "equipo": "Pueblo Manya",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-168-1793990713827.webp",
     "pj": 12,
@@ -27,23 +43,7 @@
     "pts": 32,
     "zona": "ascenso",
     "es_vultur": false,
-    "mov": 1
-   },
-   {
-    "pos": 2,
-    "equipo": "InfinitX",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-904-1793284842685.webp",
-    "pj": 12,
-    "g": 10,
-    "e": 2,
-    "p": 0,
-    "gf": 19,
-    "gc": 2,
-    "dg": 17,
-    "pts": 32,
-    "zona": "ascenso",
-    "es_vultur": false,
-    "mov": -1
+    "mov": 0
    },
    {
     "pos": 3,
@@ -63,6 +63,22 @@
    },
    {
     "pos": 4,
+    "equipo": "Attlas eSports",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp",
+    "pj": 13,
+    "g": 9,
+    "e": 1,
+    "p": 3,
+    "gf": 15,
+    "gc": 7,
+    "dg": 8,
+    "pts": 28,
+    "zona": "reducido",
+    "es_vultur": false,
+    "mov": 4
+   },
+   {
+    "pos": 5,
     "equipo": "ALMA CRIOLLA",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp",
     "pj": 14,
@@ -75,10 +91,10 @@
     "pts": 27,
     "zona": "reducido",
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
-    "pos": 5,
+    "pos": 6,
     "equipo": "AtorrantesFC",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-660-1793146525424.webp",
     "pj": 14,
@@ -91,10 +107,10 @@
     "pts": 27,
     "zona": "reducido",
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
-    "pos": 6,
+    "pos": 7,
     "equipo": "Vidon Bar CBA",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp",
     "pj": 13,
@@ -107,10 +123,10 @@
     "pts": 26,
     "zona": "reducido",
     "es_vultur": false,
-    "mov": 1
+    "mov": 0
    },
    {
-    "pos": 7,
+    "pos": 8,
     "equipo": "NHP 20",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp",
     "pj": 13,
@@ -123,23 +139,7 @@
     "pts": 25,
     "zona": "reducido",
     "es_vultur": false,
-    "mov": 2
-   },
-   {
-    "pos": 8,
-    "equipo": "Attlas eSports",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp",
-    "pj": 12,
-    "g": 8,
-    "e": 1,
-    "p": 3,
-    "gf": 14,
-    "gc": 7,
-    "dg": 7,
-    "pts": 25,
-    "zona": "reducido",
-    "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 9,
@@ -255,22 +255,6 @@
    },
    {
     "pos": 16,
-    "equipo": "LMJ eSports",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-150-1793806728684.webp",
-    "pj": 11,
-    "g": 3,
-    "e": 3,
-    "p": 5,
-    "gf": 9,
-    "gc": 13,
-    "dg": -4,
-    "pts": 12,
-    "zona": null,
-    "es_vultur": false,
-    "mov": 1
-   },
-   {
-    "pos": 17,
     "equipo": "Familia Torque",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-173-1793593039599.webp",
     "pj": 19,
@@ -283,7 +267,23 @@
     "pts": 12,
     "zona": null,
     "es_vultur": false,
-    "mov": -4
+    "mov": -3
+   },
+   {
+    "pos": 17,
+    "equipo": "LMJ eSports",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-150-1793806728684.webp",
+    "pj": 13,
+    "g": 3,
+    "e": 3,
+    "p": 7,
+    "gf": 9,
+    "gc": 15,
+    "dg": -6,
+    "pts": 12,
+    "zona": null,
+    "es_vultur": false,
+    "mov": 0
    },
    {
     "pos": 18,
@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-01T17:01:00+00:00",
+  "actualizado": "2026-12-01T18:04:03+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-01T17:02:03+00:00",
+  "actualizado": "2026-12-01T18:04:43+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {

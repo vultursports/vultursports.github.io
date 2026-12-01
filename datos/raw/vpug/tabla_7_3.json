@@ -29,6 +29,24 @@
   {
    "posicion": 1,
    "club": {
+    "id": 148,
+    "nombre": "InfinitX",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-904-1793284842685.webp"
+   },
+   "pj": 13,
+   "g": 11,
+   "e": 2,
+   "p": 0,
+   "gf": 20,
+   "gc": 2,
+   "dg": 18,
+   "descuento": 0,
+   "pts": 35,
+   "zona": "ASCENSO"
+  },
+  {
+   "posicion": 2,
+   "club": {
     "id": 168,
     "nombre": "Pueblo Manya",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-168-1793990713827.webp"
@@ -40,24 +58,6 @@
    "gf": 21,
    "gc": 3,
    "dg": 18,
-   "descuento": 0,
-   "pts": 32,
-   "zona": "ASCENSO"
-  },
-  {
-   "posicion": 2,
-   "club": {
-    "id": 148,
-    "nombre": "InfinitX",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-904-1793284842685.webp"
-   },
-   "pj": 12,
-   "g": 10,
-   "e": 2,
-   "p": 0,
-   "gf": 19,
-   "gc": 2,
-   "dg": 17,
    "descuento": 0,
    "pts": 32,
    "zona": "ASCENSO"
@@ -83,6 +83,24 @@
   {
    "posicion": 4,
    "club": {
+    "id": 116,
+    "nombre": "Attlas eSports",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
+   },
+   "pj": 13,
+   "g": 9,
+   "e": 1,
+   "p": 3,
+   "gf": 15,
+   "gc": 7,
+   "dg": 8,
+   "descuento": 0,
+   "pts": 28,
+   "zona": "REDUCIDO"
+  },
+  {
+   "posicion": 5,
+   "club": {
     "id": 124,
     "nombre": "ALMA CRIOLLA",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
@@ -99,7 +117,7 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 5,
+   "posicion": 6,
    "club": {
     "id": 115,
     "nombre": "AtorrantesFC",
@@ -117,7 +135,7 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 6,
+   "posicion": 7,
    "club": {
     "id": 126,
     "nombre": "Vidon Bar CBA",
@@ -135,7 +153,7 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 7,
+   "posicion": 8,
    "club": {
     "id": 153,
     "nombre": "NHP 20",
@@ -148,24 +166,6 @@
    "gf": 17,
    "gc": 7,
    "dg": 10,
-   "descuento": 0,
-   "pts": 25,
-   "zona": "REDUCIDO"
-  },
-  {
-   "posicion": 8,
-   "club": {
-    "id": 116,
-    "nombre": "Attlas eSports",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
-   },
-   "pj": 12,
-   "g": 8,
-   "e": 1,
-   "p": 3,
-   "gf": 14,
-   "gc": 7,
-   "dg": 7,
    "descuento": 0,
    "pts": 25,
    "zona": "REDUCIDO"
@@ -299,24 +299,6 @@
   {
    "posicion": 16,
    "club": {
-    "id": 150,
-    "nombre": "LMJ eSports",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-150-1793806728684.webp"
-   },
-   "pj": 11,
-   "g": 3,
-   "e": 3,
-   "p": 5,
-   "gf": 9,
-   "gc": 13,
-   "dg": -4,
-   "descuento": 0,
-   "pts": 12,
-   "zona": null
-  },
-  {
-   "posicion": 17,
-   "club": {
     "id": 173,
     "nombre": "Familia Torque",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-173-1793593039599.webp"
@@ -328,6 +310,24 @@
    "gf": 10,
    "gc": 15,
    "dg": -5,
+   "descuento": 0,
+   "pts": 12,
+   "zona": null
+  },
+  {
+   "posicion": 17,
+   "club": {
+    "id": 150,
+    "nombre": "LMJ eSports",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-150-1793806728684.webp"
+   },
+   "pj": 13,
+   "g": 3,
+   "e": 3,
+   "p": 7,
+   "gf": 9,
+   "gc": 15,
+   "dg": -6,
    "descuento": 0,
    "pts": 12,
    "zona": null
