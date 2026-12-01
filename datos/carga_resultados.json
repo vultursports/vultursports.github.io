@@ -103,5 +103,12 @@
   "rival": "Villa Die",
   "jugado": "2026-12-01T02:59:00Z",
   "detectado": "2026-12-01T04:01:33+00:00"
+ },
+ {
+  "liga": "vpn",
+  "partido": "vpn-785692",
+  "rival": "Flandria",
+  "jugado": "2026-12-01T02:30:00Z",
+  "detectado": "2026-12-01T23:01:41+00:00"
  }
 ]

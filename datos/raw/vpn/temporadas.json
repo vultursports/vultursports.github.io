@@ -40,10 +40,10 @@
    "active": true,
    "champion": false,
    "finish": {
-    "position": 7,
+    "position": 5,
     "teamsCount": 42,
     "ofLabel": "de 42",
-    "detail": "30 pts"
+    "detail": "33 pts"
    },
    "division": 4,
    "divisionLabel": "División 4",
@@ -58,19 +58,19 @@
    "stats": [
     {
      "label": "PJ",
-     "value": "13"
+     "value": "14"
     },
     {
      "label": "G-E-P",
-     "value": "9-3-1"
+     "value": "10-3-1"
     },
     {
      "label": "Goles",
-     "value": "20:5"
+     "value": "22:6"
     },
     {
      "label": "PTS",
-     "value": "30"
+     "value": "33"
     }
    ],
    "form": [
@@ -86,16 +86,17 @@
     "D",
     "D",
     "W",
+    "W",
     "D"
    ],
-   "formLabel": "13 partidos: 9 ganados, 3 empatados, 1 perdidos",
+   "formLabel": "14 partidos: 10 ganados, 3 empatados, 1 perdidos",
    "lastMatch": null,
-   "squadLabel": "16 jugadores utilizados",
+   "squadLabel": "17 jugadores utilizados",
    "stars": [
     {
      "key": "goals",
      "label": "Máximo goleador",
-     "value": "6",
+     "value": "7",
      "unit": "G",
      "player": {
       "id": 272943,
@@ -112,7 +113,7 @@
     {
      "key": "assists",
      "label": "Máximo asistente",
-     "value": "4",
+     "value": "6",
      "unit": "A",
      "player": {
       "id": 283161,
@@ -146,7 +147,7 @@
     {
      "key": "appearances",
      "label": "Más partidos",
-     "value": "11",
+     "value": "13",
      "unit": "PJ",
      "player": {
       "id": 277620,
