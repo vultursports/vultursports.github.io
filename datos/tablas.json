@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-01T08:01:40+00:00",
+  "actualizado": "2026-12-01T09:01:33+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -352,14 +352,14 @@
     "pos": 1,
     "equipo": "Arabia Team",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/85aede90cb15d044cf873d54d67fd975_thumb.png",
-    "pj": 14,
-    "g": 11,
+    "pj": 15,
+    "g": 12,
     "e": 3,
     "p": 0,
-    "gf": 30,
-    "gc": 10,
-    "dg": 20,
-    "pts": 36,
+    "gf": 32,
+    "gc": 11,
+    "dg": 21,
+    "pts": 39,
     "zona": "ascenso",
     "pos_fuente": 1,
     "pos_ant_fuente": null,
@@ -658,13 +658,13 @@
     "pos": 18,
     "equipo": "Espanyol Barcelona fc",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/867e72f3228547042ea3d51586a51766_thumb.png",
-    "pj": 14,
+    "pj": 15,
     "g": 2,
     "e": 5,
-    "p": 7,
-    "gf": 6,
-    "gc": 11,
-    "dg": -5,
+    "p": 8,
+    "gf": 7,
+    "gc": 13,
+    "dg": -6,
     "pts": 11,
     "zona": null,
     "pos_fuente": 18,
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-01T08:02:19+00:00",
+  "actualizado": "2026-12-01T09:02:11+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
