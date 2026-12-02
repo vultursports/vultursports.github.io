@@ -110,5 +110,12 @@
   "rival": "Flandria",
   "jugado": "2026-12-01T02:30:00Z",
   "detectado": "2026-12-01T23:01:41+00:00"
+ },
+ {
+  "liga": "lva",
+  "partido": "lva-f70f5c14-06d0-4bc1-8127-2f454fd3f3ca",
+  "rival": "MQ SAVIO FC",
+  "jugado": "2026-12-02T02:00:00Z",
+  "detectado": "2026-12-02T03:02:53+00:00"
  }
 ]

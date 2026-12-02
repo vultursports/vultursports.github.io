@@ -43566,9 +43566,9 @@
    "nombre": "MQ SAVIO FC",
    "escudo": "https://i.ibb.co/MvZxVzx/1001517874.jpg"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 1,
+  "gc": 0,
+  "estado": "finalizado",
   "url_origen": "https://ligavirtualargentina.com/fixture",
   "temporada": {
    "clave": "lva-b869d96a",
