@@ -32612,8 +32612,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-01T11:11:10.000Z",
-     "update_by": 180874,
+     "update_date": "2026-12-02T01:36:58.000Z",
+     "update_by": 274706,
      "game_id": 1,
      "awayTeam": {
       "url": "triple-f-team-argentina",
@@ -33638,8 +33638,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-01T11:11:10.000Z",
-     "update_by": 180874,
+     "update_date": "2026-12-02T01:36:58.000Z",
+     "update_by": 274706,
      "game_id": 1,
      "awayTeam": {
       "url": "triple-f-team-argentina",
@@ -47200,8 +47200,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-01T11:11:10.000Z",
-     "update_by": 180874,
+     "update_date": "2026-12-02T01:36:58.000Z",
+     "update_by": 274706,
      "game_id": 1,
      "awayTeam": {
       "url": "triple-f-team-argentina",
@@ -48226,8 +48226,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-01T11:11:10.000Z",
-     "update_by": 180874,
+     "update_date": "2026-12-02T01:36:58.000Z",
+     "update_by": 274706,
      "game_id": 1,
      "awayTeam": {
       "url": "triple-f-team-argentina",
@@ -92343,7 +92343,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1796173275208,
+ "now": 1796176855963,
  "language": "es",
  "groups": [
   {
