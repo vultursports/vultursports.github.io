@@ -958,6 +958,32 @@
     "estudiantesriocuarto": 21
    },
    "pj_max": 15
+  },
+  "2026-12-02": {
+   "pos": {
+    "arabiateam": 1,
+    "csydlamochila": 2,
+    "vultursports": 3,
+    "dreamteamuy": 4,
+    "flandria": 5,
+    "villadie": 6,
+    "realenvido": 7,
+    "dardoneta": 8,
+    "almagroesports": 9,
+    "allboyscantera": 10,
+    "villasancarlos": 11,
+    "vidonbaresportscba": 12,
+    "almirantebrownesport": 13,
+    "caeu": 14,
+    "torquecity": 15,
+    "huracanesports": 16,
+    "complicadossa": 17,
+    "interregional": 18,
+    "espanyolbarcelonafc": 19,
+    "pocofutbolfc": 20,
+    "estudiantesriocuarto": 21
+   },
+   "pj_max": 15
   }
  },
  "lva-b869d96a": {
@@ -973,13 +999,13 @@
   },
   "2026-12-02": {
    "pos": {
-    "celestiales": 1,
-    "mqsaviofc": 2,
-    "vultursports": 3,
-    "unitedmitofc": 4,
+    "vultursports": 1,
+    "unitedmitofc": 2,
+    "celestiales": 3,
+    "mqsaviofc": 4,
     "losandesfc": 5
    },
-   "pj_max": 0
+   "pj_max": 1
   }
  }
 }

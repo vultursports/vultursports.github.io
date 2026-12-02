@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "liga": "lva",
+  "competencia": "Gloria Eterna",
+  "stat": "vallas",
+  "pos": 3,
+  "alias": "MichaelGB1981",
+  "valor": "1",
+  "url_origen": "https://ligavirtualargentina.com/estadisticas"
+ },
+ {
+  "liga": "lva",
+  "competencia": "Gloria Eterna",
+  "stat": "mvp",
+  "pos": 4,
+  "alias": "ByCrisMor09",
+  "valor": "1",
+  "url_origen": "https://ligavirtualargentina.com/estadisticas"
+ }
+]
