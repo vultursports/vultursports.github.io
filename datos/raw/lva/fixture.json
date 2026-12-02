@@ -37,24 +37,6 @@
    }
   },
   {
-   "id": "f70ed3a7-d159-4360-9b5a-d48c07f46fc3",
-   "stage": "Fecha 1 (Gr. B)",
-   "match_date": "2026-12-02T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 1,
-   "away_goals": 2,
-   "home_team": {
-    "id": "4958a386-5f8f-4bf0-9703-98b4db969816",
-    "name": "La Blanca FC",
-    "logo_url": "https://i.ibb.co/3mdzBxgP/Whats-App-Image-2026-10-21-at-10-17-19-PM.png"
-   },
-   "away_team": {
-    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
-    "name": "Villa San Carlos",
-    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
-   }
-  },
-  {
    "id": "e30df41d-c1bb-4266-9b12-191d2fba9757",
    "stage": "Fecha 1 (Gr. E)",
    "match_date": "2026-12-02T02:00:00+00:00",
@@ -70,6 +52,24 @@
     "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
     "name": "RICURA FC",
     "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
+   }
+  },
+  {
+   "id": "f70ed3a7-d159-4360-9b5a-d48c07f46fc3",
+   "stage": "Fecha 1 (Gr. B)",
+   "match_date": "2026-12-02T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 2,
+   "home_team": {
+    "id": "4958a386-5f8f-4bf0-9703-98b4db969816",
+    "name": "La Blanca FC",
+    "logo_url": "https://i.ibb.co/3mdzBxgP/Whats-App-Image-2026-10-21-at-10-17-19-PM.png"
+   },
+   "away_team": {
+    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
+    "name": "Villa San Carlos",
+    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
    }
   },
   {
@@ -292,7 +292,7 @@
    "id": "380154a2-7bcc-4873-9d81-2db22ac63f4a",
    "stage": "Fecha 2 (Gr. B)",
    "match_date": "2026-12-02T02:30:00+00:00",
-   "status": "scheduled",
+   "status": "postponed",
    "home_goals": 0,
    "away_goals": 0,
    "home_team": {
