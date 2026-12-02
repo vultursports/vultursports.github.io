@@ -117,5 +117,26 @@
   "rival": "MQ SAVIO FC",
   "jugado": "2026-12-02T02:00:00Z",
   "detectado": "2026-12-02T03:02:53+00:00"
+ },
+ {
+  "liga": "vpug",
+  "partido": "vpug-711",
+  "rival": "Interior SAD",
+  "jugado": "2026-12-01T01:30:00Z",
+  "detectado": "2026-12-02T15:01:03+00:00"
+ },
+ {
+  "liga": "vpug",
+  "partido": "vpug-720",
+  "rival": "Vidon Bar CBA",
+  "jugado": "2026-12-02T01:30:00Z",
+  "detectado": "2026-12-02T15:01:03+00:00"
+ },
+ {
+  "liga": "lva",
+  "partido": "lva-4acfd193-7b2d-4d62-8229-1e7b2331fb02",
+  "rival": "UNITED MITO FC",
+  "jugado": "2026-12-02T02:30:00Z",
+  "detectado": "2026-12-02T15:02:53+00:00"
  }
 ]
