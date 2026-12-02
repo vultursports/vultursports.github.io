@@ -199,28 +199,28 @@
    }
   },
   {
-   "id": "65cc741d-34eb-4516-b15c-10a8e6af3ee6",
-   "stage": "Fecha 2 (Gr. D)",
+   "id": "1b2d8af2-31ca-449a-b7d9-332edce646eb",
+   "stage": "Fecha 2 (Gr. A)",
    "match_date": "2026-12-02T02:30:00+00:00",
    "status": "pending_approval",
    "home_goals": 0,
-   "away_goals": 0,
+   "away_goals": 1,
    "home_team": {
-    "id": "3ad1f410-2585-485c-856d-cf5c62f6e8c7",
-    "name": "MQ SAVIO FC",
-    "logo_url": "https://i.ibb.co/MvZxVzx/1001517874.jpg"
+    "id": "af7aa677-258c-4569-b1e3-70adfd550f96",
+    "name": "Acassuso eSports",
+    "logo_url": "https://i.ibb.co/0VfsC6zN/Gemini-Generated-Image-qp4i5uqp4i5uqp4i.jpg"
    },
    "away_team": {
-    "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
-    "name": "Celestiales ",
-    "logo_url": "https://i.ibb.co/SDV2KbHK/1001534294.png"
+    "id": "0bb7e39d-5ea7-4351-9cf1-248177f1821c",
+    "name": "NHP 20",
+    "logo_url": "https://i.ibb.co/N2fHVcXj/logos-1794105800606.png"
    }
   },
   {
    "id": "68374462-d39b-46d9-9726-002a1ce73dbe",
    "stage": "Fecha 2 (Gr. E)",
    "match_date": "2026-12-02T02:30:00+00:00",
-   "status": "scheduled",
+   "status": "pending_approval",
    "home_goals": 0,
    "away_goals": 0,
    "home_team": {
@@ -343,21 +343,21 @@
    }
   },
   {
-   "id": "1b2d8af2-31ca-449a-b7d9-332edce646eb",
-   "stage": "Fecha 2 (Gr. A)",
+   "id": "65cc741d-34eb-4516-b15c-10a8e6af3ee6",
+   "stage": "Fecha 2 (Gr. D)",
    "match_date": "2026-12-02T02:30:00+00:00",
    "status": "pending_approval",
    "home_goals": 0,
-   "away_goals": 1,
+   "away_goals": 0,
    "home_team": {
-    "id": "af7aa677-258c-4569-b1e3-70adfd550f96",
-    "name": "Acassuso eSports",
-    "logo_url": "https://i.ibb.co/0VfsC6zN/Gemini-Generated-Image-qp4i5uqp4i5uqp4i.jpg"
+    "id": "3ad1f410-2585-485c-856d-cf5c62f6e8c7",
+    "name": "MQ SAVIO FC",
+    "logo_url": "https://i.ibb.co/MvZxVzx/1001517874.jpg"
    },
    "away_team": {
-    "id": "0bb7e39d-5ea7-4351-9cf1-248177f1821c",
-    "name": "NHP 20",
-    "logo_url": "https://i.ibb.co/N2fHVcXj/logos-1794105800606.png"
+    "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
+    "name": "Celestiales ",
+    "logo_url": "https://i.ibb.co/SDV2KbHK/1001534294.png"
    }
   },
   {
@@ -505,24 +505,6 @@
    }
   },
   {
-   "id": "885714b9-3a3f-4271-9f92-98f42c720974",
-   "stage": "Fecha 3 (Gr. E)",
-   "match_date": "2026-12-02T02:59:00+00:00",
-   "status": "pending_approval",
-   "home_goals": 1,
-   "away_goals": 3,
-   "home_team": {
-    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
-    "name": "RICURA FC",
-    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
-   },
-   "away_team": {
-    "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
-    "name": "Attlas eSports",
-    "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
-   }
-  },
-  {
    "id": "bf426c34-1b19-4c97-b4c2-453b246dbb50",
    "stage": "Fecha 3 (Gr. D)",
    "match_date": "2026-12-02T02:59:00+00:00",
@@ -538,6 +520,24 @@
     "id": "a8f4b47b-cb46-4215-9778-525037cd0ffe",
     "name": "Los Andes FC",
     "logo_url": "https://i.ibb.co/KQ805Qf/Whats-App-Image-2026-05-15-at-00-12-08.jpg"
+   }
+  },
+  {
+   "id": "885714b9-3a3f-4271-9f92-98f42c720974",
+   "stage": "Fecha 3 (Gr. E)",
+   "match_date": "2026-12-02T02:59:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 3,
+   "home_team": {
+    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
+    "name": "RICURA FC",
+    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
+   },
+   "away_team": {
+    "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
+    "name": "Attlas eSports",
+    "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
    }
   },
   {
@@ -739,24 +739,6 @@
    }
   },
   {
-   "id": "0d64abb6-608c-4de0-88d9-3d10ed2fc8a8",
-   "stage": "Fecha 5 (Gr. C)",
-   "match_date": "2026-12-04T02:30:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "86f0bc7e-d6c0-45c8-abb2-d57ff9a1b2ec",
-    "name": "PANDA UFC",
-    "logo_url": "https://i.ibb.co/FkwdZSM5/panda-fc.png"
-   },
-   "away_team": {
-    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
-    "name": "Deportivo Centro",
-    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
-   }
-  },
-  {
    "id": "595e09ee-7fa1-4046-954a-daf91e318504",
    "stage": "Fecha 5 (Gr. B)",
    "match_date": "2026-12-04T02:30:00+00:00",
@@ -790,6 +772,24 @@
     "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
     "name": "Virge Nes",
     "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
+   }
+  },
+  {
+   "id": "0d64abb6-608c-4de0-88d9-3d10ed2fc8a8",
+   "stage": "Fecha 5 (Gr. C)",
+   "match_date": "2026-12-04T02:30:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "86f0bc7e-d6c0-45c8-abb2-d57ff9a1b2ec",
+    "name": "PANDA UFC",
+    "logo_url": "https://i.ibb.co/FkwdZSM5/panda-fc.png"
+   },
+   "away_team": {
+    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
+    "name": "Deportivo Centro",
+    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
    }
   },
   {
