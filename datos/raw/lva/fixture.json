@@ -109,24 +109,6 @@
    }
   },
   {
-   "id": "e30df41d-c1bb-4266-9b12-191d2fba9757",
-   "stage": "Fecha 1 (Gr. E)",
-   "match_date": "2026-12-02T02:00:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
-    "name": "Virge Nes",
-    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
-   },
-   "away_team": {
-    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
-    "name": "RICURA FC",
-    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
-   }
-  },
-  {
    "id": "7fed7f55-fa7b-4a9e-ac35-419adf386c7a",
    "stage": "Fecha 1 (Gr. C)",
    "match_date": "2026-12-02T02:00:00+00:00",
@@ -142,6 +124,24 @@
     "id": "86a308a8-ea8f-40b6-bc64-3c9375f5d6a1",
     "name": "Caja Fuerte FC",
     "logo_url": "https://i.ibb.co/wNQ1nVR7/Gemini-Generated-Image-fsdn0tfsdn0tfsdn.png"
+   }
+  },
+  {
+   "id": "e30df41d-c1bb-4266-9b12-191d2fba9757",
+   "stage": "Fecha 1 (Gr. E)",
+   "match_date": "2026-12-02T02:00:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
+    "name": "Virge Nes",
+    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
+   },
+   "away_team": {
+    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
+    "name": "RICURA FC",
+    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
    }
   },
   {
@@ -166,7 +166,7 @@
    "id": "02abec5d-ef20-4051-8cbb-f66a57d33ff4",
    "stage": "Fecha 1 (Gr. E)",
    "match_date": "2026-12-02T02:00:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 0,
    "away_goals": 1,
    "home_team": {
@@ -238,7 +238,7 @@
    "id": "0863af9c-7cbe-4d7d-9109-1ee8b277044c",
    "stage": "Fecha 2 (Gr. C)",
    "match_date": "2026-12-02T02:30:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 1,
    "away_goals": 0,
    "home_team": {
@@ -490,7 +490,7 @@
    "id": "277d1972-4a25-4b40-909a-015daa8f9e82",
    "stage": "Fecha 3 (Gr. E)",
    "match_date": "2026-12-02T02:59:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 4,
    "away_goals": 0,
    "home_team": {
@@ -526,8 +526,8 @@
    "id": "2403d8af-393b-424c-ae48-b121e599bd29",
    "stage": "Fecha 3 (Gr. C)",
    "match_date": "2026-12-02T02:59:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
+   "status": "pending_approval",
+   "home_goals": 2,
    "away_goals": 0,
    "home_team": {
     "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
@@ -559,21 +559,21 @@
    }
   },
   {
-   "id": "1b0eaee6-7a5b-4156-811c-60d8fc3d938e",
-   "stage": "Fecha 4 (Gr. C)",
+   "id": "484d36b2-5857-43be-9f5d-b53fcfc249a5",
+   "stage": "Fecha 4 (Gr. B)",
    "match_date": "2026-12-04T02:00:00+00:00",
    "status": "scheduled",
    "home_goals": 0,
    "away_goals": 0,
    "home_team": {
-    "id": "86a308a8-ea8f-40b6-bc64-3c9375f5d6a1",
-    "name": "Caja Fuerte FC",
-    "logo_url": "https://i.ibb.co/wNQ1nVR7/Gemini-Generated-Image-fsdn0tfsdn0tfsdn.png"
+    "id": "6256c366-ac5a-4ebc-a249-16541e3a76a1",
+    "name": "CLUB ATLÉTICO PELULGA",
+    "logo_url": "https://i.ibb.co/5WGX3vvS/1000277359.png"
    },
    "away_team": {
-    "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
-    "name": "Inter Regional",
-    "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
+    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
+    "name": "Sequence FC",
+    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
    }
   },
   {
@@ -595,21 +595,21 @@
    }
   },
   {
-   "id": "484d36b2-5857-43be-9f5d-b53fcfc249a5",
-   "stage": "Fecha 4 (Gr. B)",
+   "id": "1b0eaee6-7a5b-4156-811c-60d8fc3d938e",
+   "stage": "Fecha 4 (Gr. C)",
    "match_date": "2026-12-04T02:00:00+00:00",
    "status": "scheduled",
    "home_goals": 0,
    "away_goals": 0,
    "home_team": {
-    "id": "6256c366-ac5a-4ebc-a249-16541e3a76a1",
-    "name": "CLUB ATLÉTICO PELULGA",
-    "logo_url": "https://i.ibb.co/5WGX3vvS/1000277359.png"
+    "id": "86a308a8-ea8f-40b6-bc64-3c9375f5d6a1",
+    "name": "Caja Fuerte FC",
+    "logo_url": "https://i.ibb.co/wNQ1nVR7/Gemini-Generated-Image-fsdn0tfsdn0tfsdn.png"
    },
    "away_team": {
-    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
-    "name": "Sequence FC",
-    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
+    "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
+    "name": "Inter Regional",
+    "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
    }
   },
   {
