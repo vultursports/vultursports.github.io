@@ -5732,9 +5732,9 @@
    "id": "dd4ed1db-a352-4a74-a712-2f7aabf2b72e",
    "stage": "Final (Ida)",
    "match_date": "2026-12-03T02:00:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
+   "status": "pending_approval",
+   "home_goals": 1,
+   "away_goals": 3,
    "home_team": {
     "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
     "name": "Celestiales ",
