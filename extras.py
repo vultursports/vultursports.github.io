@@ -51,7 +51,7 @@ def records_partido(partidos: list, id_de) -> list:
         top = None
         for p in sorted(jugados(partidos), key=lambda p: p["fecha_utc"]):
             for s in p.get("stats") or []:
-                if not s.get("alias"):
+                if not s.get("alias") or s.get("bot"):
                     continue
                 v = valor(s)
                 if v is not None and v >= minimo and (top is None or v > top["valor"]):

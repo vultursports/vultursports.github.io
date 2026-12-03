@@ -135,8 +135,10 @@ VS.alCargar(() => {
       const f = D.fecha[pid] || "";
       if (!ultima[k] || f > ultima[k]) ultima[k] = f;
     }
-    // Empate en cantidad de partidos: gana la formación usada más recientemente
-    const top = Object.entries(conteo).sort((a, b) => b[1] - a[1] || (ultima[b[0]] > ultima[a[0]] ? 1 : ultima[b[0]] < ultima[a[0]] ? -1 : 0))[0];
+    // Primero las alineaciones completas (11; con un bot o un jugador sin ficha quedan 10), después la
+    // más usada y, en empate, la usada más recientemente
+    const once = (k) => (k.split(",").length >= 11 ? 1 : 0);
+    const top = Object.entries(conteo).sort((a, b) => once(b[0]) - once(a[0]) || b[1] - a[1] || (ultima[b[0]] > ultima[a[0]] ? 1 : ultima[b[0]] < ultima[a[0]] ? -1 : 0))[0];
     if (!top) return null;
     const slots = top[0].split(",").map((p, i) => ({ i, pos: p }));
     const total = Object.values(conteo).reduce((a, b) => a + b, 0);

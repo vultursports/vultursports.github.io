@@ -36,8 +36,14 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
 
     nombre_club = cfg_club["nombre"].lower()
     respuestas: list[tuple[str, object]] = []
+    base_datos: dict = {}  # dirección y claves públicas de la base de la LVA, para pedir lo que la página no trae
 
     def capturar(r):
+        if "/rest/v1/" in r.url and not base_datos:
+            h = r.request.headers
+            if h.get("apikey"):
+                base_datos.update(url=r.url.split("/rest/v1/")[0], apikey=h["apikey"],
+                                  authorization=h.get("authorization") or f"Bearer {h['apikey']}")
         if "/rest/v1/" in r.url and r.request.method == "GET" and r.ok:
             try:
                 respuestas.append((r.url, r.json()))
@@ -194,6 +200,12 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
                 for x in datos:
                     sanciones_raw[x.get("id") or len(sanciones_raw)] = x
         guardar_raw("lva", "sanciones", list(sanciones_raw.values()))
+        # Jugadores sin cuenta en la LVA: /estadisticas no trae el nombre que les cargó la liga
+        # (custom_name). Se pide aparte, también para partidos ya guardados que quedaron sin nombre.
+        ids = {mid for mid, ss in stats_por_partido.items() if any(not s.get("player_id") for s in ss)}
+        ids |= {p["id"][4:] for p in partidos_previos.values() if p.get("liga") == "lva"
+                and any(not s.get("alias") and s.get("alias_id") == "None" for s in p.get("stats") or [])}
+        sin_cuenta = _pedir_sin_cuenta(pg, base_datos, team_id, ids)
         nav.close()
 
     for tid, (nombre, ms) in mios.items():
@@ -215,6 +227,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
             for n, s in enumerate(stats_por_partido.get(m["id"], [])):
                 # sin duplicados por jugador; los registros sin cuenta en la LVA se conservan todos
                 vistos[s.get("player_id") or f"sin-jugador-{n}"] = _stat(s)
+            _poner_nombres(list(vistos.values()), m["id"], sin_cuenta)
             partidos.append({
                 "id": f"lva-{m['id']}",
                 "liga": "lva",
@@ -235,6 +248,9 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
     ya = {p["id"] for p in partidos}
     claves_fin = {f"lva-{t[:8]}" for t, v in revisados.items() if v.get("con_vultur")}
     partidos += [p for p in partidos_previos.values() if p.get("competencia_id") in claves_fin and p["id"] not in ya]
+    for p in partidos:
+        if p["id"] not in ya:
+            _poner_nombres(p.get("stats") or [], p["id"][4:], sin_cuenta)
     # Títulos: torneos donde la LVA marca a Vultur como campeón
     todos_torneos = {}
     for url, datos in respuestas:
@@ -381,9 +397,44 @@ def _tops(texto: str, competencia: str, nombre_club: str) -> list:
     return out
 
 
+def _pedir_sin_cuenta(pg, base_datos: dict, team_id: str, ids: set) -> dict:
+    """match_id -> registros nuestros sin cuenta en la LVA, con el nombre que cargó la liga."""
+    out: dict[str, list] = {}
+    ids = sorted(ids)
+    if not ids or not base_datos:
+        return out
+    cab = {"apikey": base_datos["apikey"], "authorization": base_datos["authorization"]}
+    for i in range(0, len(ids), 40):
+        url = (f"{base_datos['url']}/rest/v1/player_match_stats?select=match_id,custom_name,position_played,rating,is_bot"
+               f"&team_id=eq.{team_id}&player_id=is.null&match_id=in.({','.join(ids[i:i + 40])})")
+        try:
+            r = pg.request.get(url, headers=cab)
+            for x in r.json() if r.ok else []:
+                out.setdefault(x["match_id"], []).append(x)
+        except Exception as e:
+            print("  aviso LVA jugadores sin cuenta:", e)
+    return out
+
+
+def _poner_nombres(stats: list, match_id: str, sin_cuenta: dict) -> None:
+    """Completa el nombre de los registros sin cuenta (misma posición y nota; si hay uno solo, ese)."""
+    libres = [x for x in sin_cuenta.get(match_id, []) if (x.get("custom_name") or "").strip()]
+    for s in stats:
+        if s.get("alias") or s.get("alias_id") != "None" or not libres:
+            continue
+        x = next((x for x in libres if x.get("position_played") == s.get("posicion") and x.get("rating") == s.get("rating")),
+                 libres[0] if len(libres) == 1 else None)
+        if x:
+            s["alias"] = x["custom_name"].strip()
+            if x.get("is_bot"):
+                s["bot"] = True  # se muestra en el partido, pero no cuenta como jugador del plantel
+            libres.remove(x)
+
+
 def _stat(s: dict) -> dict:
     jug = s.get("player") or {}
-    return {
+    extra = {"bot": True} if s.get("is_bot") else {}
+    return {**extra,
         # un jugador sin cuenta en la LVA viene sin "player" y con el nombre cargado a mano en custom_name
         "alias": (jug.get("game_user") or jug.get("name") or s.get("custom_name") or "").strip(),
         "alias_id": str(s.get("player_id")),

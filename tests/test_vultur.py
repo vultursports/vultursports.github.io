@@ -54,6 +54,17 @@ class LecturaLVA(unittest.TestCase):
         s = {"player_id": None, "player": None, "custom_name": "PipaMaidana", "position_played": "MC", "rating": 7.0}
         self.assertEqual(lva._stat(s)["alias"], "PipaMaidana")
 
+    def test_nombres_pedidos_aparte_y_bots(self):
+        # /estadisticas no trae custom_name: se completa con el pedido aparte (misma posición y nota)
+        stats = [{"alias": "", "alias_id": "None", "posicion": "POR", "rating": 6.0},
+                 {"alias": "", "alias_id": "None", "posicion": "MC", "rating": 7.0},
+                 {"alias": "Zk__godd", "alias_id": "e38", "posicion": "LI", "rating": 7.6}]
+        sin_cuenta = {"m1": [{"custom_name": "PipaMaidana", "position_played": "MC", "rating": 7.0, "is_bot": False},
+                             {"custom_name": "Bot 1", "position_played": "POR", "rating": 6.0, "is_bot": True}]}
+        lva._poner_nombres(stats, "m1", sin_cuenta)
+        self.assertEqual([s["alias"] for s in stats], ["Bot 1", "PipaMaidana", "Zk__godd"])
+        self.assertEqual([bool(s.get("bot")) for s in stats], [True, False, False])
+
 
 class LecturaVPUG(unittest.TestCase):
     def test_estadisticas_y_figura(self):

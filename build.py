@@ -188,7 +188,8 @@ def once_mas_usado(lista: list, ficha_de: dict, id_de) -> dict | None:
             ultima[f] = max(ultima.get(f, ""), p["fecha_utc"])
     if not conteo:
         return None
-    firma = max(conteo, key=lambda f: (conteo[f], ultima[f]))
+    # primero las alineaciones completas (con un bot o un jugador sin ficha quedan 10)
+    firma = max(conteo, key=lambda f: (len(f.split(",")) >= 11, conteo[f], ultima[f]))
     veces = conteo[firma]
     slots = firma.split(",")
     pares = sorted(((j["pos"][q], k, i) for k, j in jug.items() for i, q in enumerate(slots) if j["pos"][q]),

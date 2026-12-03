@@ -64,8 +64,8 @@ def armar(partidos: list, plantel_vpug: list, ajustes: dict) -> dict:
         if not p.get("resultado"):
             continue
         for s in p.get("stats", []):
-            if not s.get("alias"):
-                continue  # registro de la liga sin jugador asignado
+            if not s.get("alias") or s.get("bot"):
+                continue  # registro de la liga sin jugador asignado, o un bot (se ve en el partido, no es del plantel)
             k = clave(s["alias"])
             k = unir.get(k, k)
             if k in ocultar:
