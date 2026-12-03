@@ -5626,8 +5626,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-03T02:55:15.000Z",
-     "update_by": 276790,
+     "update_date": "2026-12-03T18:30:55.000Z",
+     "update_by": 291159,
      "game_id": 1,
      "awayTeam": {
       "url": "balenciaga",
@@ -6652,8 +6652,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-03T02:55:15.000Z",
-     "update_by": 276790,
+     "update_date": "2026-12-03T18:30:55.000Z",
+     "update_by": 291159,
      "game_id": 1,
      "awayTeam": {
       "url": "balenciaga",
@@ -47302,8 +47302,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-03T02:55:15.000Z",
-     "update_by": 276790,
+     "update_date": "2026-12-03T18:30:55.000Z",
+     "update_by": 291159,
      "game_id": 1,
      "awayTeam": {
       "url": "balenciaga",
@@ -48328,8 +48328,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-03T02:55:15.000Z",
-     "update_by": 276790,
+     "update_date": "2026-12-03T18:30:55.000Z",
+     "update_by": 291159,
      "game_id": 1,
      "awayTeam": {
       "url": "balenciaga",
@@ -92343,7 +92343,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1796320890519,
+ "now": 1796324497657,
  "language": "es",
  "groups": [
   {
