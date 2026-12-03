@@ -44259,15 +44259,169 @@
    "nombre": "Vidon Bar eSports CBA",
    "escudo": "https://media.virtualpronetwork.com/teamlogos/27b0c7a61e70839d271282c4450f62fa_thumb.png"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 2,
+  "gc": 0,
+  "estado": "finalizado",
   "url_origen": "https://virtualpronetwork.com/uy/matches/785733",
   "temporada": {
    "clave": "vpn-6449",
    "nombre": "Liga Argentina 4ta División T11"
   },
-  "stats": []
+  "stats": [
+   {
+    "alias": "MichaelGB1981",
+    "alias_id": "277620",
+    "posicion": "PO",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 5.8,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": true
+   },
+   {
+    "alias": "Bsperanza93",
+    "alias_id": "274489",
+    "posicion": "LTD",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7.2,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": true
+   },
+   {
+    "alias": "Zk__godd",
+    "alias_id": "289333",
+    "posicion": "DFC",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7.2,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": true
+   },
+   {
+    "alias": "Corona_ruso",
+    "alias_id": "279383",
+    "posicion": "DFC",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": true
+   },
+   {
+    "alias": "Tiro_loko12",
+    "alias_id": "279373",
+    "posicion": "LTI",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 6.4,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": true
+   },
+   {
+    "alias": "canflecto12",
+    "alias_id": "279385",
+    "posicion": "MCD",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7.6,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": true
+   },
+   {
+    "alias": "MateoAlvarezIACC",
+    "alias_id": "289479",
+    "posicion": "MD",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 8,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "soldierjah22",
+    "alias_id": "270808",
+    "posicion": "MI",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "-D1rty-Arg",
+    "alias_id": "289726",
+    "posicion": "MCO",
+    "goles": 1,
+    "asistencias": 1,
+    "mvp": true,
+    "rating": 9.1,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "VSP-Ch4cKaL",
+    "alias_id": "272943",
+    "posicion": "DD",
+    "goles": 1,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7.4,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "xRagnar-_zZ",
+    "alias_id": "283161",
+    "posicion": "DI",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 6.9,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   }
+  ],
+  "equipo_stats": {
+   "nosotros": {
+    "tiros": 7,
+    "pases": 147,
+    "pases_int": 176,
+    "entradas": 7,
+    "entradas_int": 27,
+    "atajadas": 0,
+    "nota": 7.31
+   },
+   "rival": {
+    "tiros": 3,
+    "pases": 39,
+    "pases_int": 57,
+    "entradas": 4,
+    "entradas_int": 18,
+    "atajadas": 3,
+    "nota": 6.3
+   }
+  },
+  "formacion": "4-1-2-1-2"
  },
  {
   "id": "vpn-785752",

@@ -40,10 +40,10 @@
    "active": true,
    "champion": false,
    "finish": {
-    "position": 9,
+    "position": 7,
     "teamsCount": 42,
     "ofLabel": "de 42",
-    "detail": "33 pts"
+    "detail": "36 pts"
    },
    "division": 4,
    "divisionLabel": "División 4",
@@ -58,19 +58,19 @@
    "stats": [
     {
      "label": "PJ",
-     "value": "16"
+     "value": "17"
     },
     {
      "label": "G-E-P",
-     "value": "10-3-3"
+     "value": "11-3-3"
     },
     {
      "label": "Goles",
-     "value": "23:9"
+     "value": "25:9"
     },
     {
      "label": "PTS",
-     "value": "33"
+     "value": "36"
     }
    ],
    "form": [
@@ -88,17 +88,18 @@
     "W",
     "W",
     "D",
+    "W",
     "L",
     "L"
    ],
-   "formLabel": "16 partidos: 10 ganados, 3 empatados, 3 perdidos",
+   "formLabel": "17 partidos: 11 ganados, 3 empatados, 3 perdidos",
    "lastMatch": null,
    "squadLabel": "17 jugadores utilizados",
    "stars": [
     {
      "key": "goals",
      "label": "Máximo goleador",
-     "value": "7",
+     "value": "8",
      "unit": "G",
      "player": {
       "id": 272943,
@@ -132,12 +133,12 @@
     {
      "key": "motm",
      "label": "Más MVP",
-     "value": "3",
+     "value": "4",
      "unit": "MVP",
      "player": {
-      "id": 289333,
-      "username": "Zk__godd",
-      "href": "/uy/users/zk-godd",
+      "id": 289726,
+      "username": "Dirty",
+      "href": "/uy/users/dirty",
       "avatarUrl": "https://media.virtualpronetwork.com/avatars/avatar.png",
       "premium": false,
       "country": {
@@ -149,7 +150,7 @@
     {
      "key": "appearances",
      "label": "Más partidos",
-     "value": "15",
+     "value": "16",
      "unit": "PJ",
      "player": {
       "id": 277620,
