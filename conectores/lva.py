@@ -213,7 +213,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
             jugado = estado in ("finalizado", "wo")
             vistos = {}
             for n, s in enumerate(stats_por_partido.get(m["id"], [])):
-                # sin duplicados por jugador; los registros sin jugador asignado se conservan todos
+                # sin duplicados por jugador; los registros sin cuenta en la LVA se conservan todos
                 vistos[s.get("player_id") or f"sin-jugador-{n}"] = _stat(s)
             partidos.append({
                 "id": f"lva-{m['id']}",
@@ -384,7 +384,8 @@ def _tops(texto: str, competencia: str, nombre_club: str) -> list:
 def _stat(s: dict) -> dict:
     jug = s.get("player") or {}
     return {
-        "alias": (jug.get("game_user") or jug.get("name") or "").strip(),
+        # un jugador sin cuenta en la LVA viene sin "player" y con el nombre cargado a mano en custom_name
+        "alias": (jug.get("game_user") or jug.get("name") or s.get("custom_name") or "").strip(),
         "alias_id": str(s.get("player_id")),
         "posicion": s.get("position_played") or jug.get("position"),
         "goles": s.get("goals") or 0,

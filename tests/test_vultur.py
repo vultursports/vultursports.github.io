@@ -49,6 +49,11 @@ class LecturaLVA(unittest.TestCase):
         v = t["filas"][1]
         self.assertEqual((v["pos"], v["pts"], v["dg"], v["es_vultur"]), (14, 15, -10, True))
 
+    def test_jugador_sin_cuenta_en_la_lva(self):
+        # vs United Mito (02/12/2026): la LVA cargó a PipaMaidana sin cuenta, solo con custom_name
+        s = {"player_id": None, "player": None, "custom_name": "PipaMaidana", "position_played": "MC", "rating": 7.0}
+        self.assertEqual(lva._stat(s)["alias"], "PipaMaidana")
+
 
 class LecturaVPUG(unittest.TestCase):
     def test_estadisticas_y_figura(self):
