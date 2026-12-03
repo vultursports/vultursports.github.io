@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-03T13:01:00+00:00",
+  "actualizado": "2026-12-03T14:01:07+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -353,16 +353,16 @@
     "equipo": "Arabia Team",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/85aede90cb15d044cf873d54d67fd975_thumb.png",
     "pj": 18,
-    "g": 14,
-    "e": 4,
+    "g": 15,
+    "e": 3,
     "p": 0,
-    "gf": 39,
+    "gf": 40,
     "gc": 13,
-    "dg": 26,
-    "pts": 46,
+    "dg": 27,
+    "pts": 48,
     "zona": "ascenso",
     "pos_fuente": 1,
-    "pos_ant_fuente": 1,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -380,7 +380,7 @@
     "pts": 40,
     "zona": "playoff",
     "pos_fuente": 2,
-    "pos_ant_fuente": 2,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -398,9 +398,9 @@
     "pts": 37,
     "zona": "playoff",
     "pos_fuente": 3,
-    "pos_ant_fuente": 3,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 4,
@@ -416,7 +416,7 @@
     "pts": 35,
     "zona": "playoff",
     "pos_fuente": 4,
-    "pos_ant_fuente": 5,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 1
    },
@@ -434,9 +434,9 @@
     "pts": 33,
     "zona": "playoff",
     "pos_fuente": 5,
-    "pos_ant_fuente": 4,
+    "pos_ant_fuente": null,
     "es_vultur": true,
-    "mov": -1
+    "mov": -2
    },
    {
     "pos": 6,
@@ -452,7 +452,7 @@
     "pts": 32,
     "zona": "playoff",
     "pos_fuente": 6,
-    "pos_ant_fuente": 6,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -470,9 +470,9 @@
     "pts": 32,
     "zona": "playoff",
     "pos_fuente": 7,
-    "pos_ant_fuente": 7,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 3
    },
    {
     "pos": 8,
@@ -488,9 +488,9 @@
     "pts": 27,
     "zona": "playoff",
     "pos_fuente": 8,
-    "pos_ant_fuente": 8,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 9,
@@ -506,9 +506,9 @@
     "pts": 27,
     "zona": "playoff",
     "pos_fuente": 9,
-    "pos_ant_fuente": 9,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -2
    },
    {
     "pos": 10,
@@ -524,7 +524,7 @@
     "pts": 25,
     "zona": null,
     "pos_fuente": 10,
-    "pos_ant_fuente": 11,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 1
    },
@@ -542,9 +542,9 @@
     "pts": 23,
     "zona": null,
     "pos_fuente": 11,
-    "pos_ant_fuente": 10,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -1
+    "mov": -3
    },
    {
     "pos": 12,
@@ -560,9 +560,9 @@
     "pts": 19,
     "zona": null,
     "pos_fuente": 12,
-    "pos_ant_fuente": 12,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 2
    },
    {
     "pos": 13,
@@ -578,30 +578,12 @@
     "pts": 19,
     "zona": null,
     "pos_fuente": 13,
-    "pos_ant_fuente": 13,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
     "pos": 14,
-    "equipo": "Torque City",
-    "escudo": "https://media.virtualpronetwork.com/teamlogos/27ee269680415ce53624431b7538afc2_thumb.png",
-    "pj": 18,
-    "g": 4,
-    "e": 6,
-    "p": 8,
-    "gf": 15,
-    "gc": 28,
-    "dg": -13,
-    "pts": 18,
-    "zona": null,
-    "pos_fuente": 14,
-    "pos_ant_fuente": 14,
-    "es_vultur": false,
-    "mov": 0
-   },
-   {
-    "pos": 15,
     "equipo": "Almirante Brown eSport",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/db38d5dc35f135378454e6bbbf47115d_thumb.png",
     "pj": 16,
@@ -613,13 +595,13 @@
     "dg": -10,
     "pts": 17,
     "zona": null,
-    "pos_fuente": 15,
-    "pos_ant_fuente": 15,
+    "pos_fuente": 14,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
-    "pos": 16,
+    "pos": 15,
     "equipo": "COMPLICADOS SA",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/848bc88cd712f769faf350e0037a167b_thumb.png",
     "pj": 17,
@@ -631,10 +613,28 @@
     "dg": -14,
     "pts": 17,
     "zona": null,
-    "pos_fuente": 16,
-    "pos_ant_fuente": 16,
+    "pos_fuente": 15,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 2
+   },
+   {
+    "pos": 16,
+    "equipo": "Torque City",
+    "escudo": "https://media.virtualpronetwork.com/teamlogos/27ee269680415ce53624431b7538afc2_thumb.png",
+    "pj": 18,
+    "g": 4,
+    "e": 5,
+    "p": 9,
+    "gf": 15,
+    "gc": 29,
+    "dg": -14,
+    "pts": 17,
+    "zona": null,
+    "pos_fuente": 16,
+    "pos_ant_fuente": null,
+    "es_vultur": false,
+    "mov": -1
    },
    {
     "pos": 17,
@@ -650,9 +650,9 @@
     "pts": 13,
     "zona": null,
     "pos_fuente": 17,
-    "pos_ant_fuente": 17,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
     "pos": 18,
@@ -668,7 +668,7 @@
     "pts": 12,
     "zona": null,
     "pos_fuente": 18,
-    "pos_ant_fuente": 18,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -686,7 +686,7 @@
     "pts": 11,
     "zona": null,
     "pos_fuente": 19,
-    "pos_ant_fuente": 19,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -704,7 +704,7 @@
     "pts": 8,
     "zona": null,
     "pos_fuente": 20,
-    "pos_ant_fuente": 20,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -722,12 +722,12 @@
     "pts": 0,
     "zona": null,
     "pos_fuente": 21,
-    "pos_ant_fuente": 21,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-03T13:01:36+00:00",
+  "actualizado": "2026-12-03T14:01:45+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -822,7 +822,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-03T13:02:09+00:00",
+  "actualizado": "2026-12-03T14:02:18+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]

@@ -76,7 +76,7 @@
    "id": "e30df41d-c1bb-4266-9b12-191d2fba9757",
    "stage": "Fecha 1 (Gr. E)",
    "match_date": "2026-12-02T02:00:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 0,
    "away_goals": 2,
    "home_team": {
@@ -5732,7 +5732,7 @@
    "id": "dd4ed1db-a352-4a74-a712-2f7aabf2b72e",
    "stage": "Final (Ida)",
    "match_date": "2026-12-03T02:00:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 1,
    "away_goals": 3,
    "home_team": {
@@ -5750,7 +5750,7 @@
    "id": "52790d3b-7c9d-431f-ab4e-57b9f6027e98",
    "stage": "Final (Vuelta)",
    "match_date": "2026-12-03T02:30:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 4,
    "away_goals": 1,
    "home_team": {
