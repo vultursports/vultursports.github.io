@@ -138,5 +138,19 @@
   "rival": "UNITED MITO FC",
   "jugado": "2026-12-02T02:30:00Z",
   "detectado": "2026-12-02T15:02:53+00:00"
+ },
+ {
+  "liga": "vpn",
+  "partido": "vpn-785752",
+  "rival": "Almagro eSports",
+  "jugado": "2026-12-03T02:30:00Z",
+  "detectado": "2026-12-03T03:43:57+00:00"
+ },
+ {
+  "liga": "vpn",
+  "partido": "vpn-785774",
+  "rival": "All Boys Cantera",
+  "jugado": "2026-12-03T02:59:00Z",
+  "detectado": "2026-12-03T03:43:57+00:00"
  }
 ]

@@ -40,7 +40,7 @@
    "active": true,
    "champion": false,
    "finish": {
-    "position": 5,
+    "position": 8,
     "teamsCount": 42,
     "ofLabel": "de 42",
     "detail": "33 pts"
@@ -58,15 +58,15 @@
    "stats": [
     {
      "label": "PJ",
-     "value": "14"
+     "value": "16"
     },
     {
      "label": "G-E-P",
-     "value": "10-3-1"
+     "value": "10-3-3"
     },
     {
      "label": "Goles",
-     "value": "22:6"
+     "value": "23:9"
     },
     {
      "label": "PTS",
@@ -87,9 +87,11 @@
     "D",
     "W",
     "W",
-    "D"
+    "D",
+    "L",
+    "L"
    ],
-   "formLabel": "14 partidos: 10 ganados, 3 empatados, 1 perdidos",
+   "formLabel": "16 partidos: 10 ganados, 3 empatados, 3 perdidos",
    "lastMatch": null,
    "squadLabel": "17 jugadores utilizados",
    "stars": [
@@ -147,7 +149,7 @@
     {
      "key": "appearances",
      "label": "Más partidos",
-     "value": "13",
+     "value": "15",
      "unit": "PJ",
      "player": {
       "id": 277620,
