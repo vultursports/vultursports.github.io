@@ -13083,7 +13083,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -13092,7 +13092,8 @@
     "rating": 5.4,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    }
   ]
  },
@@ -13428,7 +13429,7 @@
   },
   "stats": [
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -13437,10 +13438,11 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
-    "alias": "",
+    "alias": "Bot 2",
     "alias_id": "None",
     "posicion": "LD",
     "goles": 0,
@@ -13449,7 +13451,8 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
     "alias": "Santa GB",
@@ -13536,7 +13539,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 3",
     "alias_id": "None",
     "posicion": "DC",
     "goles": 0,
@@ -13545,7 +13548,8 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
     "alias": "Fenomeno101",
@@ -13691,7 +13695,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "LD",
     "goles": 0,
@@ -13700,10 +13704,11 @@
     "rating": 6.5,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
-    "alias": "",
+    "alias": "Bot 2",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -13712,7 +13717,8 @@
     "rating": 5.7,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    }
   ]
  },
@@ -13738,7 +13744,7 @@
   },
   "stats": [
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -13747,7 +13753,8 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
     "alias": "angeldurazno",
@@ -14633,7 +14640,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -14642,7 +14649,8 @@
     "rating": 5.6,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    }
   ]
  },
@@ -15133,7 +15141,7 @@
   },
   "stats": [
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -15142,7 +15150,8 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
     "alias": "Corona_ruso",
@@ -15288,7 +15297,7 @@
   },
   "stats": [
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -15297,7 +15306,8 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
     "alias": "Corona_ruso",
@@ -19323,7 +19333,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "DFC",
     "goles": 0,
@@ -19332,7 +19342,8 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
     "alias": "Corona_ruso",
@@ -20335,7 +20346,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "DFC",
     "goles": 0,
@@ -20344,7 +20355,8 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
     "alias": "VSP-M4tiu",
@@ -25586,7 +25598,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -25595,7 +25607,8 @@
     "rating": 5.7,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    }
   ]
  },
@@ -31940,7 +31953,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "DFC",
     "goles": 0,
@@ -31949,7 +31962,8 @@
     "rating": 6.6,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
     "alias": "gonzakraljevich",
@@ -34120,7 +34134,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "canflecto12",
     "alias_id": "None",
     "posicion": "MC",
     "goles": 0,
@@ -34156,7 +34170,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Txrooooo",
     "alias_id": "None",
     "posicion": "MC",
     "goles": 0,
@@ -34192,7 +34206,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Corona_ruso",
     "alias_id": "None",
     "posicion": "DFC",
     "goles": 0,
@@ -34359,7 +34373,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Corona_ruso",
     "alias_id": "None",
     "posicion": "DFC",
     "goles": 0,
@@ -34490,7 +34504,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Corona_ruso",
     "alias_id": "None",
     "posicion": "DFC",
     "goles": 0,
@@ -34667,7 +34681,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Corona_ruso",
     "alias_id": "None",
     "posicion": "DFC",
     "goles": 0,
@@ -34774,7 +34788,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Txrooooo",
     "alias_id": "None",
     "posicion": "MC",
     "goles": 0,
@@ -34834,7 +34848,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Corona_ruso",
     "alias_id": "None",
     "posicion": "DFC",
     "goles": 0,
@@ -35005,7 +35019,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "canflecto12",
     "alias_id": "None",
     "posicion": "MC",
     "goles": 0,
@@ -35065,7 +35079,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Corona_ruso",
     "alias_id": "None",
     "posicion": "DFC",
     "goles": 0,
@@ -35160,7 +35174,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "canflecto12",
     "alias_id": "None",
     "posicion": "MC",
     "goles": 0,
@@ -35220,7 +35234,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Corona_ruso",
     "alias_id": "None",
     "posicion": "DFC",
     "goles": 0,
@@ -35665,7 +35679,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -35674,7 +35688,8 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    }
   ]
  },
@@ -35820,7 +35835,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -35829,7 +35844,8 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    }
   ]
  },
@@ -39167,7 +39183,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "Bot 1",
     "alias_id": "None",
     "posicion": "POR",
     "goles": 0,
@@ -39176,10 +39192,11 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
-    "alias": "",
+    "alias": "Bot 2",
     "alias_id": "None",
     "posicion": "LD",
     "goles": 0,
@@ -39188,10 +39205,11 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    },
    {
-    "alias": "",
+    "alias": "Bot 3",
     "alias_id": "None",
     "posicion": "DC",
     "goles": 0,
@@ -39200,7 +39218,8 @@
     "rating": 6.0,
     "amarillas": 0,
     "rojas": 0,
-    "valla_invicta": false
+    "valla_invicta": false,
+    "bot": true
    }
   ]
  },
@@ -43954,7 +43973,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "joaquinporta",
     "alias_id": "None",
     "posicion": "MC",
     "goles": 0,
@@ -44109,7 +44128,7 @@
     "valla_invicta": false
    },
    {
-    "alias": "",
+    "alias": "PipaMaidana",
     "alias_id": "None",
     "posicion": "MC",
     "goles": 0,
