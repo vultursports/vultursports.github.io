@@ -4586,7 +4586,9 @@
   "premium.user_has_active_subscription": "Ya tienes una suscripción a VPN Premium. Puedes verla, o cancelarla, en Ajustes.",
   "infraction.team_folded": "Baja de equipo",
   "standings.team_withdrawn": "Retirado",
-  "standings.team_withdrawn_tooltip": "Este equipo se retiró de la competición. Sus partidos pendientes pueden haberse dado por ganados a sus rivales."
+  "standings.team_withdrawn_tooltip": "Este equipo se retiró de la competición. Sus partidos pendientes pueden haberse dado por ganados a sus rivales.",
+  "premium.card_only_question": "¿Solo tienes tarjeta?",
+  "premium.card_only_buy_months": "Compra meses sueltos"
  },
  "league": {
   "url": "liga-argentina-4ta-division",
@@ -92343,7 +92345,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1796335268623,
+ "now": 1796338901060,
  "language": "es",
  "groups": [
   {
