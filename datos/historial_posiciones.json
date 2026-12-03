@@ -343,6 +343,31 @@
     "familiadefensor": 20
    },
    "pj_max": 19
+  },
+  "2026-12-03": {
+   "pos": {
+    "infinitx": 1,
+    "pueblomanya": 2,
+    "attlasesports": 3,
+    "allboyscantera": 4,
+    "vidonbarcba": 5,
+    "almacriolla": 6,
+    "atorrantesfc": 7,
+    "vultursports": 8,
+    "nhp20": 9,
+    "lablancafc": 10,
+    "celestiales": 11,
+    "interiorsad": 12,
+    "almirantebrown": 13,
+    "jovatosjuniors": 14,
+    "deportivofumeta": 15,
+    "familiatorque": 16,
+    "lmjesports": 17,
+    "claypoleesp": 18,
+    "cacolegiales": 19,
+    "familiadefensor": 20
+   },
+   "pj_max": 19
   }
  },
  "lva-1d8d2b5c": {
@@ -998,6 +1023,16 @@
    "pj_max": 0
   },
   "2026-12-02": {
+   "pos": {
+    "unitedmitofc": 1,
+    "celestiales": 2,
+    "vultursports": 3,
+    "mqsaviofc": 4,
+    "losandesfc": 5
+   },
+   "pj_max": 3
+  },
+  "2026-12-03": {
    "pos": {
     "unitedmitofc": 1,
     "celestiales": 2,
