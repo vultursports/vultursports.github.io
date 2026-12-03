@@ -999,13 +999,13 @@
   },
   "2026-12-02": {
    "pos": {
-    "vultursports": 1,
-    "unitedmitofc": 2,
-    "celestiales": 3,
+    "unitedmitofc": 1,
+    "celestiales": 2,
+    "vultursports": 3,
     "mqsaviofc": 4,
     "losandesfc": 5
    },
-   "pj_max": 1
+   "pj_max": 3
   }
  }
 }
