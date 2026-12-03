@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-03T16:01:11+00:00",
+  "actualizado": "2026-12-03T17:01:52+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -550,14 +550,14 @@
     "pos": 12,
     "equipo": "CAEU",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/4b1f6c81f5a6d9533bdf96167f188b40_thumb.png",
-    "pj": 16,
-    "g": 6,
+    "pj": 17,
+    "g": 7,
     "e": 1,
     "p": 9,
-    "gf": 21,
+    "gf": 22,
     "gc": 27,
-    "dg": -6,
-    "pts": 19,
+    "dg": -5,
+    "pts": 22,
     "zona": null,
     "pos_fuente": 12,
     "pos_ant_fuente": 12,
@@ -640,14 +640,14 @@
     "pos": 17,
     "equipo": "Huracan eSports",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/02c39e76634eb6762bcb84338823940e_thumb.png",
-    "pj": 15,
-    "g": 4,
+    "pj": 16,
+    "g": 5,
     "e": 1,
     "p": 10,
-    "gf": 14,
+    "gf": 15,
     "gc": 27,
-    "dg": -13,
-    "pts": 13,
+    "dg": -12,
+    "pts": 16,
     "zona": null,
     "pos_fuente": 17,
     "pos_ant_fuente": 17,
@@ -658,13 +658,13 @@
     "pos": 18,
     "equipo": "Inter Regional",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/91a3faed7b6e3832dbdd812142af50d9_thumb.png",
-    "pj": 15,
+    "pj": 17,
     "g": 3,
     "e": 3,
-    "p": 9,
+    "p": 11,
     "gf": 12,
-    "gc": 24,
-    "dg": -12,
+    "gc": 26,
+    "dg": -14,
     "pts": 12,
     "zona": null,
     "pos_fuente": 18,
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-03T16:01:55+00:00",
+  "actualizado": "2026-12-03T17:02:39+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -822,7 +822,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-03T16:02:27+00:00",
+  "actualizado": "2026-12-03T17:03:15+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]
