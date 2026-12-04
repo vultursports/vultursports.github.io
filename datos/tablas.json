@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-04T11:00:57+00:00",
+  "actualizado": "2026-12-04T12:01:01+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-04T11:01:33+00:00",
+  "actualizado": "2026-12-04T12:01:38+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -743,6 +743,22 @@
   "filas": [
    {
     "pos": 1,
+    "equipo": "Vultur Sports",
+    "escudo": "https://i.ibb.co/ymxKzdx2/VULTUR.png",
+    "pj": 3,
+    "g": 2,
+    "e": 1,
+    "p": 0,
+    "gf": 5,
+    "gc": 0,
+    "dg": 5,
+    "pts": 7,
+    "zona": "clasifica",
+    "es_vultur": true,
+    "mov": 2
+   },
+   {
+    "pos": 2,
     "equipo": "UNITED MITO FC",
     "escudo": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png",
     "pj": 3,
@@ -755,39 +771,23 @@
     "pts": 7,
     "zona": "clasifica",
     "es_vultur": false,
-    "mov": 3
-   },
-   {
-    "pos": 2,
-    "equipo": "Celestiales",
-    "escudo": "https://i.ibb.co/SDV2KbHK/1001534294.png",
-    "pj": 2,
-    "g": 1,
-    "e": 1,
-    "p": 0,
-    "gf": 1,
-    "gc": 0,
-    "dg": 1,
-    "pts": 4,
-    "zona": "clasifica",
-    "es_vultur": false,
-    "mov": -1
+    "mov": 2
    },
    {
     "pos": 3,
-    "equipo": "Vultur Sports",
-    "escudo": "https://i.ibb.co/ymxKzdx2/VULTUR.png",
-    "pj": 2,
+    "equipo": "Celestiales",
+    "escudo": "https://i.ibb.co/SDV2KbHK/1001534294.png",
+    "pj": 3,
     "g": 1,
     "e": 1,
-    "p": 0,
+    "p": 1,
     "gf": 1,
-    "gc": 0,
-    "dg": 1,
+    "gc": 4,
+    "dg": -3,
     "pts": 4,
     "zona": "clasifica",
-    "es_vultur": true,
-    "mov": 0
+    "es_vultur": false,
+    "mov": -2
    },
    {
     "pos": 4,
@@ -822,7 +822,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-04T11:02:24+00:00",
+  "actualizado": "2026-12-04T12:02:10+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]
