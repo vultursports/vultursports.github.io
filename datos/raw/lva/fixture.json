@@ -309,6 +309,24 @@
    }
   },
   {
+   "id": "380154a2-7bcc-4873-9d81-2db22ac63f4a",
+   "stage": "Fecha 2 (Gr. B)",
+   "match_date": "2026-12-02T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 3,
+   "away_goals": 0,
+   "home_team": {
+    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
+    "name": "Villa San Carlos",
+    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
+   },
+   "away_team": {
+    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
+    "name": "Sequence FC",
+    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
+   }
+  },
+  {
    "id": "4acfd193-7b2d-4d62-8229-1e7b2331fb02",
    "stage": "Fecha 2 (Gr. D)",
    "match_date": "2026-12-02T02:30:00+00:00",
@@ -324,24 +342,6 @@
     "id": "3d51b37d-5bba-42ca-a47e-599cb9f22f00",
     "name": "Vultur Sports",
     "logo_url": "https://i.ibb.co/ymxKzdx2/VULTUR.png"
-   }
-  },
-  {
-   "id": "380154a2-7bcc-4873-9d81-2db22ac63f4a",
-   "stage": "Fecha 2 (Gr. B)",
-   "match_date": "2026-12-02T02:30:00+00:00",
-   "status": "pending_approval",
-   "home_goals": 3,
-   "away_goals": 0,
-   "home_team": {
-    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
-    "name": "Villa San Carlos",
-    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
-   },
-   "away_team": {
-    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
-    "name": "Sequence FC",
-    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
    }
   },
   {
@@ -615,6 +615,24 @@
    }
   },
   {
+   "id": "04233eca-1780-4833-b6f1-9559dfb8858e",
+   "stage": "Fecha 4 (Gr. E)",
+   "match_date": "2026-12-04T02:00:00+00:00",
+   "status": "pending_approval",
+   "home_goals": 2,
+   "away_goals": 1,
+   "home_team": {
+    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
+    "name": "Virge Nes",
+    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
+   },
+   "away_team": {
+    "id": "a51212ad-2335-47fb-93e6-1e49647feb09",
+    "name": "MARPLA FC",
+    "logo_url": "https://i.ibb.co/LdRJTwTB/Whats-App-Image-2026-10-19-at-10-13-33-PM.png"
+   }
+  },
+  {
    "id": "22aa5408-615d-46fe-9b8a-ba5f7a741b58",
    "stage": "Fecha 4 (Gr. D)",
    "match_date": "2026-12-04T02:00:00+00:00",
@@ -666,24 +684,6 @@
     "id": "a8f4b47b-cb46-4215-9778-525037cd0ffe",
     "name": "Los Andes FC",
     "logo_url": "https://i.ibb.co/KQ805Qf/Whats-App-Image-2026-05-15-at-00-12-08.jpg"
-   }
-  },
-  {
-   "id": "04233eca-1780-4833-b6f1-9559dfb8858e",
-   "stage": "Fecha 4 (Gr. E)",
-   "match_date": "2026-12-04T02:00:00+00:00",
-   "status": "pending_approval",
-   "home_goals": 2,
-   "away_goals": 1,
-   "home_team": {
-    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
-    "name": "Virge Nes",
-    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
-   },
-   "away_team": {
-    "id": "a51212ad-2335-47fb-93e6-1e49647feb09",
-    "name": "MARPLA FC",
-    "logo_url": "https://i.ibb.co/LdRJTwTB/Whats-App-Image-2026-10-19-at-10-13-33-PM.png"
    }
   },
   {

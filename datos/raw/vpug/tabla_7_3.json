@@ -137,6 +137,24 @@
   {
    "posicion": 7,
    "club": {
+    "id": 126,
+    "nombre": "Vidon Bar CBA",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
+   },
+   "pj": 16,
+   "g": 10,
+   "e": 2,
+   "p": 4,
+   "gf": 15,
+   "gc": 8,
+   "dg": 7,
+   "descuento": 0,
+   "pts": 32,
+   "zona": "REDUCIDO"
+  },
+  {
+   "posicion": 8,
+   "club": {
     "id": 124,
     "nombre": "ALMA CRIOLLA",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
@@ -153,7 +171,7 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 8,
+   "posicion": 9,
    "club": {
     "id": 115,
     "nombre": "AtorrantesFC",
@@ -168,24 +186,6 @@
    "dg": 5,
    "descuento": 0,
    "pts": 30,
-   "zona": "REDUCIDO"
-  },
-  {
-   "posicion": 9,
-   "club": {
-    "id": 126,
-    "nombre": "Vidon Bar CBA",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
-   },
-   "pj": 15,
-   "g": 9,
-   "e": 2,
-   "p": 4,
-   "gf": 14,
-   "gc": 8,
-   "dg": 6,
-   "descuento": 0,
-   "pts": 29,
    "zona": "REDUCIDO"
   },
   {
@@ -245,17 +245,17 @@
   {
    "posicion": 13,
    "club": {
-    "id": 139,
-    "nombre": "Celestiales",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1796410730577.webp"
+    "id": 137,
+    "nombre": "JOVATOS JUNIORS",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-137-1793991216536.webp"
    },
-   "pj": 15,
-   "g": 7,
-   "e": 1,
-   "p": 7,
+   "pj": 16,
+   "g": 6,
+   "e": 4,
+   "p": 6,
    "gf": 9,
-   "gc": 14,
-   "dg": -5,
+   "gc": 17,
+   "dg": -8,
    "descuento": 0,
    "pts": 22,
    "zona": null
@@ -263,19 +263,19 @@
   {
    "posicion": 14,
    "club": {
-    "id": 137,
-    "nombre": "JOVATOS JUNIORS",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-137-1793991216536.webp"
+    "id": 139,
+    "nombre": "Celestiales",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1796410730577.webp"
    },
-   "pj": 15,
+   "pj": 17,
    "g": 5,
-   "e": 4,
-   "p": 6,
-   "gf": 8,
-   "gc": 17,
+   "e": 3,
+   "p": 9,
+   "gf": 7,
+   "gc": 16,
    "dg": -9,
    "descuento": 0,
-   "pts": 19,
+   "pts": 18,
    "zona": null
   },
   {
@@ -323,17 +323,35 @@
    },
    "pj": 19,
    "g": 2,
-   "e": 4,
-   "p": 13,
+   "e": 5,
+   "p": 12,
    "gf": 8,
-   "gc": 15,
-   "dg": -7,
+   "gc": 14,
+   "dg": -6,
    "descuento": 0,
-   "pts": 10,
+   "pts": 11,
    "zona": null
   },
   {
    "posicion": 18,
+   "club": {
+    "id": 145,
+    "nombre": "CA Colegiales",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-145-1793989174427.webp"
+   },
+   "pj": 19,
+   "g": 0,
+   "e": 4,
+   "p": 15,
+   "gf": 0,
+   "gc": 21,
+   "dg": -21,
+   "descuento": 0,
+   "pts": 4,
+   "zona": "DESCENSO"
+  },
+  {
+   "posicion": 19,
    "club": {
     "id": 138,
     "nombre": "Claypole eSp",
@@ -351,7 +369,7 @@
    "zona": "DESCENSO"
   },
   {
-   "posicion": 19,
+   "posicion": 20,
    "club": {
     "id": 184,
     "nombre": "Familia Defensor",
@@ -363,24 +381,6 @@
    "p": 16,
    "gf": 2,
    "gc": 24,
-   "dg": -22,
-   "descuento": 0,
-   "pts": 3,
-   "zona": "DESCENSO"
-  },
-  {
-   "posicion": 20,
-   "club": {
-    "id": 145,
-    "nombre": "CA Colegiales",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-145-1793989174427.webp"
-   },
-   "pj": 19,
-   "g": 0,
-   "e": 3,
-   "p": 16,
-   "gf": 0,
-   "gc": 22,
    "dg": -22,
    "descuento": 0,
    "pts": 3,
