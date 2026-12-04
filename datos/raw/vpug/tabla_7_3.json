@@ -69,19 +69,55 @@
     "nombre": "Attlas eSports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
    },
-   "pj": 15,
-   "g": 11,
+   "pj": 16,
+   "g": 12,
    "e": 1,
    "p": 3,
-   "gf": 21,
+   "gf": 24,
    "gc": 7,
-   "dg": 14,
+   "dg": 17,
+   "descuento": 0,
+   "pts": 37,
+   "zona": "REDUCIDO"
+  },
+  {
+   "posicion": 4,
+   "club": {
+    "id": 153,
+    "nombre": "NHP 20",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
+   },
+   "pj": 16,
+   "g": 10,
+   "e": 4,
+   "p": 2,
+   "gf": 21,
+   "gc": 8,
+   "dg": 13,
    "descuento": 0,
    "pts": 34,
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 4,
+   "posicion": 5,
+   "club": {
+    "id": 129,
+    "nombre": "AllBoysCantera",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+   },
+   "pj": 16,
+   "g": 10,
+   "e": 3,
+   "p": 3,
+   "gf": 15,
+   "gc": 4,
+   "dg": 11,
+   "descuento": 0,
+   "pts": 33,
+   "zona": "REDUCIDO"
+  },
+  {
+   "posicion": 6,
    "club": {
     "id": 124,
     "nombre": "ALMA CRIOLLA",
@@ -99,61 +135,43 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 5,
-   "club": {
-    "id": 153,
-    "nombre": "NHP 20",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
-   },
-   "pj": 15,
-   "g": 9,
-   "e": 4,
-   "p": 2,
-   "gf": 20,
-   "gc": 8,
-   "dg": 12,
-   "descuento": 0,
-   "pts": 31,
-   "zona": "REDUCIDO"
-  },
-  {
-   "posicion": 6,
-   "club": {
-    "id": 129,
-    "nombre": "AllBoysCantera",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
-   },
-   "pj": 15,
-   "g": 9,
-   "e": 3,
-   "p": 3,
-   "gf": 14,
-   "gc": 4,
-   "dg": 10,
-   "descuento": 0,
-   "pts": 30,
-   "zona": "REDUCIDO"
-  },
-  {
    "posicion": 7,
    "club": {
-    "id": 126,
-    "nombre": "Vidon Bar CBA",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
+    "id": 141,
+    "nombre": "Vultur Sports",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp"
    },
-   "pj": 14,
+   "pj": 16,
    "g": 9,
    "e": 2,
-   "p": 3,
-   "gf": 14,
-   "gc": 7,
-   "dg": 7,
+   "p": 5,
+   "gf": 18,
+   "gc": 12,
+   "dg": 6,
    "descuento": 0,
    "pts": 29,
    "zona": "REDUCIDO"
   },
   {
    "posicion": 8,
+   "club": {
+    "id": 126,
+    "nombre": "Vidon Bar CBA",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
+   },
+   "pj": 15,
+   "g": 9,
+   "e": 2,
+   "p": 4,
+   "gf": 14,
+   "gc": 8,
+   "dg": 6,
+   "descuento": 0,
+   "pts": 29,
+   "zona": "REDUCIDO"
+  },
+  {
+   "posicion": 9,
    "club": {
     "id": 115,
     "nombre": "AtorrantesFC",
@@ -171,43 +189,43 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 9,
-   "club": {
-    "id": 141,
-    "nombre": "Vultur Sports",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp"
-   },
-   "pj": 15,
-   "g": 8,
-   "e": 2,
-   "p": 5,
-   "gf": 17,
-   "gc": 12,
-   "dg": 5,
-   "descuento": 0,
-   "pts": 26,
-   "zona": "REDUCIDO"
-  },
-  {
    "posicion": 10,
    "club": {
     "id": 162,
     "nombre": "Interior SAD",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp"
    },
-   "pj": 15,
+   "pj": 16,
    "g": 8,
    "e": 1,
-   "p": 6,
+   "p": 7,
    "gf": 11,
-   "gc": 13,
-   "dg": -2,
+   "gc": 16,
+   "dg": -5,
    "descuento": 0,
    "pts": 25,
    "zona": "REDUCIDO"
   },
   {
    "posicion": 11,
+   "club": {
+    "id": 179,
+    "nombre": "Almirante Brown",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-1443-1793679154880.webp"
+   },
+   "pj": 17,
+   "g": 7,
+   "e": 3,
+   "p": 7,
+   "gf": 12,
+   "gc": 23,
+   "dg": -11,
+   "descuento": 0,
+   "pts": 24,
+   "zona": null
+  },
+  {
+   "posicion": 12,
    "club": {
     "id": 155,
     "nombre": "La Blanca Fc",
@@ -225,7 +243,7 @@
    "zona": null
   },
   {
-   "posicion": 12,
+   "posicion": 13,
    "club": {
     "id": 139,
     "nombre": "Celestiales",
@@ -243,37 +261,19 @@
    "zona": null
   },
   {
-   "posicion": 13,
-   "club": {
-    "id": 179,
-    "nombre": "Almirante Brown",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-1443-1793679154880.webp"
-   },
-   "pj": 16,
-   "g": 6,
-   "e": 3,
-   "p": 7,
-   "gf": 11,
-   "gc": 23,
-   "dg": -12,
-   "descuento": 0,
-   "pts": 21,
-   "zona": null
-  },
-  {
    "posicion": 14,
    "club": {
     "id": 137,
     "nombre": "JOVATOS JUNIORS",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-137-1793991216536.webp"
    },
-   "pj": 14,
+   "pj": 15,
    "g": 5,
    "e": 4,
-   "p": 5,
+   "p": 6,
    "gf": 8,
-   "gc": 16,
-   "dg": -8,
+   "gc": 17,
+   "dg": -9,
    "descuento": 0,
    "pts": 19,
    "zona": null
@@ -285,13 +285,13 @@
     "nombre": "DeportivoFumeta",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-793-1793215711655.webp"
    },
-   "pj": 14,
+   "pj": 15,
    "g": 5,
    "e": 1,
-   "p": 8,
+   "p": 9,
    "gf": 11,
-   "gc": 15,
-   "dg": -4,
+   "gc": 16,
+   "dg": -5,
    "descuento": 0,
    "pts": 16,
    "zona": null
@@ -321,13 +321,13 @@
     "nombre": "LMJ eSports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-150-1793806728684.webp"
    },
-   "pj": 14,
+   "pj": 15,
    "g": 3,
    "e": 3,
-   "p": 8,
+   "p": 9,
    "gf": 9,
-   "gc": 16,
-   "dg": -7,
+   "gc": 17,
+   "dg": -8,
    "descuento": 0,
    "pts": 12,
    "zona": null
