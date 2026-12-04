@@ -173,5 +173,12 @@
   "rival": "JOVATOS JUNIORS",
   "jugado": "2026-12-03T01:30:00Z",
   "detectado": "2026-12-04T15:01:06+00:00"
+ },
+ {
+  "liga": "vpug",
+  "partido": "vpug-738",
+  "rival": "La Blanca Fc",
+  "jugado": "2026-12-04T01:30:00Z",
+  "detectado": "2026-12-04T16:01:09+00:00"
  }
 ]

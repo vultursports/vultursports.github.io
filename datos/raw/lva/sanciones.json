@@ -10,11 +10,11 @@
   "matches_count": 1,
   "match_applied_stage": "Fecha 5 (Gr. B)",
   "match_to_serve_stage": "Fecha 6",
-  "status": "pending",
+  "status": "served",
   "is_locked": true,
   "notes": "Asentada automáticamente desde el reporte del partido",
   "created_at": "2026-12-04T03:01:23.806891+00:00",
-  "updated_at": "2026-12-04T03:01:23.806891+00:00",
+  "updated_at": "2026-12-04T15:29:00.827+00:00",
   "player": {
    "id": "fc904552-c9c1-4813-9201-91cb04c32dec",
    "name": "Rodrigo Abreu",

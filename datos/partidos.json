@@ -37873,7 +37873,7 @@
   "fecha_utc": "2026-11-11T01:30:00Z",
   "local": true,
   "rival": {
-   "nombre": "Celestiales",
+   "nombre": "LSN",
    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1793568971772.webp"
   },
   "gf": 2,
@@ -44802,15 +44802,179 @@
    "nombre": "La Blanca Fc",
    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-155-1793989269922.webp"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 2,
+  "gc": 1,
+  "estado": "finalizado",
   "url_origen": "https://vpugvirtualprouruguaygaming.com/partidos/738",
   "temporada": {
    "clave": "vpug-7-3",
    "nombre": "Tercera División 2026 T1"
   },
-  "stats": []
+  "stats": [
+   {
+    "alias": "VSP-Ch4cKaL",
+    "alias_id": "837",
+    "nombre": "ARIELORTEGA",
+    "posicion": "DC",
+    "goles": 1,
+    "asistencias": 1,
+    "mvp": true,
+    "rating": 8.1,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "-D1rty-Arg",
+    "alias_id": "1201",
+    "nombre": "Jonathan Cruz",
+    "posicion": "MCO",
+    "goles": 0,
+    "asistencias": 1,
+    "mvp": false,
+    "rating": 8,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "Tiro_loko12",
+    "alias_id": "1429",
+    "nombre": "Nicolas santana",
+    "posicion": "LI",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7.6,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "PipaMaidana",
+    "alias_id": "2142",
+    "nombre": "Alexis Maidana",
+    "posicion": "MC",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7.3,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "Bsperanza93",
+    "alias_id": "864",
+    "nombre": "Brahian Ariel Alcaraz Speranza",
+    "posicion": "LD",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7.2,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "xRagnar-_zZ",
+    "alias_id": "1407",
+    "nombre": "Ivan Aguirrez",
+    "posicion": "DC",
+    "goles": 1,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7.1,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "ByCrisMor09",
+    "alias_id": "846",
+    "nombre": "Cris Moreira",
+    "posicion": "MC",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "Zk__godd",
+    "alias_id": "845",
+    "nombre": "Zk__godd",
+    "posicion": "DFC",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 7,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "Corona_ruso",
+    "alias_id": "850",
+    "nombre": "Matías Fernández",
+    "posicion": "DFC",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 6.9,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "SoldierJah22",
+    "alias_id": "1115",
+    "nombre": "Lucas Gallo",
+    "posicion": "MC",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 6.8,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "MichaelGB1981",
+    "alias_id": "851",
+    "nombre": "Michael Gonzalez Bagilvo",
+    "posicion": "POR",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": 5.9,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   }
+  ],
+  "equipo_stats": {
+   "nosotros": {
+    "tiros": 6,
+    "pases": 178,
+    "pases_int": 201,
+    "entradas": 13,
+    "entradas_int": 21,
+    "atajadas": 1,
+    "nota": null
+   },
+   "rival": {
+    "tiros": 1,
+    "pases": 105,
+    "pases_int": 132,
+    "entradas": 13,
+    "entradas_int": 47,
+    "atajadas": 0,
+    "nota": null
+   }
+  }
  },
  {
   "id": "lva-4ffe9ab6-9d4c-4e29-ad6f-4af4384d430c",
