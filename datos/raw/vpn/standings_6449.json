@@ -24431,8 +24431,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-03T05:00:16.000Z",
-     "update_by": 134420,
+     "update_date": "2026-12-03T23:50:01.000Z",
+     "update_by": 81916,
      "game_id": 1,
      "awayTeam": {
       "url": "nerfeados-fc",
@@ -25457,8 +25457,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-03T05:00:16.000Z",
-     "update_by": 134420,
+     "update_date": "2026-12-03T23:50:01.000Z",
+     "update_by": 81916,
      "game_id": 1,
      "awayTeam": {
       "url": "nerfeados-fc",
@@ -32767,8 +32767,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-03T05:00:16.000Z",
-     "update_by": 134420,
+     "update_date": "2026-12-03T23:50:01.000Z",
+     "update_by": 81916,
      "game_id": 1,
      "awayTeam": {
       "url": "nerfeados-fc",
@@ -33793,8 +33793,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-03T05:00:16.000Z",
-     "update_by": 134420,
+     "update_date": "2026-12-03T23:50:01.000Z",
+     "update_by": 81916,
      "game_id": 1,
      "awayTeam": {
       "url": "nerfeados-fc",
@@ -92345,7 +92345,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1796338901060,
+ "now": 1796342520571,
  "language": "es",
  "groups": [
   {
