@@ -191,6 +191,24 @@
   {
    "posicion": 10,
    "club": {
+    "id": 179,
+    "nombre": "Almirante Brown",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-1443-1793679154880.webp"
+   },
+   "pj": 17,
+   "g": 8,
+   "e": 2,
+   "p": 7,
+   "gf": 13,
+   "gc": 23,
+   "dg": -10,
+   "descuento": 0,
+   "pts": 26,
+   "zona": "REDUCIDO"
+  },
+  {
+   "posicion": 11,
+   "club": {
     "id": 162,
     "nombre": "Interior SAD",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp"
@@ -204,24 +222,6 @@
    "dg": -5,
    "descuento": 0,
    "pts": 25,
-   "zona": "REDUCIDO"
-  },
-  {
-   "posicion": 11,
-   "club": {
-    "id": 179,
-    "nombre": "Almirante Brown",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-1443-1793679154880.webp"
-   },
-   "pj": 17,
-   "g": 7,
-   "e": 3,
-   "p": 7,
-   "gf": 12,
-   "gc": 23,
-   "dg": -11,
-   "descuento": 0,
-   "pts": 24,
    "zona": null
   },
   {
@@ -246,18 +246,18 @@
    "posicion": 13,
    "club": {
     "id": 139,
-    "nombre": "LSN",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1796405141877.webp"
+    "nombre": "Celestiales",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1796410730577.webp"
    },
    "pj": 15,
    "g": 7,
-   "e": 2,
-   "p": 6,
+   "e": 1,
+   "p": 7,
    "gf": 9,
-   "gc": 13,
-   "dg": -4,
+   "gc": 14,
+   "dg": -5,
    "descuento": 0,
-   "pts": 23,
+   "pts": 22,
    "zona": null
   },
   {

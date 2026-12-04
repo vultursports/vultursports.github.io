@@ -597,24 +597,6 @@
    }
   },
   {
-   "id": "519af856-1aeb-443b-a001-e9d08e9668bf",
-   "stage": "Fecha 4 (Gr. E)",
-   "match_date": "2026-12-04T02:00:00+00:00",
-   "status": "pending_approval",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
-    "name": "Attlas eSports",
-    "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
-   },
-   "away_team": {
-    "id": "3efe5a08-ccba-43e2-b155-2660e1d20c2d",
-    "name": "CELTA DEL VINO",
-    "logo_url": "https://i.ibb.co/Jh1GmLg/1001525369.png"
-   }
-  },
-  {
    "id": "1b0eaee6-7a5b-4156-811c-60d8fc3d938e",
    "stage": "Fecha 4 (Gr. C)",
    "match_date": "2026-12-04T02:00:00+00:00",
@@ -720,6 +702,24 @@
     "id": "b6e1e2b9-7214-4f49-9c7b-f2735422acd5",
     "name": "Predators  FC",
     "logo_url": "https://i.ibb.co/g22TRfX/1000536894.png"
+   }
+  },
+  {
+   "id": "519af856-1aeb-443b-a001-e9d08e9668bf",
+   "stage": "Fecha 4 (Gr. E)",
+   "match_date": "2026-12-04T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
+    "name": "Attlas eSports",
+    "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
+   },
+   "away_team": {
+    "id": "3efe5a08-ccba-43e2-b155-2660e1d20c2d",
+    "name": "CELTA DEL VINO",
+    "logo_url": "https://i.ibb.co/Jh1GmLg/1001525369.png"
    }
   },
   {
