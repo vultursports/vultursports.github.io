@@ -44831,9 +44831,9 @@
    "nombre": "Celestiales",
    "escudo": "https://i.ibb.co/SDV2KbHK/1001534294.png"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 4,
+  "gc": 0,
+  "estado": "finalizado",
   "url_origen": "https://ligavirtualargentina.com/fixture",
   "temporada": {
    "clave": "lva-b869d96a",
