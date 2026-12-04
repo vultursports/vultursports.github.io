@@ -180,5 +180,12 @@
   "rival": "La Blanca Fc",
   "jugado": "2026-12-04T01:30:00Z",
   "detectado": "2026-12-04T16:01:09+00:00"
+ },
+ {
+  "liga": "lva",
+  "partido": "lva-4ffe9ab6-9d4c-4e29-ad6f-4af4384d430c",
+  "rival": "Los Andes FC",
+  "jugado": "2026-12-04T02:00:00Z",
+  "detectado": "2026-12-04T21:02:12+00:00"
  }
 ]

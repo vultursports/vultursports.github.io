@@ -44988,9 +44988,9 @@
    "nombre": "Los Andes FC",
    "escudo": "https://i.ibb.co/KQ805Qf/Whats-App-Image-2026-05-15-at-00-12-08.jpg"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 1,
+  "gc": 0,
+  "estado": "finalizado",
   "url_origen": "https://ligavirtualargentina.com/fixture",
   "temporada": {
    "clave": "lva-b869d96a",
@@ -45264,6 +45264,28 @@
   },
   "stats": [],
   "equipo_stats": null
+ },
+ {
+  "id": "lva-11ebe596-bcd8-4202-bfa8-1f7448817c8a",
+  "liga": "lva",
+  "competencia_id": "lva-b869d96a",
+  "competencia": "Gloria Eterna",
+  "jornada": "Octavos de Final",
+  "fecha_utc": "2026-12-09T02:00:00Z",
+  "local": true,
+  "rival": {
+   "nombre": "Nacional de uy",
+   "escudo": "https://i.ibb.co/YBRkPk8Y/logos-1794106409795.png"
+  },
+  "gf": null,
+  "gc": null,
+  "estado": "programado",
+  "url_origen": "https://ligavirtualargentina.com/fixture",
+  "temporada": {
+   "clave": "lva-b869d96a",
+   "nombre": "Gloria Eterna"
+  },
+  "stats": []
  },
  {
   "id": "vpug-765",

@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-04T20:01:02+00:00",
+  "actualizado": "2026-12-04T21:01:03+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-04T20:01:49+00:00",
+  "actualizado": "2026-12-04T21:01:39+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -743,64 +743,64 @@
   "filas": [
    {
     "pos": 1,
-    "equipo": "Vultur Sports",
-    "escudo": "https://i.ibb.co/ymxKzdx2/VULTUR.png",
-    "pj": 3,
-    "g": 2,
+    "equipo": "UNITED MITO FC",
+    "escudo": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png",
+    "pj": 4,
+    "g": 3,
     "e": 1,
     "p": 0,
-    "gf": 5,
-    "gc": 0,
-    "dg": 5,
-    "pts": 7,
+    "gf": 12,
+    "gc": 1,
+    "dg": 11,
+    "pts": 10,
     "zona": "clasifica",
-    "es_vultur": true,
-    "mov": 2
+    "es_vultur": false,
+    "mov": 0
    },
    {
     "pos": 2,
-    "equipo": "UNITED MITO FC",
-    "escudo": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png",
-    "pj": 3,
-    "g": 2,
+    "equipo": "Vultur Sports",
+    "escudo": "https://i.ibb.co/ymxKzdx2/VULTUR.png",
+    "pj": 4,
+    "g": 3,
     "e": 1,
     "p": 0,
-    "gf": 4,
+    "gf": 6,
     "gc": 0,
-    "dg": 4,
-    "pts": 7,
+    "dg": 6,
+    "pts": 10,
     "zona": "clasifica",
-    "es_vultur": false,
-    "mov": 2
+    "es_vultur": true,
+    "mov": 1
    },
    {
     "pos": 3,
-    "equipo": "Celestiales",
-    "escudo": "https://i.ibb.co/SDV2KbHK/1001534294.png",
-    "pj": 3,
+    "equipo": "MQ SAVIO FC",
+    "escudo": "https://i.ibb.co/MvZxVzx/1001517874.jpg",
+    "pj": 4,
     "g": 1,
     "e": 1,
-    "p": 1,
+    "p": 2,
     "gf": 1,
-    "gc": 4,
-    "dg": -3,
+    "gc": 3,
+    "dg": -2,
     "pts": 4,
     "zona": "clasifica",
     "es_vultur": false,
-    "mov": -2
+    "mov": 1
    },
    {
     "pos": 4,
-    "equipo": "MQ SAVIO FC",
-    "escudo": "https://i.ibb.co/MvZxVzx/1001517874.jpg",
-    "pj": 3,
-    "g": 0,
+    "equipo": "Celestiales",
+    "escudo": "https://i.ibb.co/SDV2KbHK/1001534294.png",
+    "pj": 4,
+    "g": 1,
     "e": 1,
     "p": 2,
-    "gf": 0,
-    "gc": 3,
-    "dg": -3,
-    "pts": 1,
+    "gf": 2,
+    "gc": 12,
+    "dg": -10,
+    "pts": 4,
     "zona": null,
     "es_vultur": false,
     "mov": -2
@@ -809,20 +809,20 @@
     "pos": 5,
     "equipo": "Los Andes FC",
     "escudo": "https://i.ibb.co/KQ805Qf/Whats-App-Image-2026-05-15-at-00-12-08.jpg",
-    "pj": 2,
+    "pj": 4,
     "g": 0,
     "e": 0,
-    "p": 2,
+    "p": 4,
     "gf": 0,
-    "gc": 3,
-    "dg": -3,
+    "gc": 5,
+    "dg": -5,
     "pts": 0,
     "zona": null,
     "es_vultur": false,
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-04T20:02:18+00:00",
+  "actualizado": "2026-12-04T21:02:12+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]
