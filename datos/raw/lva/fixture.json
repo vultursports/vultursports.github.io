@@ -9,7 +9,7 @@
    "away_goals": 0,
    "home_team": {
     "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
-    "name": "Celestiales ",
+    "name": "Celestiales",
     "logo_url": "https://i.ibb.co/SDV2KbHK/1001534294.png"
    },
    "away_team": {
@@ -32,7 +32,7 @@
    },
    "away_team": {
     "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
-    "name": "Celestiales ",
+    "name": "Celestiales",
     "logo_url": "https://i.ibb.co/SDV2KbHK/1001534294.png"
    }
   }
@@ -268,7 +268,7 @@
    },
    "away_team": {
     "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
-    "name": "Celestiales ",
+    "name": "Celestiales",
     "logo_url": "https://i.ibb.co/SDV2KbHK/1001534294.png"
    }
   },
@@ -479,7 +479,7 @@
    "away_goals": 0,
    "home_team": {
     "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
-    "name": "Celestiales ",
+    "name": "Celestiales",
     "logo_url": "https://i.ibb.co/SDV2KbHK/1001534294.png"
    },
    "away_team": {
@@ -646,7 +646,7 @@
    },
    "away_team": {
     "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
-    "name": "Celestiales ",
+    "name": "Celestiales",
     "logo_url": "https://i.ibb.co/SDV2KbHK/1001534294.png"
    }
   },
@@ -780,7 +780,7 @@
    "id": "b147fb12-af32-4fd1-8f59-522d1c169b61",
    "stage": "Fecha 5 (Gr. E)",
    "match_date": "2026-12-04T02:30:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 0,
    "away_goals": 1,
    "home_team": {
@@ -929,7 +929,7 @@
    "away_goals": 4,
    "home_team": {
     "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
-    "name": "Celestiales ",
+    "name": "Celestiales",
     "logo_url": "https://i.ibb.co/SDV2KbHK/1001534294.png"
    },
    "away_team": {
@@ -1322,7 +1322,7 @@
    "id": "d390b46e-e379-46dd-a6ed-5cff8123d739",
    "stage": "Fecha 4",
    "match_date": "2026-12-04T02:00:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 0,
    "away_goals": 3,
    "home_team": {
@@ -1358,7 +1358,7 @@
    "id": "951fbc27-51bb-4fd2-b634-734901e59402",
    "stage": "Fecha 4",
    "match_date": "2026-12-04T02:00:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 2,
    "away_goals": 1,
    "home_team": {
@@ -1448,7 +1448,7 @@
    "id": "0983b310-0b58-4885-b4b7-928233a322d7",
    "stage": "Fecha 5",
    "match_date": "2026-12-04T02:30:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 2,
    "away_goals": 3,
    "home_team": {
@@ -1466,7 +1466,7 @@
    "id": "882daacd-d45f-4a19-9be2-f9d0f89cff56",
    "stage": "Fecha 5",
    "match_date": "2026-12-04T02:30:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 2,
    "away_goals": 1,
    "home_team": {
@@ -1481,39 +1481,21 @@
    }
   },
   {
-   "id": "6dd7ce6b-4730-4f04-8390-2cb9ec258b9b",
+   "id": "fdeaafb4-34c2-4167-bc90-f03790568e9c",
    "stage": "Fecha 6",
    "match_date": "2026-12-04T02:59:00+00:00",
    "status": "approved",
    "home_goals": 0,
    "away_goals": 1,
    "home_team": {
-    "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
-    "name": "LOS CHUKY FC",
-    "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
+    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
+    "name": "Sportivo Oeste",
+    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
    },
    "away_team": {
-    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
-    "name": "Platinum CA",
-    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
-   }
-  },
-  {
-   "id": "f6dbf24f-b5e0-4fcc-b047-dbc37ff541c1",
-   "stage": "Fecha 6",
-   "match_date": "2026-12-04T02:59:00+00:00",
-   "status": "approved",
-   "home_goals": 0,
-   "away_goals": 2,
-   "home_team": {
-    "id": "ec11a322-04f7-4e49-b325-3d06e6a3f716",
-    "name": "Hiroshimaa",
-    "logo_url": "https://i.ibb.co/cK8ZhSp1/logos-1794857365238.png"
-   },
-   "away_team": {
-    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
-    "name": "Club Atlético Libertad eSports",
-    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
+    "name": "Los CogeAbuelas",
+    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
    }
   },
   {
@@ -1535,12 +1517,30 @@
    }
   },
   {
+   "id": "6dd7ce6b-4730-4f04-8390-2cb9ec258b9b",
+   "stage": "Fecha 6",
+   "match_date": "2026-12-04T02:59:00+00:00",
+   "status": "approved",
+   "home_goals": 0,
+   "away_goals": 1,
+   "home_team": {
+    "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
+    "name": "LOS CHUKY FC",
+    "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
+   },
+   "away_team": {
+    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
+    "name": "Platinum CA",
+    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
+   }
+  },
+  {
    "id": "e21ab206-131e-4db8-8334-f1d9d2911b23",
    "stage": "Fecha 6",
    "match_date": "2026-12-04T02:59:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
+   "status": "pending_approval",
+   "home_goals": 1,
+   "away_goals": 4,
    "home_team": {
     "id": "91e0fffa-cc95-47b2-b1bc-df7c7a8fb2fb",
     "name": "Lomas Turbo FC",
@@ -1571,21 +1571,21 @@
    }
   },
   {
-   "id": "fdeaafb4-34c2-4167-bc90-f03790568e9c",
+   "id": "f6dbf24f-b5e0-4fcc-b047-dbc37ff541c1",
    "stage": "Fecha 6",
    "match_date": "2026-12-04T02:59:00+00:00",
    "status": "approved",
    "home_goals": 0,
-   "away_goals": 1,
+   "away_goals": 2,
    "home_team": {
-    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
-    "name": "Sportivo Oeste",
-    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
+    "id": "ec11a322-04f7-4e49-b325-3d06e6a3f716",
+    "name": "Hiroshimaa",
+    "logo_url": "https://i.ibb.co/cK8ZhSp1/logos-1794857365238.png"
    },
    "away_team": {
-    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
-    "name": "Los CogeAbuelas",
-    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
+    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
+    "name": "Club Atlético Libertad eSports",
+    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
    }
   },
   {
