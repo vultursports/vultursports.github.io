@@ -101,7 +101,7 @@
   {% for lado, e, g in [('a', c.a, c.ga), ('b', c.b, c.gb)] %}
   <div class="bk-eq{% if e.nos %} es-nos{% endif %}{% if c.avanza == lado %} avanza{% elif c.avanza %} queda{% endif %}">
     {% if e.escudo %}<img src="{{ e.escudo }}" alt="" width="20" height="20" loading="lazy">{% else %}<span class="sin-escudo chico" aria-hidden="true"></span>{% endif %}
-    <span class="bk-nombre">{{ e.nombre }}</span>
+    {% if e.pagina %}<a class="bk-nombre a-rival" href="{{ e.pagina }}">{{ e.nombre }}</a>{% else %}<span class="bk-nombre">{{ e.nombre }}</span>{% endif %}
     <b class="bk-gol">{{ g if g is not none else '' }}</b>
   </div>
   {% endfor %}

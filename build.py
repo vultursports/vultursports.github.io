@@ -839,6 +839,11 @@ def main():
         for f in t["filas"]:
             k = unir_riv.get(jug_mod.clave(f["equipo"]), jug_mod.clave(f["equipo"]))
             f["pagina"] = rivales[k]["pagina"] if (not f["es_vultur"] and k in rivales) else None
+        for r in t.get("eliminatoria") or []:   # llaves: cada equipo enlaza al rival, igual que en la tabla
+            for c in r["cruces"]:
+                for e in (c["a"], c["b"]):
+                    k = unir_riv.get(jug_mod.clave(e["nombre"]), jug_mod.clave(e["nombre"]))
+                    e["pagina"] = rivales[k]["pagina"] if (not e["nos"] and k in rivales) else None
     por_pagina = {r["pagina"]: r for r in rivales.values()}
     for p in partidos:
         p["rival_info"] = por_pagina.get(p.get("rival_pagina"))
