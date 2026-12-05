@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-05T18:01:20+00:00",
+  "actualizado": "2026-12-05T18:31:30+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-05T18:01:57+00:00",
+  "actualizado": "2026-12-05T18:32:06+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -822,7 +822,174 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-05T18:02:30+00:00",
+  "eliminatoria": [
+   {
+    "nombre": "Octavos de Final",
+    "cruces": [
+     {
+      "a": {
+       "nombre": "Villa San Carlos",
+       "escudo": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Inter Regional",
+       "escudo": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "UNITED MITO FC",
+       "escudo": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "CELTA DEL VINO",
+       "escudo": "https://i.ibb.co/Jh1GmLg/1001525369.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "Attlas eSports",
+       "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "MQ SAVIO FC",
+       "escudo": "https://i.ibb.co/MvZxVzx/1001517874.jpg",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "CLUB ATLÉTICO PELULGA",
+       "escudo": "https://i.ibb.co/5WGX3vvS/1000277359.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Fc Echeverria",
+       "escudo": "https://i.ibb.co/Mrhwfpm/1001273871.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "Deportivo Centro",
+       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Virge Nes",
+       "escudo": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "NHP 20",
+       "escudo": "https://i.ibb.co/N2fHVcXj/logos-1794105800606.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Sequence FC",
+       "escudo": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "Caja Fuerte FC",
+       "escudo": "https://i.ibb.co/wNQ1nVR7/Gemini-Generated-Image-fsdn0tfsdn0tfsdn.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "RICURA FC",
+       "escudo": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "Vultur Sports",
+       "escudo": "https://i.ibb.co/ymxKzdx2/VULTUR.png",
+       "nos": true
+      },
+      "b": {
+       "nombre": "Nacional de uy",
+       "escudo": "https://i.ibb.co/YBRkPk8Y/logos-1794106409795.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     }
+    ]
+   }
+  ],
+  "actualizado": "2026-12-05T18:32:40+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]
