@@ -349,8 +349,55 @@ section + section > .enc, .partidos + .enc { margin-top: 28px; }
 .elim-estado.fuera b { color: var(--plata); }
 .elim-grupos { margin: 8px 0 0; font-size: .82rem; color: var(--plata); }
 .pos-badge.elim b { font-size: 1.6rem; text-transform: uppercase; }
-.llave { margin: 6px 0 18px; max-width: 640px; }
-.llave .ci-titulo { margin-top: 14px; }
+/* Árbol de la fase eliminatoria. Celular: una lista por ronda (la nuestra primero).
+   Compu: columnas por ronda unidas con líneas, como un cuadro de copa. */
+.arbol-marco { margin: 10px 0 24px; }
+.bk-ronda + .bk-ronda { margin-top: 16px; }
+.bk-titulo { font: 800 1.05rem/1 var(--display); margin: 0 0 8px; color: var(--plata); text-transform: uppercase; letter-spacing: .04em; }
+.bk-titulo small { font: 600 .72rem/1 var(--texto); text-transform: none; letter-spacing: 0; color: var(--plata-osc); margin-left: 4px; }
+.bk-ronda.con-nos .bk-titulo { color: var(--hueso); }
+.bk-ronda.ultima .bk-titulo { color: var(--dorado); }
+.bk-col { display: flex; flex-direction: column; gap: 6px; }
+.bk-par { display: contents; }
+.bk-slot.nos { order: -1; }
+.bk-ronda.futura .bk-col { display: none; }
+.bk-llave { background: var(--asfalto-2); border: 1px solid var(--linea); }
+.bk-llave.nosotros { border-color: var(--rojo); background: linear-gradient(100deg, rgba(216,35,42,.26), rgba(216,35,42,.06) 70%), var(--asfalto-2); }
+.bk-meta { margin: 0; padding: 6px 10px 2px; font-size: .72rem; color: var(--plata); font-variant-numeric: tabular-nums; }
+.bk-llave.nosotros .bk-meta { color: #e9c9c9; }
+.bk-eq { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 5px 10px; font-size: .9rem; }
+.bk-eq:last-child { padding-bottom: 8px; }
+.bk-eq img, .bk-eq .sin-escudo.chico { width: 22px; height: 22px; object-fit: contain; }
+.bk-nombre { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bk-eq.es-nos .bk-nombre { color: #fff; font-weight: 700; }
+.bk-eq.avanza .bk-nombre { font-weight: 800; color: var(--hueso); }
+.bk-eq.queda { opacity: .5; }
+.bk-gol { font: 900 1.15rem/1 var(--display); color: var(--hueso); font-variant-numeric: tabular-nums; min-width: 1ch; text-align: right; }
+.bk-llave.vacia { display: grid; place-items: center; min-height: 64px; background: transparent; border-style: dashed; color: var(--plata-osc); font-size: .78rem; }
+.bk-ronda.ultima .bk-llave.vacia { border-color: rgba(201,162,74,.55); color: var(--dorado); }
+
+@media (min-width: 760px) {
+  .arbol-marco { overflow-x: auto; padding-bottom: 6px; scrollbar-color: var(--linea) transparent; }
+  .arbol { --gap: 34px; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(184px, 1fr); column-gap: var(--gap); min-width: min-content; }
+  .bk-ronda + .bk-ronda { margin-top: 0; }
+  .bk-ronda { display: flex; flex-direction: column; }
+  .bk-ronda.futura .bk-col { display: flex; }
+  .bk-titulo small { display: none; }
+  .bk-col { flex: 1; gap: 0; min-height: calc(var(--filas) * 88px); }
+  .bk-par { display: flex; flex-direction: column; flex: 1; position: relative; }
+  .bk-slot { flex: 1; display: flex; align-items: center; position: relative; padding: 6px 0; }
+  .bk-slot.nos { order: 0; }
+  .bk-slot > * { width: 100%; }
+  /* Líneas: cada par se une con un corchete hacia la llave de la ronda siguiente */
+  .bk-ronda:not(.ultima) .bk-par::after { content: ""; position: absolute; right: calc(var(--gap) / -2); top: 25%; bottom: 25%;
+    width: calc(var(--gap) / 2); border: 1px solid var(--linea); border-left: 0; }
+  .bk-ronda:not(.ultima) .bk-par.solo::after { top: 50%; bottom: auto; border-bottom: 0; }
+  .bk-ronda + .bk-ronda .bk-slot::before { content: ""; position: absolute; left: calc(var(--gap) / -2); top: 50%;
+    width: calc(var(--gap) / 2); border-top: 1px solid var(--linea); }
+  .bk-ronda + .bk-ronda .bk-slot.nos::before { border-top-color: var(--rojo); }
+  .bk-ronda:not(.ultima) .bk-slot.nos::after { content: ""; position: absolute; right: calc(var(--gap) / -2); top: 50%;
+    width: calc(var(--gap) / 2); border-top: 1px solid var(--rojo); z-index: 1; }
+}
 .cruces { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .cruce { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 10px;
   padding: 8px 10px; background: rgba(255,255,255,.03); border-left: 3px solid transparent; }

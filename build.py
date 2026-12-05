@@ -383,6 +383,49 @@ def ronda_txt(nombre: str) -> str:
 RONDA_CORTA = [("dieciseis", "16avos"), ("octavo", "Octavos"), ("cuarto", "Cuartos"), ("semi", "Semis"), ("final", "Final")]
 
 
+NOMBRE_POR_CRUCES = {1: "Final", 2: "Semifinal", 4: "Cuartos de final", 8: "Octavos de final", 16: "Dieciseisavos de final"}
+
+
+def arbol(rondas: list) -> list:
+    """Cuadro completo para dibujar el árbol: todas las rondas hasta la final (las que la LVA todavía
+    no publicó quedan con casilleros vacíos) y cada ronda ordenada para que los dos cruces que van a
+    la misma llave de la ronda siguiente queden juntos. Ese orden sale de los equipos que ya están en
+    la ronda siguiente; mientras no esté publicada, se respeta el orden de la LVA."""
+    if not rondas:
+        return []
+    n = len(rondas[0]["cruces"])
+    tam = [n]
+    while tam[-1] > 1:
+        tam.append((tam[-1] + 1) // 2)
+    cols = []
+    for k, cant in enumerate(tam):
+        if k < len(rondas):
+            r = rondas[k]
+            slots = list(r["cruces"]) + [None] * max(0, cant - len(r["cruces"]))
+            cols.append({"txt": r["txt"], "slots": slots, "publicada": True})
+        else:
+            nombre = NOMBRE_POR_CRUCES.get(cant, f"Ronda {k + 1}")
+            cols.append({"txt": nombre, "slots": [None] * cant, "publicada": False})
+    # De la última ronda publicada hacia atrás: los dos de la ronda anterior que alimentan cada llave, juntos
+    ids = lambda c: {c["a"]["nombre"], c["b"]["nombre"]} if c else set()
+    for k in range(len(cols) - 1, 0, -1):
+        previos, orden = list(cols[k - 1]["slots"]), []
+        for c in cols[k]["slots"]:
+            for _ in range(2):
+                x = next((p for p in previos if p and ids(p) & ids(c)), None)
+                if x:
+                    previos.remove(x)
+                orden.append(x)
+        # lugares sin dato: se completan con los que quedan, en el orden de la LVA
+        resto = iter(previos)
+        orden = [x if x is not None else next(resto, None) for x in orden][:len(cols[k - 1]["slots"])]
+        cols[k - 1]["slots"] = orden + list(resto)
+    for col in cols:
+        col["pares"] = [col["slots"][i:i + 2] for i in range(0, len(col["slots"]), 2)]
+        col["nos"] = any(c and c["nos"] for c in col["slots"])
+    return cols
+
+
 def fase_eliminatoria(t: dict, partidos_comp: list) -> None:
     """Copa con grupos y después llaves (la LVA publica los cruces en el fixture): nuestro estado en la
     fase eliminatoria. Solo se dice "eliminados" cuando la ronda siguiente ya está publicada y no
@@ -398,7 +441,10 @@ def fase_eliminatoria(t: dict, partidos_comp: list) -> None:
             for x in c["partidos"]:
                 d = a_local(x["fecha_utc"])
                 x["dia"], x["hora"] = d.strftime("%d/%m"), d.strftime("%H:%M")
-        r["cruces"].sort(key=lambda c: not c["nos"])   # el nuestro primero
+            jugados = all(x["ga"] is not None for x in c["partidos"]) if c["partidos"] else False
+            c["ga"] = sum(x["ga"] for x in c["partidos"]) if jugados else None
+            c["gb"] = sum(x["gb"] for x in c["partidos"]) if jugados else None
+    t["arbol"] = arbol(rondas)
     for f in t["filas"]:   # la fase de grupos terminó: las flechas de la última fecha no dicen nada
         f["mov"] = None
     nuestras = [i for i, r in enumerate(rondas) if any(c["nos"] for c in r["cruces"])]

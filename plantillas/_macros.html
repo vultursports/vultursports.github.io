@@ -108,11 +108,41 @@
 </li>
 {%- endmacro %}
 
-{% macro llave(t) -%}
-<div class="llave">
-  {% for r in t.eliminatoria|reverse %}
-  <h3 class="ci-titulo">{{ r.txt }}</h3>
-  <ul class="cruces">{% for c in r.cruces %}{{ cruce(c) }}{% endfor %}</ul>
+{# Llave dentro del árbol: fecha arriba y un renglón por equipo con su marcador #}
+{% macro bk_llave(c) -%}
+{% if c %}
+{% set p0 = c.partidos[0] %}
+<div class="bk-llave{% if c.nos %} nosotros{% endif %}{% if c.ga is not none %} jugada{% endif %}">
+  <p class="bk-meta">{% if c.partidos|length > 1 %}{% for x in c.partidos %}{% if not loop.first %} · {% endif %}{{ 'Ida' if loop.first else 'Vuelta' }} {% if x.ga is not none %}{{ x.ga }}-{{ x.gb }}{% else %}{{ x.dia }}{% endif %}{% endfor %}{% elif c.ga is not none %}Jugado el {{ p0.dia }}{% else %}<time datetime="{{ p0.fecha_utc }}">{{ p0.dia }} · {{ p0.hora }}</time>{% endif %}</p>
+  {% for lado, e, g in [('a', c.a, c.ga), ('b', c.b, c.gb)] %}
+  <div class="bk-eq{% if e.nos %} es-nos{% endif %}{% if c.avanza == lado %} avanza{% elif c.avanza %} queda{% endif %}">
+    {% if e.escudo %}<img src="{{ e.escudo }}" alt="" width="20" height="20" loading="lazy">{% else %}<span class="sin-escudo chico" aria-hidden="true"></span>{% endif %}
+    <span class="bk-nombre">{{ e.nombre }}</span>
+    <b class="bk-gol">{{ g if g is not none else '' }}</b>
+  </div>
   {% endfor %}
+</div>
+{% else %}
+<div class="bk-llave vacia"><span>Por definir</span></div>
+{% endif %}
+{%- endmacro %}
+
+{# Fase eliminatoria: árbol en la compu, lista por ronda en el celular #}
+{% macro llave(t) -%}
+<div class="arbol-marco">
+  <div class="arbol" style="--filas: {{ t.arbol[0].slots|length }}">
+    {% for col in t.arbol %}
+    <section class="bk-ronda{% if not col.publicada %} futura{% endif %}{% if col.nos %} con-nos{% endif %}{% if loop.last %} ultima{% endif %}" aria-label="{{ col.txt }}">
+      <h3 class="bk-titulo">{{ col.txt }}{% if not col.publicada %} <small>por definir</small>{% endif %}</h3>
+      <div class="bk-col">
+        {% for par in col.pares %}
+        <div class="bk-par{% if par|length == 1 %} solo{% endif %}">
+          {% for c in par %}<div class="bk-slot{% if c and c.nos %} nos{% endif %}">{{ bk_llave(c) }}</div>{% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+    {% endfor %}
+  </div>
 </div>
 {%- endmacro %}
