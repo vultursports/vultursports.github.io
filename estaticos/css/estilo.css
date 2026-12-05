@@ -835,8 +835,7 @@ a.dest-jug:hover .dest-nombre { color: var(--dorado); }
 .ver-todas:hover, .ver-todas[aria-pressed="true"] { color: var(--hueso); border-color: var(--plata); }
 @media (max-width: 999px) { .ver-todas { display: none; } }
 @media (min-width: 1000px) {
-  .todas-juntas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; align-items: start; }
-  .todas-juntas > :not(.comp) { grid-column: 1 / -1; }
+  .juntas-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; align-items: start; }
   .todas-juntas .selector-comp { display: none; }
   .todas-juntas .comp { margin-top: 18px; }
   .todas-juntas .tabla.completa .opc { display: none; }

@@ -320,12 +320,28 @@ VS.alCargar(() => {
   const pag = b.closest(".pagina");
   const paneles = [...pag.querySelectorAll('.comp[role="tabpanel"]')];
   const tabs = [...pag.querySelectorAll('.selector-comp [role="tab"]')];
+  // Todas juntas: dos columnas tipo collage; cada tabla va a la columna más corta, en orden,
+  // así una competencia larga (por ejemplo, una copa con eliminatorias) no deja huecos al lado.
+  const marca = document.createComment("tablas");
+  paneles[0].before(marca);
+  let cols = null;
+  const repartir = (on) => {
+    if (cols) { paneles.forEach((p) => marca.parentNode.insertBefore(p, marca)); cols.remove(); cols = null; }
+    if (!on) return;
+    cols = document.createElement("div");
+    cols.className = "juntas-cols";
+    const c = [document.createElement("div"), document.createElement("div")];
+    c.forEach((x) => cols.appendChild(x));
+    marca.after(cols);
+    paneles.forEach((p) => (c[0].offsetHeight <= c[1].offsetHeight ? c[0] : c[1]).appendChild(p));
+  };
   const poner = (on) => {
     b.setAttribute("aria-pressed", on);
     b.textContent = on ? "Ver de a una" : "Ver todas juntas";
     pag.classList.toggle("todas-juntas", on);
     const sel = tabs.find((t) => t.getAttribute("aria-selected") === "true") || tabs[0];
     paneles.forEach((p) => (p.hidden = !on && p.id !== sel.getAttribute("aria-controls")));
+    repartir(on);
   };
   b.addEventListener("click", () => {
     const on = b.getAttribute("aria-pressed") !== "true";
