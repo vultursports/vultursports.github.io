@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import forma, chip, tabla_pos, cierre %}
+{% from "_macros.html" import forma, chip, tabla_pos, cierre, llave %}
 {% block titulo %}{{ club }} | Tablas{% endblock %}
 {% block contenido %}
 <div class="pagina">
@@ -15,7 +15,7 @@
       {{ chip(t.liga_ui) }}
       <span class="sc-nombre">{{ t.corto }}</span>
       {% if t.final %}<span class="sc-final">Final</span>{% endif %}
-      {% if t.vultur %}<span class="sc-pos">{{ t.vultur.pos }}°</span>{% endif %}
+      {% if t.elim %}<span class="sc-pos">{{ t.elim.corto }}</span>{% elif t.vultur %}<span class="sc-pos">{{ t.vultur.pos }}°</span>{% endif %}
     </button>
     {% endfor %}
   </div>
@@ -25,10 +25,14 @@
     <header>
       {% if t.final %}<p class="sello-final">Torneo finalizado</p>{% endif %}
       <h2>{{ chip(t.liga_ui) }} {{ t.competencia }}</h2>
-      <p class="meta">{{ t.liga_ui.nombre }}{% if t.temporada %}, {{ t.temporada }}{% endif %}{% if t.jornadas %}, fecha {{ t.jornadas }}{% endif %}</p>
+      <p class="meta">{{ t.liga_ui.nombre }}{% if t.temporada %}, {{ t.temporada }}{% endif %}{% if t.elim %}, fase eliminatoria{% elif t.jornadas %}, fecha {{ t.jornadas }}{% endif %}</p>
       {% if t.forma %}<p class="forma-linea">{{ 'Cierre' if t.final else 'Forma' }} {{ forma(t.forma) }}</p>{% endif %}
     </header>
-    {% if t.final %}{{ cierre(t) }}<h3 class="ci-titulo">Tabla final</h3>{% endif %}
+    {% if t.elim %}
+    <p class="elim-estado{% if t.elim.fuera %} fuera{% endif %}"><b>{{ t.elim.titulo }}</b>{% if t.elim.texto %} {{ t.elim.texto }}{% endif %}</p>
+    {{ llave(t) }}
+    <h3 class="ci-titulo">Fase de grupos{% if t.elim.grupo %} · Grupo {{ t.elim.grupo }}{% endif %}</h3>
+    {% elif t.final %}{{ cierre(t) }}<h3 class="ci-titulo">Tabla final</h3>{% endif %}
     <div class="scroll-x">{{ tabla_pos(t, t.filas, completa=True) }}</div>
     {% if t.leyenda %}<p class="leyenda">{% for z, nombre in t.leyenda %}<span class="z z-{{ z }}"></span>{{ nombre }} {% endfor %}</p>{% endif %}
     <p class="fuente">Fuente: <a href="{{ t.url_origen }}" target="_blank" rel="noopener">tabla oficial de {{ t.liga_ui.nombre }}</a>. {% if t.final %}Tabla final al {{ t.cierre.fecha }}; queda hasta que empiece el próximo torneo.{% else %}Actualizada el {{ t.actualizado_txt }}.{% endif %}</p>

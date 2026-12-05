@@ -298,6 +298,55 @@ class DatosEA(unittest.TestCase):
         u = ea.unir(partidos, eas)
         self.assertEqual({k: m["id"] for k, m in u.items()}, {"a": "1", "b": "2", "d": "4"})
 
+    def test_amistoso_con_el_mismo_marcador(self):
+        """W.O. contra Los Andes FC (1-0) y a esa hora un amistoso contra JOVATOS JUNIORS que también
+        terminó 1-0: no es el partido de la liga."""
+        from conectores import ea
+        p = [self.liga("w", "2026-12-04T02:00:00Z", "Los Andes FC", 1, 0)]
+        amistoso = {**self.ea("1", "2026-12-04T02:38:00Z", "JOVATOS JUNIORS", 1, 0), "minutos": 93}
+        self.assertEqual(ea.unir(p, {"1": amistoso}), {})
+
+
+class EliminatoriaLva(unittest.TestCase):
+    """Copa con grupos y llaves: los cruces salen del fixture; avanza quien aparece en la ronda siguiente."""
+
+    def m(self, stage, a, b, fecha, ga=None, gb=None):
+        return {"stage": stage, "match_date": fecha, "status": "approved" if ga is not None else "scheduled",
+                "home_goals": ga, "away_goals": gb, "home_team": {"id": a, "name": a}, "away_team": {"id": b, "name": b}}
+
+    def test_rondas(self):
+        from conectores.lva import eliminatoria
+        self.assertIsNone(eliminatoria([self.m("Fecha 1 (Gr. D)", "Vultur Sports", "X", "2026-12-02T02:00:00+00:00", 1, 0)], "vultur sports"))
+        ms = [self.m("Fecha 5 (Gr. D)", "Vultur Sports", "X", "2026-12-04T02:00:00+00:00", 1, 0),
+              self.m("Octavos de Final", "Vultur Sports", "Y", "2026-12-09T02:00:00+00:00", 1, 1),
+              self.m("Octavos de Final", "Z", "W", "2026-12-09T02:00:00+00:00", 0, 2),
+              self.m("Cuartos de Final", "Y", "W", "2026-12-16T02:00:00+00:00")]
+        r = eliminatoria(ms, "vultur sports")
+        self.assertEqual([x["nombre"] for x in r], ["Octavos de Final", "Cuartos de Final"])
+        nuestro = r[0]["cruces"][0]
+        self.assertTrue(nuestro["a"]["nos"])
+        self.assertEqual(nuestro["avanza"], "b")   # 1-1, pero Y está en cuartos (penales)
+        self.assertIsNone(r[1]["cruces"][0]["avanza"])
+
+
+class WoLva(unittest.TestCase):
+    """La LVA carga algunos W.O. como un resultado más: 1-0 sin reporte, sin pruebas y sin estadísticas."""
+
+    def m(self, mid, hg, ag):
+        return {"id": mid, "status": "approved", "home_goals": hg, "away_goals": ag}
+
+    def test_wo(self):
+        from conectores.lva import es_wo
+        jugado = {"report_data": {}, "home_proof_url": "https://twitch.tv/x", "away_proof_url": None}
+        vacio = {"report_data": {}, "home_proof_url": None, "away_proof_url": ""}
+        ms = [self.m("a", 1, 0), self.m("b", 0, 4), self.m("c", 0, 0)]
+        rep = {"a": vacio, "b": jugado, "c": vacio}
+        self.assertTrue(es_wo(ms[0], rep, ms))
+        self.assertFalse(es_wo(ms[1], rep, ms))              # con pruebas: se jugó
+        self.assertFalse(es_wo(ms[2], rep, ms))              # 0-0 no es W.O.
+        self.assertFalse(es_wo(ms[0], {"a": vacio}, ms))     # torneo sin reportes (viejo): no se sabe
+        self.assertFalse(es_wo(ms[0], {}, ms))               # no se pudo consultar: no se marca
+
 
 
 class PrecisionSeApaga(unittest.TestCase):

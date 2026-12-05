@@ -85,6 +85,62 @@ VS.alCargar(() => {
   const prueba = new URLSearchParams(location.search).get("vivo");
   const canales = prueba ? [{ canal: prueba, jugador: prueba }] : JSON.parse(caja.dataset.canales || "[]");
   let mostrando = null;
+
+  // Pantalla encendida mientras se mira la transmisión (como YouTube): se pide al navegador que no
+  // apague la pantalla solo mientras el video se reproduce. El navegador la suelta sola al cambiar de
+  // pestaña o bloquear el celular; al volver, si sigue reproduciéndose, se vuelve a pedir.
+  let reproduciendo = false, bloqueo = null;
+  const pantalla = async () => {
+    if (!("wakeLock" in navigator)) return;
+    try {
+      if (reproduciendo && !bloqueo && document.visibilityState === "visible") {
+        bloqueo = await navigator.wakeLock.request("screen");
+        bloqueo.addEventListener("release", () => { bloqueo = null; });
+      } else if (!reproduciendo && bloqueo) {
+        const b = bloqueo; bloqueo = null; await b.release();
+      }
+    } catch (e) { bloqueo = null; /* sin permiso o batería baja: la pantalla se apaga como siempre */ }
+  };
+  const reproduce = (si) => { reproduciendo = si; pantalla(); };
+  document.addEventListener("visibilitychange", pantalla);
+
+  // Reproductor oficial de Twitch con su API (avisa cuándo se reproduce o se pausa). Si no carga,
+  // queda el reproductor simple y se considera "mirando" cuando la persona toca el video.
+  let apiTwitch = null;
+  const cargarApi = () => (apiTwitch ??= new Promise((ok, mal) => {
+    if (window.Twitch && window.Twitch.Player) return ok();
+    const s = document.createElement("script");
+    s.src = "https://player.twitch.tv/js/embed/v1.js";
+    s.onload = () => (window.Twitch && window.Twitch.Player ? ok() : mal());
+    s.onerror = mal;
+    document.head.appendChild(s);
+  }));
+  const video = caja.querySelector(".envivo-video");
+  const poner = async (canal) => {
+    reproduce(false);
+    video.innerHTML = "";
+    try {
+      await cargarApi();
+      if (mostrando !== canal) return;
+      const destino = document.createElement("div");
+      destino.id = "envivo-player";
+      video.appendChild(destino);
+      const p = new window.Twitch.Player(destino.id, { channel: canal, parent: [location.hostname], muted: true, width: "100%", height: "100%" });
+      p.addEventListener(window.Twitch.Player.PLAYING, () => reproduce(true));
+      [window.Twitch.Player.PAUSE, window.Twitch.Player.ENDED, window.Twitch.Player.OFFLINE]
+        .forEach((ev) => ev && p.addEventListener(ev, () => reproduce(false)));
+    } catch (e) {
+      if (mostrando !== canal) return;
+      video.innerHTML =
+        `<iframe src="https://player.twitch.tv/?channel=${encodeURIComponent(canal)}&parent=${location.hostname}&muted=true" title="Transmisión de ${VS.esc(canal)} en Twitch" allowfullscreen></iframe>`;
+    }
+  };
+  // Reproductor simple: tocar el video pasa el foco al reproductor (la página pierde el foco)
+  window.addEventListener("blur", () => {
+    const f = document.activeElement;
+    if (f && f.tagName === "IFRAME" && video.contains(f) && !window.Twitch?.Player) reproduce(true);
+  });
+
   const revisar = async () => {
     for (const { canal, jugador } of canales) {
       let vivo = false;
@@ -98,14 +154,13 @@ VS.alCargar(() => {
           mostrando = canal;
           caja.querySelector(".envivo-quien").textContent = `${jugador || canal} está transmitiendo ahora.`;
           caja.querySelector(".envivo-link").href = `https://www.twitch.tv/${canal}`;
-          caja.querySelector(".envivo-video").innerHTML =
-            `<iframe src="https://player.twitch.tv/?channel=${encodeURIComponent(canal)}&parent=${location.hostname}&muted=true" title="Transmisión de ${canal} en Twitch" allowfullscreen></iframe>`;
           caja.hidden = false;
+          poner(canal);
         }
         return;
       }
     }
-    if (mostrando) { caja.hidden = true; caja.querySelector(".envivo-video").innerHTML = ""; mostrando = null; }
+    if (mostrando) { caja.hidden = true; video.innerHTML = ""; mostrando = null; reproduce(false); }
   };
   revisar();
   VS.cadaTanto(revisar, 120e3);

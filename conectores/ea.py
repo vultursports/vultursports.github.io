@@ -178,7 +178,7 @@ def marcador_seguro(m: dict) -> tuple | None:
     if m.get("goles_recibidos") and tuple(m["goles_recibidos"]) == (m["gf"], m["gc"]):
         return m["gf"], m["gc"]
     return None
-MIN_PARECIDO_SIN_RESULTADO = 0.6
+MIN_PARECIDO = 0.6
 
 
 def _dt(iso: str) -> datetime:
@@ -192,6 +192,9 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
     - Se buscan los partidos de EA dentro del horario (de 5 minutos antes a 75 después) y se agrupan
       por rival. Si contra el mismo rival hubo más de un intento seguido (se salieron para reiniciar),
       vale el último completo: el de menos de 20 minutos no cuenta.
+    - Siempre con un rival de nombre parecido: un amistoso contra otro equipo a la misma hora y con
+      el mismo marcador no es el partido de la liga (JOVATOS JUNIORS 1-0 el 04/12/2026 a la hora del
+      W.O. contra Los Andes FC).
     - Con resultado de la liga: se une si coincide el marcador (el de EA o el de los goles de los
       jugadores, porque si alguien abandona EA pone 3-0 técnico). Si no coincide pero hubo reinicio
       contra ese rival, se une igual el último intento completo.
@@ -219,13 +222,13 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
                 continue
             m = completos[-1]   # si hubo reinicio, el último intento completo es el bueno
             sim = max(parecido(p["rival"]["nombre"], x["rival"]["nombre"]) for x in intentos)
+            if sim < MIN_PARECIDO:
+                continue
             if p.get("gf") is not None:
                 coincide = (p["gf"], p.get("gc")) in marcadores(m)
-                reinicio = len(intentos) > 1 and (sim >= MIN_PARECIDO_SIN_RESULTADO
-                                                  or any((p["gf"], p.get("gc")) in marcadores(x) for x in intentos))
-                if not (coincide or reinicio):
+                if not (coincide or len(intentos) > 1):
                     continue
-            elif sim < MIN_PARECIDO_SIN_RESULTADO or not marcador_seguro(m):
+            elif not marcador_seguro(m):
                 continue
             d = _dt(m["fecha_utc"]) - f
             pares.append((-sim, abs(d - timedelta(minutes=20)), p["id"], m["id"]))

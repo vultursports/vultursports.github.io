@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import forma, chip, fila_partido, tabla_pos, avatar, cierre %}
+{% from "_macros.html" import forma, chip, fila_partido, tabla_pos, avatar, cierre, cruce %}
 {% block contenido %}
 
 {% for proximo in tarjetas %}
@@ -90,6 +90,18 @@
       {{ cierre(t) }}
       {% if t.forma %}<p class="forma-linea">Cierre {{ forma(t.forma) }}</p>{% endif %}
       <p class="fuente"><a class="ver-tabla" href="/tablas/#comp-{{ t.id }}">Ver tabla final</a>. Fuente: <a href="{{ t.url_origen }}" target="_blank" rel="noopener">{{ t.liga_ui.nombre }}</a></p>
+    </article>
+    {% elif t.elim %}{% set E = t.elim %}
+    <article class="comp liga-{{ t.liga }}">
+      <header>
+        <h3>{{ chip(t.liga_ui) }} {{ t.competencia }}</h3>
+        <p class="pos-badge elim"><b>{{ E.corto }}</b>fase eliminatoria</p>
+      </header>
+      <p class="elim-estado{% if E.fuera %} fuera{% endif %}"><b>{{ E.titulo }}</b>{% if E.texto %} {{ E.texto }}{% endif %}</p>
+      {% if E.cruce %}<ul class="cruces">{{ cruce(E.cruce) }}</ul>{% endif %}
+      {% if t.vultur %}<p class="elim-grupos">Fase de grupos: {{ t.vultur.pos }}°{% if E.grupo %} del Grupo {{ E.grupo }}{% endif %}, {{ t.vultur.pts }} {{ 'punto' if t.vultur.pts == 1 else 'puntos' }}.</p>{% endif %}
+      {% if t.forma %}<p class="forma-linea">Forma {{ forma(t.forma) }}</p>{% endif %}
+      <p class="fuente"><a class="ver-tabla" href="/tablas/#comp-{{ t.id }}">Ver cruces y tabla</a>{% if E.partido %} · <a href="{{ E.partido.pagina }}">Detalles del partido</a>{% endif %}. Fuente: <a href="{{ t.url_origen }}" target="_blank" rel="noopener">{{ t.liga_ui.nombre }}</a></p>
     </article>
     {% else %}
     <article class="comp liga-{{ t.liga }}">

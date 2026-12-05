@@ -10,6 +10,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import parse_qs, urlparse
 
 import json
+import re
 
 from .base import RAW, guardar_raw
 
@@ -123,7 +124,8 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
             refs = texto.split("REFERENCIAS:", 1)[1].strip().split("\n")[:4] if "REFERENCIAS:" in texto else []
             tabla = next((t for t in filas if any(nombre_club in " ".join(r["celdas"]).lower() for r in t)), None)
             if tabla:
-                tablas.append(_tabla(tid, nombre, tabla, nombre_club, refs))
+                tablas.append({**_tabla(tid, nombre, tabla, nombre_club, refs),
+                               "eliminatoria": eliminatoria(fixture.get(tid), nombre_club)})
         # Tablas de los torneos nuestros que terminaron hace poco (se marcan como terminadas: solo
         # actualizan una tabla final que todavía se muestra, nunca vuelven a aparecer solas). Si el
         # torneo ya está completo y su tabla se leyó bien, queda anotado y no se consulta más.
@@ -141,7 +143,8 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
                     refs = texto.split("REFERENCIAS:", 1)[1].strip().split("\n")[:4] if "REFERENCIAS:" in texto else []
                     tabla = next((t for t in filas if any(nombre_club in " ".join(r["celdas"]).lower() for r in t)), None)
                     if tabla:
-                        tablas.append({**_tabla(tid, mios[tid][0], tabla, nombre_club, refs), "terminado": True})
+                        tablas.append({**_tabla(tid, mios[tid][0], tabla, nombre_club, refs), "terminado": True,
+                                       "eliminatoria": eliminatoria(fixture.get(tid), nombre_club)})
                         if _completo(fixture.get(tid)):
                             completos.add(tid)
             except Exception as e:
@@ -206,6 +209,8 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
         ids |= {p["id"][4:] for p in partidos_previos.values() if p.get("liga") == "lva"
                 and any(not s.get("alias") and s.get("alias_id") == "None" for s in p.get("stats") or [])}
         sin_cuenta = _pedir_sin_cuenta(pg, base_datos, team_id, ids)
+        reportes = _pedir_reportes(pg, base_datos, [m["id"] for tid, (_, ms) in mios.items() if tid in activos for m in ms
+                                                    if m["status"] == "approved"])
         nav.close()
 
     for tid, (nombre, ms) in mios.items():
@@ -220,13 +225,14 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
             # La LVA aprueba por adelantado los partidos de un equipo dado de baja: W.O.
             fecha = datetime.fromisoformat(m["match_date"])
             previo = partidos_previos.get(f"lva-{m['id']}") or {}
-            if estado == "finalizado" and (fecha > datetime.now(timezone.utc) or previo.get("estado") == "wo"):
-                estado = "wo"
-            jugado = estado in ("finalizado", "wo")
             vistos = {}
             for n, s in enumerate(stats_por_partido.get(m["id"], [])):
                 # sin duplicados por jugador; los registros sin cuenta en la LVA se conservan todos
                 vistos[s.get("player_id") or f"sin-jugador-{n}"] = _stat(s)
+            if estado == "finalizado" and (fecha > datetime.now(timezone.utc) or previo.get("estado") == "wo"
+                                           or (not vistos and es_wo(m, reportes, ms))):
+                estado = "wo"
+            jugado = estado in ("finalizado", "wo")
             _poner_nombres(list(vistos.values()), m["id"], sin_cuenta)
             partidos.append({
                 "id": f"lva-{m['id']}",
@@ -375,6 +381,42 @@ def _tabla(tid: str, nombre: str, filas: list, nombre_club: str, refs: list | No
     }
 
 
+def eliminatoria(matches: list | None, nombre_club: str) -> list | None:
+    """Fase eliminatoria de un torneo (copas con grupos y después llaves, como Gloria Eterna), tal como
+    la publica la LVA en el fixture: los partidos cuya fecha no es "Fecha N" ("Octavos de Final",
+    "Cuartos de Final", "Semifinal", "Final"...). Devuelve las rondas en orden, cada una con sus cruces
+    (uno o más partidos entre los mismos dos equipos, por si hay ida y vuelta).
+    Quién avanza no se calcula con los goles (la LVA no publica penales): avanza el equipo que aparece
+    en la ronda siguiente."""
+    llaves = [m for m in matches or [] if m.get("stage") and not re.match(r"\s*fecha\s*\d", m["stage"], re.I)]
+    if not llaves:
+        return None
+    rondas: dict[str, dict] = {}
+    for m in sorted(llaves, key=lambda m: m["match_date"]):
+        r = rondas.setdefault(m["stage"].strip(), {"nombre": m["stage"].strip(), "cruces": {}})
+        ids = frozenset((m["home_team"]["id"], m["away_team"]["id"]))
+        c = r["cruces"].setdefault(ids, {"equipos": [m["home_team"], m["away_team"]], "partidos": []})
+        jugado = m["status"] == "approved" and m.get("home_goals") is not None
+        a_es_local = m["home_team"]["id"] == c["equipos"][0]["id"]
+        ga, gb = (m["home_goals"], m["away_goals"]) if a_es_local else (m["away_goals"], m["home_goals"])
+        c["partidos"].append({"fecha_utc": m["match_date"].replace("+00:00", "Z"),
+                              "ga": ga if jugado else None, "gb": gb if jugado else None})
+    lista = list(rondas.values())
+    for i, r in enumerate(lista):
+        siguientes = {e["id"] for x in lista[i + 1:] for c in x["cruces"].values() for e in c["equipos"]}
+        cruces = []
+        for c in r["cruces"].values():
+            a, b = c["equipos"]
+            avanza = "a" if a["id"] in siguientes and b["id"] not in siguientes else (
+                "b" if b["id"] in siguientes and a["id"] not in siguientes else None)
+            cruces.append({
+                "a": {"nombre": a["name"].strip(), "escudo": a.get("logo_url"), "nos": nombre_club in a["name"].lower()},
+                "b": {"nombre": b["name"].strip(), "escudo": b.get("logo_url"), "nos": nombre_club in b["name"].lower()},
+                "partidos": c["partidos"], "avanza": avanza})
+        r["cruces"] = cruces
+    return lista
+
+
 TOPS_LVA = {"GOLEADORES": "goles", "ASISTENCIAS": "asistencias", "MEJOR VALORACIÓN": "nota",
             "VALLAS INVICTAS": "vallas", "MVPS": "mvp"}
 
@@ -414,6 +456,45 @@ def _pedir_sin_cuenta(pg, base_datos: dict, team_id: str, ids: set) -> dict:
         except Exception as e:
             print("  aviso LVA jugadores sin cuenta:", e)
     return out
+
+
+def _pedir_reportes(pg, base_datos: dict, ids: list) -> dict:
+    """match_id -> reporte y pruebas (video o transmisión) que cargaron los equipos en la LVA.
+    Si no se pueden pedir, queda vacío y no se marca ningún W.O."""
+    out: dict[str, dict] = {}
+    ids = sorted(set(ids))
+    if not ids or not base_datos:
+        return out
+    cab = {"apikey": base_datos["apikey"], "authorization": base_datos["authorization"]}
+    for i in range(0, len(ids), 40):
+        url = (f"{base_datos['url']}/rest/v1/matches?select=id,report_data,home_proof_url,away_proof_url"
+               f"&id=in.({','.join(ids[i:i + 40])})")
+        try:
+            r = pg.request.get(url, headers=cab)
+            for x in r.json() if r.ok else []:
+                out[x["id"]] = x
+        except Exception as e:
+            print("  aviso LVA reportes:", e)
+    return out
+
+
+def _con_pruebas(x: dict | None) -> bool:
+    return bool(x and (x.get("report_data") or (x.get("home_proof_url") or "").strip()
+                       or (x.get("away_proof_url") or "").strip()))
+
+
+def es_wo(m: dict, reportes: dict, ms: list) -> bool:
+    """W.O. que la LVA carga como un resultado más (Los Andes FC, 04/12/2026): aprobado 1-0 (o 0-1)
+    sin reporte, sin pruebas de ningún equipo y sin estadísticas de jugadores (esto último lo
+    verifica quien llama). Cada partido jugado tiene al menos una prueba (video o transmisión); por
+    eso solo se aplica en torneos donde nuestros otros partidos tienen reporte o pruebas (los torneos
+    viejos no las tenían y no se puede saber)."""
+    if m["status"] != "approved" or m["id"] not in reportes or _con_pruebas(reportes[m["id"]]):
+        return False
+    goles = sorted((m.get("home_goals") or 0, m.get("away_goals") or 0))
+    if goles[0] != 0 or goles[1] == 0:   # 0-0, 1-1, etc.: no es un W.O.
+        return False
+    return any(_con_pruebas(reportes.get(x["id"])) for x in ms if x["id"] != m["id"])
 
 
 def _poner_nombres(stats: list, match_id: str, sin_cuenta: dict) -> None:

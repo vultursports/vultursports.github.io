@@ -375,6 +375,58 @@ def ventana(filas, alrededor=2):
     return filas[ini: ini + 2 * alrededor + 1]
 
 
+def ronda_txt(nombre: str) -> str:
+    """"Octavos de Final" -> "Octavos de final"."""
+    return nombre[:1].upper() + nombre[1:].lower()
+
+
+RONDA_CORTA = [("dieciseis", "16avos"), ("octavo", "Octavos"), ("cuarto", "Cuartos"), ("semi", "Semis"), ("final", "Final")]
+
+
+def fase_eliminatoria(t: dict, partidos_comp: list) -> None:
+    """Copa con grupos y después llaves (la LVA publica los cruces en el fixture): nuestro estado en la
+    fase eliminatoria. Solo se dice "eliminados" cuando la ronda siguiente ya está publicada y no
+    estamos; quién gana una llave empatada (penales) la LVA no lo publica, así que no se deduce."""
+    rondas = t.get("eliminatoria") or []
+    t["elim"] = None
+    if not rondas:
+        return
+    for r in rondas:
+        r["txt"] = ronda_txt(r["nombre"])
+        for c in r["cruces"]:
+            c["nos"] = c["a"]["nos"] or c["b"]["nos"]
+            for x in c["partidos"]:
+                d = a_local(x["fecha_utc"])
+                x["dia"], x["hora"] = d.strftime("%d/%m"), d.strftime("%H:%M")
+        r["cruces"].sort(key=lambda c: not c["nos"])   # el nuestro primero
+    for f in t["filas"]:   # la fase de grupos terminó: las flechas de la última fecha no dicen nada
+        f["mov"] = None
+    nuestras = [i for i, r in enumerate(rondas) if any(c["nos"] for c in r["cruces"])]
+    grupo = next((m.group(1) for p in partidos_comp if (m := re.search(r"\(Gr\.?\s*([A-Z0-9]+)\)", p["jornada"]))), None)
+    e = {"grupo": grupo, "cruce": None, "ronda": None}
+    if not nuestras:
+        e.update(titulo="Fase eliminatoria", corto="Afuera", texto=f"No clasificamos a {rondas[0]['txt'].lower()}.")
+    else:
+        i = nuestras[-1]
+        r = rondas[i]
+        c = next(c for c in r["cruces"] if c["nos"])
+        p_liga = next((p for p in partidos_comp if p["jornada"] == r["nombre"]), None)
+        jugado = all(x["ga"] is not None for x in c["partidos"])
+        corto = next((v for k, v in RONDA_CORTA if k in r["nombre"].lower()), r["txt"])
+        e.update(ronda=r, cruce=c, partido=p_liga)
+        if i + 1 < len(rondas):
+            e.update(titulo=f"Eliminados en {r['txt'].lower()}", corto="Eliminados", fuera=True)
+        elif jugado:
+            e.update(titulo=r["txt"], corto=corto)
+        elif i == 0:
+            e.update(titulo=f"Clasificados a {r['txt'].lower()}", corto=corto)
+        else:
+            e.update(titulo=f"En {r['txt'].lower()}", corto=corto)
+        rival = c["b"] if c["a"]["nos"] else c["a"]
+        e["rival"] = rival
+    t["elim"] = e
+
+
 def generar_ics(partidos, club) -> str:
     def f(dt):
         return dt.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
@@ -449,13 +501,22 @@ def main():
     for t in tablas:
         for f in t["filas"]:
             f["escudo"] = escudo_local(f.get("escudo"))[0]
+        for r in t.get("eliminatoria") or []:
+            for c in r["cruces"]:
+                for e in (c["a"], c["b"]):
+                    e["escudo"] = escudo_local(e.get("escudo"))[0]
     esc.guardar()
+    for t in tablas:
+        fase_eliminatoria(t, [p for p in partidos if p.get("competencia_id") == t["id"]])
 
+    rondas_elim = {t["id"]: {r["nombre"] for r in t.get("eliminatoria") or []} for t in tablas}
     pos_en = {t["id"]: ({jug_mod.clave(f["equipo"]): f["pos"] for f in t["filas"]}, len(t["filas"])) for t in tablas}
     for p in partidos:
         mapa, n = pos_en.get(p.get("competencia_id"), ({}, 0))
         p["pos_nos"] = next((f["pos"] for t in tablas if t["id"] == p.get("competencia_id") for f in t["filas"] if f["es_vultur"]), None)
         p["pos_rival"] = mapa.get(jug_mod.clave(p["rival"]["nombre"]))
+        if p["jornada"] in rondas_elim.get(p.get("competencia_id"), ()):
+            p["pos_nos"] = p["pos_rival"] = None   # partido de eliminación directa: la tabla de grupos ya no cuenta
 
     for p in partidos:
         p["empezo"] = p["dt"] <= ahora

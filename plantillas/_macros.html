@@ -91,3 +91,28 @@
   <path d="M16 6h32v14c0 12-7 21-16 21S16 32 16 20z M16 10H6c0 10 4 16 12 17 M48 10h10c0 10-4 16-12 17 M32 41v13 M22 62h20l-3-8H25z M18 62h28v8H18z"/>
 </svg>
 {%- endmacro %}
+
+{# Fase eliminatoria (copas con grupos y llaves): un cruce, con uno o más partidos (ida y vuelta) #}
+{% macro cruce(c) -%}
+{% set jugado = c.partidos|selectattr('ga', 'none')|list|length == 0 %}
+<li class="cruce{% if c.nos %} nosotros{% endif %}{% if c.avanza %} definido{% endif %}">
+  {% for lado, e in [('a', c.a), ('b', c.b)] %}
+  <span class="cr-eq cr-{{ lado }}{% if c.avanza == lado %} avanza{% elif c.avanza %} queda{% endif %}">
+    {% if e.escudo %}<img src="{{ e.escudo }}" alt="" width="24" height="24" loading="lazy">{% else %}<span class="sin-escudo chico" aria-hidden="true"></span>{% endif %}
+    <span class="cr-nombre">{{ e.nombre }}</span>
+  </span>
+  {% if lado == 'a' %}
+  <span class="cr-res">{% for x in c.partidos %}{% if x.ga is not none %}<b>{{ x.ga }}<i>–</i>{{ x.gb }}</b>{% else %}<time datetime="{{ x.fecha_utc }}">{{ x.dia }}<small>{{ x.hora }}</small></time>{% endif %}{% endfor %}</span>
+  {% endif %}
+  {% endfor %}
+</li>
+{%- endmacro %}
+
+{% macro llave(t) -%}
+<div class="llave">
+  {% for r in t.eliminatoria|reverse %}
+  <h3 class="ci-titulo">{{ r.txt }}</h3>
+  <ul class="cruces">{% for c in r.cruces %}{{ cruce(c) }}{% endfor %}</ul>
+  {% endfor %}
+</div>
+{%- endmacro %}
