@@ -92,22 +92,6 @@
 </svg>
 {%- endmacro %}
 
-{# Fase eliminatoria (copas con grupos y llaves): un cruce, con uno o más partidos (ida y vuelta) #}
-{% macro cruce(c) -%}
-{% set jugado = c.partidos|selectattr('ga', 'none')|list|length == 0 %}
-<li class="cruce{% if c.nos %} nosotros{% endif %}{% if c.avanza %} definido{% endif %}">
-  {% for lado, e in [('a', c.a), ('b', c.b)] %}
-  <span class="cr-eq cr-{{ lado }}{% if c.avanza == lado %} avanza{% elif c.avanza %} queda{% endif %}">
-    {% if e.escudo %}<img src="{{ e.escudo }}" alt="" width="24" height="24" loading="lazy">{% else %}<span class="sin-escudo chico" aria-hidden="true"></span>{% endif %}
-    <span class="cr-nombre">{{ e.nombre }}</span>
-  </span>
-  {% if lado == 'a' %}
-  <span class="cr-res">{% for x in c.partidos %}{% if x.ga is not none %}<b>{{ x.ga }}<i>–</i>{{ x.gb }}</b>{% else %}<time datetime="{{ x.fecha_utc }}">{{ x.dia }}<small>{{ x.hora }}</small></time>{% endif %}{% endfor %}</span>
-  {% endif %}
-  {% endfor %}
-</li>
-{%- endmacro %}
-
 {# Llave dentro del árbol: fecha arriba y un renglón por equipo con su marcador #}
 {% macro bk_llave(c) -%}
 {% if c %}

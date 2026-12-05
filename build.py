@@ -470,6 +470,18 @@ def fase_eliminatoria(t: dict, partidos_comp: list) -> None:
             e.update(titulo=f"En {r['txt'].lower()}", corto=corto)
         rival = c["b"] if c["a"]["nos"] else c["a"]
         e["rival"] = rival
+    # Camino a la final: cada ronda del cuadro y en cuál estamos
+    actual = next((k for k in range(len(t["arbol"]) - 1, -1, -1) if t["arbol"][k]["nos"]), None)
+    e["camino"] = []
+    for k, col in enumerate(t["arbol"]):
+        corto = next((v for kk, v in RONDA_CORTA if kk in col["txt"].lower()), col["txt"])
+        if actual is None or k > actual:
+            est = "futuro"
+        elif k < actual:
+            est = "hecho"
+        else:
+            est = "fuera" if e.get("fuera") else "actual"
+        e["camino"].append({"txt": corto, "estado": est})
     t["elim"] = e
 
 
