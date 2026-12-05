@@ -376,26 +376,27 @@ section + section > .enc, .partidos + .enc { margin-top: 28px; }
 .bk-llave.vacia { display: grid; place-items: center; min-height: 64px; background: transparent; border-style: dashed; color: var(--plata-osc); font-size: .78rem; }
 .bk-ronda.ultima .bk-llave.vacia { border-color: rgba(201,162,74,.55); color: var(--dorado); }
 
+/* Árbol solo con una competencia a la vez; en "todas juntas" queda la lista, como en el celular */
 @media (min-width: 760px) {
-  .arbol-marco { overflow-x: auto; padding-bottom: 6px; scrollbar-color: var(--linea) transparent; }
-  .arbol { --gap: 34px; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(184px, 1fr); column-gap: var(--gap); min-width: min-content; }
-  .bk-ronda + .bk-ronda { margin-top: 0; }
-  .bk-ronda { display: flex; flex-direction: column; }
-  .bk-ronda.futura .bk-col { display: flex; }
-  .bk-titulo small { display: none; }
-  .bk-col { flex: 1; gap: 0; min-height: calc(var(--filas) * 88px); }
-  .bk-par { display: flex; flex-direction: column; flex: 1; position: relative; }
-  .bk-slot { flex: 1; display: flex; align-items: center; position: relative; padding: 6px 0; }
-  .bk-slot.nos { order: 0; }
-  .bk-slot > * { width: 100%; }
+  .pagina:not(.todas-juntas) .arbol-marco { overflow-x: auto; padding-bottom: 6px; scrollbar-color: var(--linea) transparent; }
+  .pagina:not(.todas-juntas) .arbol { --gap: 34px; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(184px, 1fr); column-gap: var(--gap); min-width: min-content; }
+  .pagina:not(.todas-juntas) .bk-ronda + .bk-ronda { margin-top: 0; }
+  .pagina:not(.todas-juntas) .bk-ronda { display: flex; flex-direction: column; }
+  .pagina:not(.todas-juntas) .bk-ronda.futura .bk-col { display: flex; }
+  .pagina:not(.todas-juntas) .bk-titulo small { display: none; }
+  .pagina:not(.todas-juntas) .bk-col { flex: 1; gap: 0; min-height: calc(var(--filas) * 88px); }
+  .pagina:not(.todas-juntas) .bk-par { display: flex; flex-direction: column; flex: 1; position: relative; }
+  .pagina:not(.todas-juntas) .bk-slot { flex: 1; display: flex; align-items: center; position: relative; padding: 6px 0; }
+  .pagina:not(.todas-juntas) .bk-slot.nos { order: 0; }
+  .pagina:not(.todas-juntas) .bk-slot > * { width: 100%; }
   /* Líneas: cada par se une con un corchete hacia la llave de la ronda siguiente */
-  .bk-ronda:not(.ultima) .bk-par::after { content: ""; position: absolute; right: calc(var(--gap) / -2); top: 25%; bottom: 25%;
+  .pagina:not(.todas-juntas) .bk-ronda:not(.ultima) .bk-par::after { content: ""; position: absolute; right: calc(var(--gap) / -2); top: 25%; bottom: 25%;
     width: calc(var(--gap) / 2); border: 1px solid var(--linea); border-left: 0; }
-  .bk-ronda:not(.ultima) .bk-par.solo::after { top: 50%; bottom: auto; border-bottom: 0; }
-  .bk-ronda + .bk-ronda .bk-slot::before { content: ""; position: absolute; left: calc(var(--gap) / -2); top: 50%;
+  .pagina:not(.todas-juntas) .bk-ronda:not(.ultima) .bk-par.solo::after { top: 50%; bottom: auto; border-bottom: 0; }
+  .pagina:not(.todas-juntas) .bk-ronda + .bk-ronda .bk-slot::before { content: ""; position: absolute; left: calc(var(--gap) / -2); top: 50%;
     width: calc(var(--gap) / 2); border-top: 1px solid var(--linea); }
-  .bk-ronda + .bk-ronda .bk-slot.nos::before { border-top-color: var(--rojo); }
-  .bk-ronda:not(.ultima) .bk-slot.nos::after { content: ""; position: absolute; right: calc(var(--gap) / -2); top: 50%;
+  .pagina:not(.todas-juntas) .bk-ronda + .bk-ronda .bk-slot.nos::before { border-top-color: var(--rojo); }
+  .pagina:not(.todas-juntas) .bk-ronda:not(.ultima) .bk-slot.nos::after { content: ""; position: absolute; right: calc(var(--gap) / -2); top: 50%;
     width: calc(var(--gap) / 2); border-top: 1px solid var(--rojo); z-index: 1; }
 }
 /* Inicio: camino a la final (rondas del cuadro) y nuestra llave */
