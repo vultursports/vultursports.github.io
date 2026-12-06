@@ -119,6 +119,24 @@
   {
    "posicion": 6,
    "club": {
+    "id": 115,
+    "nombre": "AtorrantesFC",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-660-1793146525424.webp"
+   },
+   "pj": 16,
+   "g": 10,
+   "e": 3,
+   "p": 3,
+   "gf": 16,
+   "gc": 10,
+   "dg": 6,
+   "descuento": 0,
+   "pts": 33,
+   "zona": "REDUCIDO"
+  },
+  {
+   "posicion": 7,
+   "club": {
     "id": 141,
     "nombre": "Vultur Sports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp"
@@ -135,7 +153,7 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 7,
+   "posicion": 8,
    "club": {
     "id": 126,
     "nombre": "Vidon Bar CBA",
@@ -153,7 +171,7 @@
    "zona": "REDUCIDO"
   },
   {
-   "posicion": 8,
+   "posicion": 9,
    "club": {
     "id": 124,
     "nombre": "ALMA CRIOLLA",
@@ -168,24 +186,6 @@
    "dg": 17,
    "descuento": 0,
    "pts": 31,
-   "zona": "REDUCIDO"
-  },
-  {
-   "posicion": 9,
-   "club": {
-    "id": 115,
-    "nombre": "AtorrantesFC",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-660-1793146525424.webp"
-   },
-   "pj": 15,
-   "g": 9,
-   "e": 3,
-   "p": 3,
-   "gf": 15,
-   "gc": 10,
-   "dg": 5,
-   "descuento": 0,
-   "pts": 30,
    "zona": "REDUCIDO"
   },
   {
@@ -281,24 +281,6 @@
   {
    "posicion": 15,
    "club": {
-    "id": 150,
-    "nombre": "LMJ eSports",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-150-1793806728684.webp"
-   },
-   "pj": 16,
-   "g": 4,
-   "e": 3,
-   "p": 9,
-   "gf": 10,
-   "gc": 17,
-   "dg": -7,
-   "descuento": 0,
-   "pts": 15,
-   "zona": null
-  },
-  {
-   "posicion": 16,
-   "club": {
     "id": 135,
     "nombre": "DeportivoFumeta",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-793-1793215711655.webp"
@@ -307,6 +289,24 @@
    "g": 4,
    "e": 3,
    "p": 12,
+   "gf": 10,
+   "gc": 18,
+   "dg": -8,
+   "descuento": 0,
+   "pts": 15,
+   "zona": null
+  },
+  {
+   "posicion": 16,
+   "club": {
+    "id": 150,
+    "nombre": "LMJ eSports",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-150-1793806728684.webp"
+   },
+   "pj": 17,
+   "g": 4,
+   "e": 3,
+   "p": 10,
    "gf": 10,
    "gc": 18,
    "dg": -8,
