@@ -4,7 +4,7 @@
    "id": "998cc828-7177-4d03-97f2-6ffd372b3db8",
    "stage": "Final (Ida)",
    "match_date": "2026-12-08T02:00:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 0,
    "away_goals": 5,
    "home_team": {
@@ -22,7 +22,7 @@
    "id": "281ef408-1606-44d5-a3d5-ae92b192dea6",
    "stage": "Final (Vuelta)",
    "match_date": "2026-12-08T02:30:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 5,
    "away_goals": 0,
    "home_team": {
