@@ -10,7 +10,8 @@
  "division": {
   "id": 3,
   "nombre": "Tercera",
-  "nivel": 3
+  "nivel": 3,
+  "compite": true
  },
  "goleadores": [
   {

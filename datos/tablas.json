@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-08T22:01:06+00:00",
+  "actualizado": "2026-12-08T23:01:18+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -404,6 +404,24 @@
    },
    {
     "pos": 4,
+    "equipo": "Vultur Sports",
+    "escudo": "https://media.virtualpronetwork.com/teamlogos/56824d17ce77a6fbc739034acdff149d_thumb.png",
+    "pj": 20,
+    "g": 12,
+    "e": 5,
+    "p": 3,
+    "gf": 29,
+    "gc": 12,
+    "dg": 17,
+    "pts": 41,
+    "zona": "playoff",
+    "pos_fuente": 4,
+    "pos_ant_fuente": 4,
+    "es_vultur": true,
+    "mov": 0
+   },
+   {
+    "pos": 5,
     "equipo": "All Boys Cantera",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/bf958410e77e45f66efa4f67df4c5eba_thumb.png",
     "pj": 20,
@@ -415,13 +433,13 @@
     "dg": 13,
     "pts": 41,
     "zona": "playoff",
-    "pos_fuente": 4,
-    "pos_ant_fuente": 5,
+    "pos_fuente": 5,
+    "pos_ant_fuente": 6,
     "es_vultur": false,
     "mov": 1
    },
    {
-    "pos": 5,
+    "pos": 6,
     "equipo": "Flandria",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/d9db5c6220ee9b24ce71118a4ed934f9_thumb.png",
     "pj": 20,
@@ -433,28 +451,10 @@
     "dg": 22,
     "pts": 38,
     "zona": "playoff",
-    "pos_fuente": 5,
+    "pos_fuente": 6,
     "pos_ant_fuente": 7,
     "es_vultur": false,
-    "mov": 2
-   },
-   {
-    "pos": 6,
-    "equipo": "Vultur Sports",
-    "escudo": "https://media.virtualpronetwork.com/teamlogos/56824d17ce77a6fbc739034acdff149d_thumb.png",
-    "pj": 19,
-    "g": 11,
-    "e": 5,
-    "p": 3,
-    "gf": 26,
-    "gc": 10,
-    "dg": 16,
-    "pts": 38,
-    "zona": "playoff",
-    "pos_fuente": 6,
-    "pos_ant_fuente": 6,
-    "es_vultur": true,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 7,
@@ -470,9 +470,9 @@
     "pts": 38,
     "zona": "playoff",
     "pos_fuente": 7,
-    "pos_ant_fuente": 4,
+    "pos_ant_fuente": 5,
     "es_vultur": false,
-    "mov": -3
+    "mov": -2
    },
    {
     "pos": 8,
@@ -622,13 +622,13 @@
     "pos": 16,
     "equipo": "Huracan eSports",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/02c39e76634eb6762bcb84338823940e_thumb.png",
-    "pj": 18,
+    "pj": 19,
     "g": 6,
     "e": 1,
-    "p": 11,
-    "gf": 16,
-    "gc": 34,
-    "dg": -18,
+    "p": 12,
+    "gf": 18,
+    "gc": 37,
+    "dg": -19,
     "pts": 19,
     "zona": null,
     "pos_fuente": 16,
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-08T22:01:42+00:00",
+  "actualizado": "2026-12-08T23:01:56+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -989,7 +989,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-08T22:02:18+00:00",
+  "actualizado": "2026-12-08T23:02:34+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]

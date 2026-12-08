@@ -40,10 +40,10 @@
    "active": true,
    "champion": false,
    "finish": {
-    "position": 10,
+    "position": 7,
     "teamsCount": 42,
     "ofLabel": "de 42",
-    "detail": "38 pts"
+    "detail": "41 pts"
    },
    "division": 4,
    "divisionLabel": "División 4",
@@ -58,19 +58,19 @@
    "stats": [
     {
      "label": "PJ",
-     "value": "19"
+     "value": "20"
     },
     {
      "label": "G-E-P",
-     "value": "11-5-3"
+     "value": "12-5-3"
     },
     {
      "label": "Goles",
-     "value": "26:10"
+     "value": "29:12"
     },
     {
      "label": "PTS",
-     "value": "38"
+     "value": "41"
     }
    ],
    "form": [
@@ -92,16 +92,17 @@
     "L",
     "L",
     "D",
+    "W",
     "D"
    ],
-   "formLabel": "19 partidos: 11 ganados, 5 empatados, 3 perdidos",
+   "formLabel": "20 partidos: 12 ganados, 5 empatados, 3 perdidos",
    "lastMatch": null,
    "squadLabel": "17 jugadores utilizados",
    "stars": [
     {
      "key": "goals",
      "label": "Máximo goleador",
-     "value": "8",
+     "value": "10",
      "unit": "G",
      "player": {
       "id": 272943,
@@ -118,12 +119,12 @@
     {
      "key": "assists",
      "label": "Máximo asistente",
-     "value": "6",
+     "value": "7",
      "unit": "A",
      "player": {
-      "id": 283161,
-      "username": "xRagnar-_zZ",
-      "href": "/uy/users/xragnar-zz",
+      "id": 289726,
+      "username": "Dirty",
+      "href": "/uy/users/dirty",
       "avatarUrl": "https://media.virtualpronetwork.com/avatars/avatar.png",
       "premium": false,
       "country": {
@@ -135,7 +136,7 @@
     {
      "key": "motm",
      "label": "Más MVP",
-     "value": "4",
+     "value": "5",
      "unit": "MVP",
      "player": {
       "id": 289726,
@@ -152,7 +153,7 @@
     {
      "key": "appearances",
      "label": "Más partidos",
-     "value": "16",
+     "value": "19",
      "unit": "PJ",
      "player": {
       "id": 277620,

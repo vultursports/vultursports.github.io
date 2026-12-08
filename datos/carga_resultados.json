@@ -201,5 +201,12 @@
   "rival": "Villa San Carlos",
   "jugado": "2026-12-08T02:59:00Z",
   "detectado": "2026-12-08T04:01:41+00:00"
+ },
+ {
+  "liga": "vpn",
+  "partido": "vpn-785815",
+  "rival": "Huracan eSports",
+  "jugado": "2026-12-08T02:30:00Z",
+  "detectado": "2026-12-08T23:01:56+00:00"
  }
 ]
