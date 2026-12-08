@@ -33,19 +33,37 @@
     "nombre": "Pueblo Manya",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-168-1793990713827.webp"
    },
-   "pj": 16,
-   "g": 13,
+   "pj": 17,
+   "g": 14,
    "e": 2,
    "p": 1,
-   "gf": 25,
-   "gc": 8,
-   "dg": 17,
+   "gf": 29,
+   "gc": 10,
+   "dg": 19,
    "descuento": 0,
-   "pts": 41,
+   "pts": 44,
    "zona": "ASCENSO"
   },
   {
    "posicion": 2,
+   "club": {
+    "id": 116,
+    "nombre": "Attlas eSports",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
+   },
+   "pj": 17,
+   "g": 13,
+   "e": 1,
+   "p": 3,
+   "gf": 25,
+   "gc": 7,
+   "dg": 18,
+   "descuento": 0,
+   "pts": 40,
+   "zona": "ASCENSO"
+  },
+  {
+   "posicion": 3,
    "club": {
     "id": 148,
     "nombre": "InfinitX",
@@ -60,24 +78,6 @@
    "dg": 18,
    "descuento": 0,
    "pts": 38,
-   "zona": "ASCENSO"
-  },
-  {
-   "posicion": 3,
-   "club": {
-    "id": 116,
-    "nombre": "Attlas eSports",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
-   },
-   "pj": 16,
-   "g": 12,
-   "e": 1,
-   "p": 3,
-   "gf": 24,
-   "gc": 7,
-   "dg": 17,
-   "descuento": 0,
-   "pts": 37,
    "zona": "REDUCIDO"
   },
   {
@@ -87,13 +87,13 @@
     "nombre": "AllBoysCantera",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
    },
-   "pj": 17,
+   "pj": 18,
    "g": 11,
    "e": 3,
-   "p": 3,
-   "gf": 16,
-   "gc": 4,
-   "dg": 12,
+   "p": 4,
+   "gf": 17,
+   "gc": 6,
+   "dg": 11,
    "descuento": 0,
    "pts": 36,
    "zona": "REDUCIDO"
@@ -101,37 +101,37 @@
   {
    "posicion": 5,
    "club": {
-    "id": 153,
-    "nombre": "NHP 20",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
+    "id": 115,
+    "nombre": "AtorrantesFC",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-660-1793146525424.webp"
    },
-   "pj": 16,
-   "g": 10,
-   "e": 4,
-   "p": 2,
-   "gf": 21,
-   "gc": 8,
-   "dg": 13,
+   "pj": 17,
+   "g": 11,
+   "e": 3,
+   "p": 3,
+   "gf": 18,
+   "gc": 11,
+   "dg": 7,
    "descuento": 0,
-   "pts": 34,
+   "pts": 36,
    "zona": "REDUCIDO"
   },
   {
    "posicion": 6,
    "club": {
-    "id": 115,
-    "nombre": "AtorrantesFC",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-660-1793146525424.webp"
+    "id": 153,
+    "nombre": "NHP 20",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
    },
-   "pj": 16,
+   "pj": 17,
    "g": 10,
-   "e": 3,
+   "e": 4,
    "p": 3,
-   "gf": 16,
-   "gc": 10,
-   "dg": 6,
+   "gf": 23,
+   "gc": 12,
+   "dg": 11,
    "descuento": 0,
-   "pts": 33,
+   "pts": 34,
    "zona": "REDUCIDO"
   },
   {
@@ -159,13 +159,13 @@
     "nombre": "Vidon Bar CBA",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
    },
-   "pj": 16,
+   "pj": 17,
    "g": 10,
    "e": 2,
-   "p": 4,
+   "p": 5,
    "gf": 15,
-   "gc": 8,
-   "dg": 7,
+   "gc": 9,
+   "dg": 6,
    "descuento": 0,
    "pts": 32,
    "zona": "REDUCIDO"
@@ -195,15 +195,15 @@
     "nombre": "Almirante Brown",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-1443-1793679154880.webp"
    },
-   "pj": 17,
-   "g": 8,
+   "pj": 18,
+   "g": 9,
    "e": 2,
    "p": 7,
-   "gf": 13,
+   "gf": 14,
    "gc": 23,
-   "dg": -10,
+   "dg": -9,
    "descuento": 0,
-   "pts": 26,
+   "pts": 29,
    "zona": "REDUCIDO"
   },
   {
@@ -249,13 +249,13 @@
     "nombre": "JOVATOS JUNIORS",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-137-1793991216536.webp"
    },
-   "pj": 16,
+   "pj": 17,
    "g": 6,
    "e": 4,
-   "p": 6,
+   "p": 7,
    "gf": 9,
-   "gc": 17,
-   "dg": -8,
+   "gc": 18,
+   "dg": -9,
    "descuento": 0,
    "pts": 22,
    "zona": null

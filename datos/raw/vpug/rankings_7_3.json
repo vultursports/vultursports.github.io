@@ -58,15 +58,15 @@
    "partidos": 5
   },
   {
-   "id": 992,
-   "jugador": "Adrian Riveros",
+   "id": 1439,
+   "jugador": "MATIAS CASERAS",
    "club": {
-    "id": 153,
-    "nombre": "NHP 20",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
+    "id": 168,
+    "nombre": "Pueblo Manya",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-168-1793990713827.webp"
    },
    "valor": 6,
-   "partidos": 9
+   "partidos": 8
   }
  ],
  "asistidores": [
@@ -78,8 +78,8 @@
     "nombre": "Pueblo Manya",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-168-1793990713827.webp"
    },
-   "valor": 12,
-   "partidos": 13
+   "valor": 15,
+   "partidos": 14
   },
   {
    "id": 904,
@@ -100,8 +100,8 @@
     "nombre": "Attlas eSports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
    },
-   "valor": 7,
-   "partidos": 10
+   "valor": 8,
+   "partidos": 11
   },
   {
    "id": 1841,
