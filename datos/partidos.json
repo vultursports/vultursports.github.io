@@ -45188,15 +45188,28 @@
    "nombre": "CAEU",
    "escudo": "https://media.virtualpronetwork.com/teamlogos/4b1f6c81f5a6d9533bdf96167f188b40_thumb.png"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 1,
+  "gc": 1,
+  "estado": "finalizado",
   "url_origen": "https://virtualpronetwork.com/uy/matches/785791",
   "temporada": {
    "clave": "vpn-6449",
    "nombre": "Liga Argentina 4ta División T11"
   },
-  "stats": []
+  "stats": [],
+  "equipo_stats": {
+   "nosotros": null,
+   "rival": {
+    "tiros": 0,
+    "pases": 1,
+    "pases_int": 4,
+    "entradas": 1,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "nota": 6.71
+   }
+  },
+  "formacion": null
  },
  {
   "id": "vpn-785815",
