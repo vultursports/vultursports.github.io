@@ -45245,15 +45245,17 @@
    "nombre": "Villa San Carlos",
    "escudo": "https://media.virtualpronetwork.com/teamlogos/258db208f7a8f1265bd6571dfe4ee2c3_thumb.png"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 0,
+  "gc": 0,
+  "estado": "finalizado",
   "url_origen": "https://virtualpronetwork.com/uy/matches/785830",
   "temporada": {
    "clave": "vpn-6449",
    "nombre": "Liga Argentina 4ta División T11"
   },
-  "stats": []
+  "stats": [],
+  "equipo_stats": null,
+  "formacion": null
  },
  {
   "id": "vpug-756",
