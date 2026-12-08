@@ -193,14 +193,14 @@
     "pos": 12,
     "equipo": "La Blanca Fc",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-155-1793989269922.webp",
-    "pj": 15,
+    "pj": 16,
     "g": 7,
-    "e": 2,
+    "e": 3,
     "p": 6,
-    "gf": 16,
-    "gc": 16,
+    "gf": 19,
+    "gc": 19,
     "dg": 0,
-    "pts": 23,
+    "pts": 24,
     "zona": null,
     "es_vultur": false,
     "mov": -6
@@ -225,14 +225,14 @@
     "pos": 14,
     "equipo": "Celestiales",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1796410730577.webp",
-    "pj": 17,
+    "pj": 18,
     "g": 5,
-    "e": 3,
+    "e": 4,
     "p": 9,
-    "gf": 7,
-    "gc": 16,
+    "gf": 10,
+    "gc": 19,
     "dg": -9,
-    "pts": 18,
+    "pts": 19,
     "zona": null,
     "es_vultur": false,
     "mov": 0
@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-08T15:04:38+00:00",
+  "actualizado": "2026-12-08T16:01:07+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-08T15:05:13+00:00",
+  "actualizado": "2026-12-08T16:01:42+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -989,7 +989,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-08T15:05:48+00:00",
+  "actualizado": "2026-12-08T16:02:18+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]
