@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-08T10:00:59+00:00",
+  "actualizado": "2026-12-08T11:01:31+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -352,14 +352,14 @@
     "pos": 1,
     "equipo": "Arabia Team",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/85aede90cb15d044cf873d54d67fd975_thumb.png",
-    "pj": 19,
-    "g": 16,
+    "pj": 20,
+    "g": 17,
     "e": 3,
     "p": 0,
-    "gf": 40,
-    "gc": 14,
-    "dg": 26,
-    "pts": 51,
+    "gf": 43,
+    "gc": 15,
+    "dg": 28,
+    "pts": 54,
     "zona": "ascenso",
     "pos_fuente": 1,
     "pos_ant_fuente": null,
@@ -460,13 +460,13 @@
     "pos": 7,
     "equipo": "Flandria",
     "escudo": "https://media.virtualpronetwork.com/teamlogos/d9db5c6220ee9b24ce71118a4ed934f9_thumb.png",
-    "pj": 18,
+    "pj": 19,
     "g": 11,
     "e": 2,
-    "p": 5,
-    "gf": 34,
-    "gc": 11,
-    "dg": 23,
+    "p": 6,
+    "gf": 35,
+    "gc": 14,
+    "dg": 21,
     "pts": 35,
     "zona": "playoff",
     "pos_fuente": 7,
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-08T10:01:35+00:00",
+  "actualizado": "2026-12-08T11:02:08+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -989,7 +989,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-08T10:02:09+00:00",
+  "actualizado": "2026-12-08T11:02:45+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]
