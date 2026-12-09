@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-09T12:01:07+00:00",
+  "actualizado": "2026-12-09T13:01:08+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-09T12:01:41+00:00",
+  "actualizado": "2026-12-09T13:01:40+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -828,33 +828,13 @@
     "cruces": [
      {
       "a": {
-       "nombre": "Attlas eSports",
-       "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
-       "nos": false
+       "nombre": "Vultur Sports",
+       "escudo": "https://i.ibb.co/ymxKzdx2/VULTUR.png",
+       "nos": true
       },
       "b": {
-       "nombre": "MQ SAVIO FC",
-       "escudo": "https://i.ibb.co/MvZxVzx/1001517874.jpg",
-       "nos": false
-      },
-      "partidos": [
-       {
-        "fecha_utc": "2026-12-09T02:00:00Z",
-        "ga": null,
-        "gb": null
-       }
-      ],
-      "avanza": null
-     },
-     {
-      "a": {
-       "nombre": "Deportivo Centro",
-       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
-       "nos": false
-      },
-      "b": {
-       "nombre": "Virge Nes",
-       "escudo": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png",
+       "nombre": "Nacional de uy",
+       "escudo": "https://i.ibb.co/YBRkPk8Y/logos-1794106409795.png",
        "nos": false
       },
       "partidos": [
@@ -888,6 +868,46 @@
      },
      {
       "a": {
+       "nombre": "Deportivo Centro",
+       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Virge Nes",
+       "escudo": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "Attlas eSports",
+       "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "MQ SAVIO FC",
+       "escudo": "https://i.ibb.co/MvZxVzx/1001517874.jpg",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
        "nombre": "UNITED MITO FC",
        "escudo": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png",
        "nos": false
@@ -900,48 +920,8 @@
       "partidos": [
        {
         "fecha_utc": "2026-12-09T02:00:00Z",
-        "ga": null,
-        "gb": null
-       }
-      ],
-      "avanza": null
-     },
-     {
-      "a": {
-       "nombre": "NHP 20",
-       "escudo": "https://i.ibb.co/N2fHVcXj/logos-1794105800606.png",
-       "nos": false
-      },
-      "b": {
-       "nombre": "Sequence FC",
-       "escudo": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png",
-       "nos": false
-      },
-      "partidos": [
-       {
-        "fecha_utc": "2026-12-09T02:00:00Z",
         "ga": 2,
-        "gb": 3
-       }
-      ],
-      "avanza": null
-     },
-     {
-      "a": {
-       "nombre": "Vultur Sports",
-       "escudo": "https://i.ibb.co/ymxKzdx2/VULTUR.png",
-       "nos": true
-      },
-      "b": {
-       "nombre": "Nacional de uy",
-       "escudo": "https://i.ibb.co/YBRkPk8Y/logos-1794106409795.png",
-       "nos": false
-      },
-      "partidos": [
-       {
-        "fecha_utc": "2026-12-09T02:00:00Z",
-        "ga": null,
-        "gb": null
+        "gb": 0
        }
       ],
       "avanza": null
@@ -985,11 +965,31 @@
        }
       ],
       "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "NHP 20",
+       "escudo": "https://i.ibb.co/N2fHVcXj/logos-1794105800606.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Sequence FC",
+       "escudo": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": 2,
+        "gb": 3
+       }
+      ],
+      "avanza": null
      }
     ]
    }
   ],
-  "actualizado": "2026-12-09T12:02:22+00:00",
+  "actualizado": "2026-12-09T13:02:24+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]
