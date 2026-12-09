@@ -25,12 +25,12 @@
     <header>
       {% if t.final or (t.elim and t.elim.fuera) %}<p class="sello-final">Torneo finalizado</p>{% endif %}
       <h2>{{ chip(t.liga_ui) }} {{ t.competencia }}</h2>
-      <p class="meta">{{ t.liga_ui.nombre }}{% if t.temporada %}, {{ t.temporada }}{% endif %}{% if t.elim %}, fase eliminatoria{% elif t.jornadas %}, fecha {{ t.jornadas }}{% endif %}</p>
+      <p class="meta">{{ t.liga_ui.nombre }}{% if t.temporada %}, {{ t.temporada }}{% endif %}{% if t.elim and not t.elim.fuera and not t.final %}, fase eliminatoria{% elif t.jornadas %}, fecha {{ t.jornadas }}{% endif %}</p>
       {% if t.forma %}<p class="forma-linea">{{ 'Cierre' if t.final or (t.elim and t.elim.fuera) else 'Forma' }} {{ forma(t.forma) }}</p>{% endif %}
     </header>
-    {% if t.elim %}
+    {% if t.elim and not t.final %}
     {% if t.elim.fuera %}{{ cierre_elim(t) }}{% else %}<p class="elim-estado"><b>{{ t.elim.titulo }}</b>{% if t.elim.texto %} {{ t.elim.texto }}{% endif %}</p>{% endif %}
-    {{ llave(t) }}
+    {% if not t.elim.fuera %}{{ llave(t) }}{% endif %}
     <h3 class="ci-titulo">{{ t.elim.previa }}{% if t.elim.grupo %} · Grupo {{ t.elim.grupo }}{% endif %}</h3>
     {% elif t.final %}{{ cierre(t) }}<h3 class="ci-titulo">Tabla final</h3>{% endif %}
     <div class="scroll-x">{{ tabla_pos(t, t.filas, completa=True) }}</div>
