@@ -334,7 +334,7 @@
     "mov": -1
    }
   ],
-  "actualizado": "2026-12-09T20:01:08+00:00",
+  "actualizado": "2026-12-09T21:01:07+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -758,13 +758,38 @@
      },
      {
       "a": {
-       "nombre": "All Boys Cantera",
-       "escudo": "https://media.virtualpronetwork.com/teamlogos/bf958410e77e45f66efa4f67df4c5eba_thumb.png",
+       "nombre": "Nerfeados FC",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/f19e6382b0ff3bc1e00efe5d076d03fe_thumb.png",
        "nos": false
       },
       "b": {
-       "nombre": "NHP 20",
-       "escudo": "https://media.virtualpronetwork.com/teamlogos/ef9b28e4f45e23e264dff7e3b0babdf6_thumb.png",
+       "nombre": "Flandria",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/d9db5c6220ee9b24ce71118a4ed934f9_thumb.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-10T02:00:00Z",
+        "ga": null,
+        "gb": null
+       },
+       {
+        "fecha_utc": "2026-12-10T02:30:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "Ricura fc",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/afc5da505482eeba5db386a5a8793f31_thumb.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Almagro eSports",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/e28078b26c0858785807c7e80252636f_thumb.png",
        "nos": false
       },
       "partidos": [
@@ -808,6 +833,56 @@
      },
      {
       "a": {
+       "nombre": "CANBA",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/bb1c99f47cb1a92f6ad2d2ddc98ea1ac_thumb.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Real Envido",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/57a5377f4cf23c3f49214478c7cafbb7_thumb.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-10T02:00:00Z",
+        "ga": null,
+        "gb": null
+       },
+       {
+        "fecha_utc": "2026-12-10T02:30:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "All Boys Cantera",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/bf958410e77e45f66efa4f67df4c5eba_thumb.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "NHP 20",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/ef9b28e4f45e23e264dff7e3b0babdf6_thumb.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-10T02:00:00Z",
+        "ga": null,
+        "gb": null
+       },
+       {
+        "fecha_utc": "2026-12-10T02:30:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
        "nombre": "Dream Team UY",
        "escudo": "https://media.virtualpronetwork.com/teamlogos/04e7ded69bee611c0ffffbbfc66110e4_thumb.png",
        "nos": false
@@ -833,88 +908,13 @@
      },
      {
       "a": {
-       "nombre": "Almagro eSports",
-       "escudo": "https://media.virtualpronetwork.com/teamlogos/e28078b26c0858785807c7e80252636f_thumb.png",
-       "nos": false
-      },
-      "b": {
-       "nombre": "Ricura fc",
-       "escudo": "https://media.virtualpronetwork.com/teamlogos/afc5da505482eeba5db386a5a8793f31_thumb.png",
-       "nos": false
-      },
-      "partidos": [
-       {
-        "fecha_utc": "2026-12-10T02:00:00Z",
-        "ga": null,
-        "gb": null
-       },
-       {
-        "fecha_utc": "2026-12-10T02:30:00Z",
-        "ga": null,
-        "gb": null
-       }
-      ],
-      "avanza": null
-     },
-     {
-      "a": {
-       "nombre": "Villa Die",
-       "escudo": "https://media.virtualpronetwork.com/teamlogos/e9c9df9eb75c46c8deafe7a544d946a7_thumb.png",
-       "nos": false
-      },
-      "b": {
        "nombre": "La ResaKa",
        "escudo": "https://media.virtualpronetwork.com/teamlogos/fc81dad1a3f07d8a6b64e21f30f0704c_thumb.png",
        "nos": false
       },
-      "partidos": [
-       {
-        "fecha_utc": "2026-12-10T02:00:00Z",
-        "ga": null,
-        "gb": null
-       },
-       {
-        "fecha_utc": "2026-12-10T02:30:00Z",
-        "ga": null,
-        "gb": null
-       }
-      ],
-      "avanza": null
-     },
-     {
-      "a": {
-       "nombre": "Flandria",
-       "escudo": "https://media.virtualpronetwork.com/teamlogos/d9db5c6220ee9b24ce71118a4ed934f9_thumb.png",
-       "nos": false
-      },
       "b": {
-       "nombre": "Nerfeados FC",
-       "escudo": "https://media.virtualpronetwork.com/teamlogos/f19e6382b0ff3bc1e00efe5d076d03fe_thumb.png",
-       "nos": false
-      },
-      "partidos": [
-       {
-        "fecha_utc": "2026-12-10T02:00:00Z",
-        "ga": null,
-        "gb": null
-       },
-       {
-        "fecha_utc": "2026-12-10T02:30:00Z",
-        "ga": null,
-        "gb": null
-       }
-      ],
-      "avanza": null
-     },
-     {
-      "a": {
-       "nombre": "Real Envido",
-       "escudo": "https://media.virtualpronetwork.com/teamlogos/57a5377f4cf23c3f49214478c7cafbb7_thumb.png",
-       "nos": false
-      },
-      "b": {
-       "nombre": "CANBA",
-       "escudo": "https://media.virtualpronetwork.com/teamlogos/bb1c99f47cb1a92f6ad2d2ddc98ea1ac_thumb.png",
+       "nombre": "Villa Die",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/e9c9df9eb75c46c8deafe7a544d946a7_thumb.png",
        "nos": false
       },
       "partidos": [
@@ -934,7 +934,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-09T20:01:44+00:00",
+  "actualizado": "2026-12-09T21:01:45+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -1366,7 +1366,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-09T20:02:25+00:00",
+  "actualizado": "2026-12-09T21:02:30+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]

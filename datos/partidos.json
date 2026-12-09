@@ -45830,6 +45830,28 @@
   "stats": []
  },
  {
+  "id": "vpn-786366",
+  "liga": "vpn",
+  "competencia_id": "vpn-6449",
+  "competencia": "Liga Argentina 4ta División (Grupo A)",
+  "jornada": "Octavos de Final",
+  "fecha_utc": "2026-12-10T02:00:00Z",
+  "local": true,
+  "rival": {
+   "nombre": "Alma Criolla CF",
+   "escudo": "https://media.virtualpronetwork.com/teamlogos/506e303327fbd3fe62ff202d7f359d30_thumb.png"
+  },
+  "gf": null,
+  "gc": null,
+  "estado": "programado",
+  "url_origen": "https://virtualpronetwork.com/uy/matches/786366",
+  "temporada": {
+   "clave": "vpn-6449",
+   "nombre": "Liga Argentina 4ta División T11"
+  },
+  "stats": []
+ },
+ {
   "id": "vpn-786303",
   "liga": "vpn",
   "competencia_id": "vpn-6449",
@@ -45867,6 +45889,28 @@
   "gc": null,
   "estado": "programado",
   "url_origen": "https://virtualpronetwork.com/uy/matches/786333",
+  "temporada": {
+   "clave": "vpn-6449",
+   "nombre": "Liga Argentina 4ta División T11"
+  },
+  "stats": []
+ },
+ {
+  "id": "vpn-786367",
+  "liga": "vpn",
+  "competencia_id": "vpn-6449",
+  "competencia": "Liga Argentina 4ta División (Grupo A)",
+  "jornada": "Octavos de Final",
+  "fecha_utc": "2026-12-10T02:30:00Z",
+  "local": false,
+  "rival": {
+   "nombre": "Alma Criolla CF",
+   "escudo": "https://media.virtualpronetwork.com/teamlogos/506e303327fbd3fe62ff202d7f359d30_thumb.png"
+  },
+  "gf": null,
+  "gc": null,
+  "estado": "programado",
+  "url_origen": "https://virtualpronetwork.com/uy/matches/786367",
   "temporada": {
    "clave": "vpn-6449",
    "nombre": "Liga Argentina 4ta División T11"
