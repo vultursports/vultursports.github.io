@@ -47388,8 +47388,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-08T11:45:15.000Z",
-     "update_by": 180874,
+     "update_date": "2026-12-09T03:42:40.000Z",
+     "update_by": 291014,
      "game_id": 1,
      "awayTeam": {
       "url": "reliquias",
@@ -48410,8 +48410,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-08T11:45:15.000Z",
-     "update_by": 180874,
+     "update_date": "2026-12-09T03:42:40.000Z",
+     "update_by": 291014,
      "game_id": 1,
      "awayTeam": {
       "url": "reliquias",
@@ -51534,8 +51534,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-08T11:45:15.000Z",
-     "update_by": 180874,
+     "update_date": "2026-12-09T03:42:40.000Z",
+     "update_by": 291014,
      "game_id": 1,
      "awayTeam": {
       "url": "reliquias",
@@ -52556,8 +52556,8 @@
      "datetime": null,
      "type": 0,
      "forfeit": false,
-     "update_date": "2026-12-08T11:45:15.000Z",
-     "update_by": 180874,
+     "update_date": "2026-12-09T03:42:40.000Z",
+     "update_by": 291014,
      "game_id": 1,
      "awayTeam": {
       "url": "reliquias",
@@ -92036,7 +92036,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1796785298898,
+ "now": 1796788882109,
  "language": "es",
  "groups": [
   {

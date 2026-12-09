@@ -334,7 +334,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-09T03:01:34+00:00",
+  "actualizado": "2026-12-09T04:01:17+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-09T03:02:06+00:00",
+  "actualizado": "2026-12-09T04:01:48+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -848,13 +848,13 @@
      },
      {
       "a": {
-       "nombre": "UNITED MITO FC",
-       "escudo": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png",
+       "nombre": "Deportivo Centro",
+       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
        "nos": false
       },
       "b": {
-       "nombre": "CELTA DEL VINO",
-       "escudo": "https://i.ibb.co/Jh1GmLg/1001525369.png",
+       "nombre": "Virge Nes",
+       "escudo": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png",
        "nos": false
       },
       "partidos": [
@@ -888,13 +888,13 @@
      },
      {
       "a": {
-       "nombre": "CLUB ATLÉTICO PELULGA",
-       "escudo": "https://i.ibb.co/5WGX3vvS/1000277359.png",
+       "nombre": "UNITED MITO FC",
+       "escudo": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png",
        "nos": false
       },
       "b": {
-       "nombre": "Fc Echeverria",
-       "escudo": "https://i.ibb.co/Mrhwfpm/1001273871.png",
+       "nombre": "CELTA DEL VINO",
+       "escudo": "https://i.ibb.co/Jh1GmLg/1001525369.png",
        "nos": false
       },
       "partidos": [
@@ -908,13 +908,13 @@
      },
      {
       "a": {
-       "nombre": "Deportivo Centro",
-       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
+       "nombre": "Caja Fuerte FC",
+       "escudo": "https://i.ibb.co/wNQ1nVR7/Gemini-Generated-Image-fsdn0tfsdn0tfsdn.png",
        "nos": false
       },
       "b": {
-       "nombre": "Virge Nes",
-       "escudo": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png",
+       "nombre": "RICURA FC",
+       "escudo": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg",
        "nos": false
       },
       "partidos": [
@@ -948,13 +948,13 @@
      },
      {
       "a": {
-       "nombre": "Caja Fuerte FC",
-       "escudo": "https://i.ibb.co/wNQ1nVR7/Gemini-Generated-Image-fsdn0tfsdn0tfsdn.png",
+       "nombre": "CLUB ATLÉTICO PELULGA",
+       "escudo": "https://i.ibb.co/5WGX3vvS/1000277359.png",
        "nos": false
       },
       "b": {
-       "nombre": "RICURA FC",
-       "escudo": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg",
+       "nombre": "Fc Echeverria",
+       "escudo": "https://i.ibb.co/Mrhwfpm/1001273871.png",
        "nos": false
       },
       "partidos": [
@@ -989,7 +989,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-09T03:02:53+00:00",
+  "actualizado": "2026-12-09T04:02:27+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]
