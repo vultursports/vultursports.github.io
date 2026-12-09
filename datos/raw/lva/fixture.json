@@ -975,21 +975,21 @@
    }
   },
   {
-   "id": "11ebe596-bcd8-4202-bfa8-1f7448817c8a",
+   "id": "f4b3a087-aa24-4354-a9f8-3844cb814a91",
    "stage": "Octavos de Final",
    "match_date": "2026-12-09T02:00:00+00:00",
-   "status": "pending_approval",
-   "home_goals": 1,
-   "away_goals": 4,
+   "status": "approved",
+   "home_goals": 0,
+   "away_goals": 2,
    "home_team": {
-    "id": "3d51b37d-5bba-42ca-a47e-599cb9f22f00",
-    "name": "Vultur Sports",
-    "logo_url": "https://i.ibb.co/ymxKzdx2/VULTUR.png"
+    "id": "86a308a8-ea8f-40b6-bc64-3c9375f5d6a1",
+    "name": "Caja Fuerte FC",
+    "logo_url": "https://i.ibb.co/wNQ1nVR7/Gemini-Generated-Image-fsdn0tfsdn0tfsdn.png"
    },
    "away_team": {
-    "id": "31c3782e-f4c0-46b4-abe9-9dc5891a8676",
-    "name": "Nacional de uy",
-    "logo_url": "https://i.ibb.co/YBRkPk8Y/logos-1794106409795.png"
+    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
+    "name": "RICURA FC",
+    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
    }
   },
   {
@@ -1011,28 +1011,10 @@
    }
   },
   {
-   "id": "f4b3a087-aa24-4354-a9f8-3844cb814a91",
-   "stage": "Octavos de Final",
-   "match_date": "2026-12-09T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 0,
-   "away_goals": 2,
-   "home_team": {
-    "id": "86a308a8-ea8f-40b6-bc64-3c9375f5d6a1",
-    "name": "Caja Fuerte FC",
-    "logo_url": "https://i.ibb.co/wNQ1nVR7/Gemini-Generated-Image-fsdn0tfsdn0tfsdn.png"
-   },
-   "away_team": {
-    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
-    "name": "RICURA FC",
-    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
-   }
-  },
-  {
    "id": "8a8905a6-3f47-472f-8ccc-c3157ce3e60e",
    "stage": "Octavos de Final",
    "match_date": "2026-12-09T02:00:00+00:00",
-   "status": "pending_approval",
+   "status": "approved",
    "home_goals": 2,
    "away_goals": 3,
    "home_team": {
@@ -1044,6 +1026,24 @@
     "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
     "name": "Sequence FC",
     "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
+   }
+  },
+  {
+   "id": "11ebe596-bcd8-4202-bfa8-1f7448817c8a",
+   "stage": "Octavos de Final",
+   "match_date": "2026-12-09T02:00:00+00:00",
+   "status": "pending_approval",
+   "home_goals": 1,
+   "away_goals": 4,
+   "home_team": {
+    "id": "3d51b37d-5bba-42ca-a47e-599cb9f22f00",
+    "name": "Vultur Sports",
+    "logo_url": "https://i.ibb.co/ymxKzdx2/VULTUR.png"
+   },
+   "away_team": {
+    "id": "31c3782e-f4c0-46b4-abe9-9dc5891a8676",
+    "name": "Nacional de uy",
+    "logo_url": "https://i.ibb.co/YBRkPk8Y/logos-1794106409795.png"
    }
   },
   {
