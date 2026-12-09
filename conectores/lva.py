@@ -396,7 +396,7 @@ def eliminatoria(matches: list | None, nombre_club: str) -> list | None:
         r = rondas.setdefault(m["stage"].strip(), {"nombre": m["stage"].strip(), "cruces": {}})
         ids = frozenset((m["home_team"]["id"], m["away_team"]["id"]))
         c = r["cruces"].setdefault(ids, {"equipos": [m["home_team"], m["away_team"]], "partidos": []})
-        jugado = m["status"] == "approved" and m.get("home_goals") is not None
+        jugado = m["status"] in ("approved", "pending_approval") and m.get("home_goals") is not None
         a_es_local = m["home_team"]["id"] == c["equipos"][0]["id"]
         ga, gb = (m["home_goals"], m["away_goals"]) if a_es_local else (m["away_goals"], m["home_goals"])
         c["partidos"].append({"fecha_utc": m["match_date"].replace("+00:00", "Z"),

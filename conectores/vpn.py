@@ -107,10 +107,26 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
                 } for i, r in enumerate(filas)],
             })
 
+            # Playoffs (pestaña "Playoffs" de la temporada): la tabla solo trae los partidos de la fase
+            # regular, así que los cruces y nuestros partidos de eliminación se leen aparte.
+            llaves = []
+            try:
+                po = _data(c, bid, ruta.replace("/standings", "/playoffs"), params.replace("tab=standings", "tab=playoffs"))
+                llaves = po.get("playoffs") or []
+                if llaves:
+                    guardar_raw("vpn", f"playoffs_{comp['season_id']}", llaves)
+            except (ErrorConector, KeyError) as e:
+                print("  aviso VPN playoffs:", e)
+            nombres_ronda = nombres_rondas(llaves)
+            elim = eliminatoria(llaves, tid, nombres_ronda)
+            if elim:
+                tablas[-1]["eliminatoria"] = elim
+
             mia = next((r for r in st["table"] if r["tid"] == tid), None)
             if not mia:
                 continue
-            for m in mia["matches"]:
+            nuestros_po = [m for m in llaves if tid in (m["team1"], m["team2"])]
+            for m in mia["matches"] + nuestros_po:
                 local = m["team1"] == tid
                 rival = m["awayTeam"] if local else m["homeTeam"]
                 jugado = bool(m["published"])
@@ -120,7 +136,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
                     "liga": "vpn",
                     "competencia_id": comp_id,
                     "competencia": nombre_comp,
-                    "jornada": f"Jornada {m['round']}",
+                    "jornada": nombres_ronda.get(m["round"], f"Ronda {m['round']}") if m in nuestros_po else f"Jornada {m['round']}",
                     "fecha_utc": m["date"].replace(".000Z", "Z"),
                     "local": local,
                     "rival": {"nombre": rival["name"], "escudo": rival.get("logoSmallUrl") or rival.get("logoUrl")},
@@ -173,6 +189,54 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
         alineacion = _alineacion_oficial(c, bid, com, slug)
     return {"partidos": partidos, "tablas": tablas, "sanciones": sanciones, "titulos": _titulos_vpn(),
             "destacados": destacados, "alineacion": alineacion}
+
+
+RONDA_POR_CRUCES = {1: "Final", 2: "Semifinal", 4: "Cuartos de Final", 8: "Octavos de Final",
+                    16: "Dieciseisavos de Final"}
+
+
+def _par(m: dict) -> frozenset:
+    return frozenset((m["team1"], m["team2"]))
+
+
+def nombres_rondas(llaves: list) -> dict:
+    """VPN numera las rondas de los playoffs (1, 2, 3...): el nombre sale de cuántos cruces tiene cada
+    una (8 cruces = octavos). Ida y vuelta entre los mismos equipos cuentan como un solo cruce."""
+    cruces: dict[int, set] = {}
+    for m in llaves:
+        cruces.setdefault(m["round"], set()).add(_par(m))
+    return {r: RONDA_POR_CRUCES.get(len(c), f"Ronda {r}") for r, c in cruces.items()}
+
+
+def eliminatoria(llaves: list, tid: int, nombres: dict) -> list | None:
+    """Cuadro de playoffs con el mismo formato que la fase eliminatoria de la LVA: rondas en orden, cada
+    una con sus cruces (uno o más partidos entre los mismos dos equipos, por la ida y vuelta). Avanza el
+    equipo que aparece en la ronda siguiente (los penales no se deducen de los goles)."""
+    if not llaves:
+        return None
+    rondas: dict[int, dict] = {}
+    for m in sorted(llaves, key=lambda m: (m["round"], m["date"])):
+        r = rondas.setdefault(m["round"], {"nombre": nombres.get(m["round"], f"Ronda {m['round']}"), "cruces": {}})
+        c = r["cruces"].setdefault(_par(m), {"equipos": [m["homeTeam"], m["awayTeam"]], "partidos": []})
+        jugado = bool(m["published"])
+        a_es_local = m["homeTeam"]["id"] == c["equipos"][0]["id"]
+        ga, gb = (m["gteam1"], m["gteam2"]) if a_es_local else (m["gteam2"], m["gteam1"])
+        c["partidos"].append({"fecha_utc": m["date"].replace(".000Z", "Z"),
+                              "ga": ga if jugado else None, "gb": gb if jugado else None})
+    lista = [rondas[k] for k in sorted(rondas)]
+    for i, r in enumerate(lista):
+        siguientes = {e["id"] for x in lista[i + 1:] for c in x["cruces"].values() for e in c["equipos"]}
+        cruces = []
+        for c in r["cruces"].values():
+            a, b = c["equipos"]
+            avanza = "a" if a["id"] in siguientes and b["id"] not in siguientes else (
+                "b" if b["id"] in siguientes and a["id"] not in siguientes else None)
+            cruces.append({
+                "a": {"nombre": a["name"].strip(), "escudo": a.get("logoSmallUrl") or a.get("logoUrl"), "nos": a["id"] == tid},
+                "b": {"nombre": b["name"].strip(), "escudo": b.get("logoSmallUrl") or b.get("logoUrl"), "nos": b["id"] == tid},
+                "partidos": c["partidos"], "avanza": avanza})
+        r["cruces"] = cruces
+    return lista
 
 
 def _alineacion_oficial(c, bid: str, com: str, slug: str) -> dict | None:

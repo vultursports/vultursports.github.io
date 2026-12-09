@@ -329,6 +329,30 @@ class EliminatoriaLva(unittest.TestCase):
         self.assertIsNone(r[1]["cruces"][0]["avanza"])
 
 
+class PlayoffsVpn(unittest.TestCase):
+    """Playoffs de VPN: la tabla no los trae; las rondas se nombran por la cantidad de cruces."""
+
+    def m(self, rnd, a, b, fecha, ga=None, gb=None):
+        eq = lambda t: {"id": t, "name": f"Equipo {t}"}
+        return {"id": hash((rnd, a, b, fecha)), "round": rnd, "team1": a, "team2": b, "homeTeam": eq(a), "awayTeam": eq(b),
+                "gteam1": ga or 0, "gteam2": gb or 0, "published": int(ga is not None), "date": fecha}
+
+    def test_rondas(self):
+        ms = [self.m(1, 1, 2, "2026-12-10T02:00:00.000Z", 1, 1), self.m(1, 2, 1, "2026-12-10T02:30:00.000Z", 2, 0),
+              self.m(1, 3, 4, "2026-12-10T02:00:00.000Z", 3, 0), self.m(1, 4, 3, "2026-12-10T02:30:00.000Z", 0, 0),
+              self.m(2, 2, 3, "2026-12-15T02:00:00.000Z")]
+        nombres = vpn.nombres_rondas(ms)
+        self.assertEqual(nombres, {1: "Semifinal", 2: "Final"})
+        r = vpn.eliminatoria(ms, 1, nombres)
+        self.assertEqual([x["nombre"] for x in r], ["Semifinal", "Final"])
+        nuestro = r[0]["cruces"][0]
+        self.assertTrue(nuestro["a"]["nos"])
+        self.assertEqual([(x["ga"], x["gb"]) for x in nuestro["partidos"]], [(1, 1), (0, 2)])
+        self.assertEqual(nuestro["avanza"], "b")
+        self.assertIsNone(r[1]["cruces"][0]["partidos"][0]["ga"])
+        self.assertIsNone(vpn.eliminatoria([], 1, {}))
+
+
 class WoLva(unittest.TestCase):
     """La LVA carga algunos W.O. como un resultado más: 1-0 sin reporte, sin pruebas y sin estadísticas."""
 
