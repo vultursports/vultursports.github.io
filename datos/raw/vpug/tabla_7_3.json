@@ -34,15 +34,15 @@
     "nombre": "Pueblo Manya",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-168-1793990713827.webp"
    },
-   "pj": 17,
-   "g": 14,
+   "pj": 18,
+   "g": 15,
    "e": 2,
    "p": 1,
-   "gf": 29,
+   "gf": 30,
    "gc": 10,
-   "dg": 19,
+   "dg": 20,
    "descuento": 0,
-   "pts": 44,
+   "pts": 47,
    "zona": "ASCENSO"
   },
   {
@@ -52,15 +52,15 @@
     "nombre": "Attlas eSports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
    },
-   "pj": 17,
-   "g": 13,
+   "pj": 18,
+   "g": 14,
    "e": 1,
    "p": 3,
-   "gf": 25,
+   "gf": 26,
    "gc": 7,
-   "dg": 18,
+   "dg": 19,
    "descuento": 0,
-   "pts": 40,
+   "pts": 43,
    "zona": "ASCENSO"
   },
   {
@@ -70,15 +70,15 @@
     "nombre": "InfinitX",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-904-1793284842685.webp"
    },
-   "pj": 15,
-   "g": 12,
+   "pj": 16,
+   "g": 13,
    "e": 2,
    "p": 1,
-   "gf": 21,
+   "gf": 23,
    "gc": 3,
-   "dg": 18,
+   "dg": 20,
    "descuento": 0,
-   "pts": 38,
+   "pts": 41,
    "zona": "REDUCIDO"
   },
   {
@@ -214,13 +214,13 @@
     "nombre": "Interior SAD",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp"
    },
-   "pj": 16,
+   "pj": 17,
    "g": 8,
    "e": 1,
-   "p": 7,
+   "p": 8,
    "gf": 11,
-   "gc": 16,
-   "dg": -5,
+   "gc": 18,
+   "dg": -7,
    "descuento": 0,
    "pts": 25,
    "zona": null
@@ -250,13 +250,13 @@
     "nombre": "JOVATOS JUNIORS",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-137-1793991216536.webp"
    },
-   "pj": 17,
+   "pj": 18,
    "g": 6,
    "e": 4,
-   "p": 7,
+   "p": 8,
    "gf": 9,
-   "gc": 18,
-   "dg": -9,
+   "gc": 19,
+   "dg": -10,
    "descuento": 0,
    "pts": 22,
    "zona": null
@@ -269,14 +269,14 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1796410730577.webp"
    },
    "pj": 18,
-   "g": 5,
-   "e": 4,
+   "g": 6,
+   "e": 3,
    "p": 9,
-   "gf": 10,
+   "gf": 11,
    "gc": 19,
-   "dg": -9,
+   "dg": -8,
    "descuento": 0,
-   "pts": 19,
+   "pts": 21,
    "zona": null
   },
   {
@@ -304,13 +304,13 @@
     "nombre": "LMJ eSports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-150-1793806728684.webp"
    },
-   "pj": 17,
+   "pj": 18,
    "g": 4,
    "e": 3,
-   "p": 10,
+   "p": 11,
    "gf": 10,
-   "gc": 18,
-   "dg": -8,
+   "gc": 19,
+   "dg": -9,
    "descuento": 0,
    "pts": 15,
    "zona": null
@@ -336,24 +336,6 @@
   {
    "posicion": 18,
    "club": {
-    "id": 145,
-    "nombre": "CA Colegiales",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-145-1793989174427.webp"
-   },
-   "pj": 19,
-   "g": 0,
-   "e": 4,
-   "p": 15,
-   "gf": 0,
-   "gc": 21,
-   "dg": -21,
-   "descuento": 0,
-   "pts": 4,
-   "zona": "DESCENSO"
-  },
-  {
-   "posicion": 19,
-   "club": {
     "id": 138,
     "nombre": "Claypole eSp",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-808-1793220934143.webp"
@@ -370,7 +352,7 @@
    "zona": "DESCENSO"
   },
   {
-   "posicion": 20,
+   "posicion": 19,
    "club": {
     "id": 184,
     "nombre": "Familia Defensor",
@@ -382,6 +364,24 @@
    "p": 16,
    "gf": 2,
    "gc": 24,
+   "dg": -22,
+   "descuento": 0,
+   "pts": 3,
+   "zona": "DESCENSO"
+  },
+  {
+   "posicion": 20,
+   "club": {
+    "id": 145,
+    "nombre": "CA Colegiales",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-145-1793989174427.webp"
+   },
+   "pj": 19,
+   "g": 0,
+   "e": 3,
+   "p": 16,
+   "gf": 0,
+   "gc": 22,
    "dg": -22,
    "descuento": 0,
    "pts": 3,

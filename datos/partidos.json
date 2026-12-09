@@ -45167,13 +45167,27 @@
   },
   "gf": 1,
   "gc": 0,
-  "estado": "wo",
+  "estado": "finalizado",
   "url_origen": "https://vpugvirtualprouruguaygaming.com/partidos/747",
   "temporada": {
    "clave": "vpug-7-3",
    "nombre": "Tercera División 2026 T1"
   },
-  "stats": [],
+  "stats": [
+   {
+    "alias": "VSP-Ch4cKaL",
+    "alias_id": "837",
+    "nombre": "ARIELORTEGA",
+    "posicion": "DC",
+    "goles": 1,
+    "asistencias": 0,
+    "mvp": true,
+    "rating": 7.5,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   }
+  ],
   "equipo_stats": null
  },
  {
