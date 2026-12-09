@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import forma, chip, tabla_pos, cierre, llave %}
+{% from "_macros.html" import forma, chip, tabla_pos, cierre, cierre_elim, llave %}
 {% block titulo %}{{ club }} | Tablas{% endblock %}
 {% block contenido %}
 <div class="pagina">
@@ -21,17 +21,17 @@
   </div>
 
   {% for t in tablas %}
-  <section id="comp-{{ t.id }}" role="tabpanel" aria-labelledby="tab-{{ t.id }}" class="comp grande{% if t.final %} final{% endif %} liga-{{ t.liga }}"{% if not loop.first %} hidden{% endif %}>
+  <section id="comp-{{ t.id }}" role="tabpanel" aria-labelledby="tab-{{ t.id }}" class="comp grande{% if t.final or (t.elim and t.elim.fuera) %} final{% endif %} liga-{{ t.liga }}"{% if not loop.first %} hidden{% endif %}>
     <header>
-      {% if t.final %}<p class="sello-final">Torneo finalizado</p>{% endif %}
+      {% if t.final or (t.elim and t.elim.fuera) %}<p class="sello-final">Torneo finalizado</p>{% endif %}
       <h2>{{ chip(t.liga_ui) }} {{ t.competencia }}</h2>
       <p class="meta">{{ t.liga_ui.nombre }}{% if t.temporada %}, {{ t.temporada }}{% endif %}{% if t.elim %}, fase eliminatoria{% elif t.jornadas %}, fecha {{ t.jornadas }}{% endif %}</p>
-      {% if t.forma %}<p class="forma-linea">{{ 'Cierre' if t.final else 'Forma' }} {{ forma(t.forma) }}</p>{% endif %}
+      {% if t.forma %}<p class="forma-linea">{{ 'Cierre' if t.final or (t.elim and t.elim.fuera) else 'Forma' }} {{ forma(t.forma) }}</p>{% endif %}
     </header>
     {% if t.elim %}
-    <p class="elim-estado{% if t.elim.fuera %} fuera{% endif %}"><b>{{ t.elim.titulo }}</b>{% if t.elim.texto %} {{ t.elim.texto }}{% endif %}</p>
+    {% if t.elim.fuera %}{{ cierre_elim(t) }}{% else %}<p class="elim-estado"><b>{{ t.elim.titulo }}</b>{% if t.elim.texto %} {{ t.elim.texto }}{% endif %}</p>{% endif %}
     {{ llave(t) }}
-    <h3 class="ci-titulo">Fase de grupos{% if t.elim.grupo %} · Grupo {{ t.elim.grupo }}{% endif %}</h3>
+    <h3 class="ci-titulo">{{ t.elim.previa }}{% if t.elim.grupo %} · Grupo {{ t.elim.grupo }}{% endif %}</h3>
     {% elif t.final %}{{ cierre(t) }}<h3 class="ci-titulo">Tabla final</h3>{% endif %}
     <div class="scroll-x">{{ tabla_pos(t, t.filas, completa=True) }}</div>
     {% if t.leyenda %}<p class="leyenda">{% for z, nombre in t.leyenda %}<span class="z z-{{ z }}"></span>{{ nombre }} {% endfor %}</p>{% endif %}

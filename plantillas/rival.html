@@ -9,7 +9,7 @@
   <header class="ficha">
     {% if r.escudo %}<img class="escudo-rival" src="{{ r.escudo }}" alt="" width="112" height="112">{% else %}<span class="sin-escudo grande" aria-hidden="true"></span>{% endif %}
     <div>
-      <h1 class="titulo-pagina">{{ r.nombre }}</h1>
+      <h1 class="titulo-pagina club">{{ r.nombre }}</h1>
       <p class="ficha-datos"><span class="rival-en">Rival en {% for l in ligas.values() if l.clave in r.ligas %}{{ chip(l) }}{% endfor %}</span></p>
       {% if r.nombres|length > 1 %}<p class="ficha-datos">También figura como {{ r.nombres.keys()|reject('equalto', r.nombre)|join(', ') }}{% if r.unido_por_escudo %} (mismo escudo){% endif %}.</p>{% endif %}
     </div>

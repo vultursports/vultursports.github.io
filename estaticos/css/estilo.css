@@ -31,6 +31,11 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
+/* Nada se selecciona ni se copia (al tocar la transmisión en el celular se marcaba texto), salvo los
+   nombres de los clubes y los campos donde se escribe */
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+input, textarea, .club, .nombre-eq, .a-rival, .p-rival b, .bk-nombre {
+  -webkit-user-select: text; user-select: text; -webkit-touch-callout: default; }
 body {
   margin: 0;
   background: var(--carbon);
@@ -340,6 +345,9 @@ section + section > .enc, .partidos + .enc { margin-top: 28px; }
 .ci-primero { grid-column: 1 / -1; margin: 0; padding-top: 10px; border-top: 1px solid var(--linea); font-size: .88rem; color: var(--plata); }
 .ci-primero b { color: var(--hueso); }
 .comp.grande .cierre { margin: 12px 0 18px; }
+/* Eliminados de una copa: el nombre de la ronda en lugar del puesto, en gris */
+.cierre.elim-fin { background: linear-gradient(120deg, rgba(255,255,255,.08), rgba(255,255,255,.02) 60%), var(--asfalto-2); border-left-color: var(--plata-osc); }
+.ci-puesto b.ci-ronda { font-size: clamp(2.2rem, 8vw, 2.9rem); line-height: 1; text-transform: uppercase; }
 @media (max-width: 400px) { .cierre { grid-template-columns: 1fr; } }
 .ci-titulo { font: 800 1.1rem/1 var(--display); margin: 0 0 8px; color: var(--plata); text-transform: uppercase; letter-spacing: .04em; }
 

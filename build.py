@@ -444,12 +444,16 @@ def fase_eliminatoria(t: dict, partidos_comp: list) -> None:
             jugados = all(x["ga"] is not None for x in c["partidos"]) if c["partidos"] else False
             c["ga"] = sum(x["ga"] for x in c["partidos"]) if jugados else None
             c["gb"] = sum(x["gb"] for x in c["partidos"]) if jugados else None
+            # Llave jugada entera y sin empate: avanza el que hizo más goles, aunque la ronda
+            # siguiente todavía no esté publicada. Si quedó empatada (penales) no se deduce.
+            if not c.get("avanza") and c["ga"] is not None and c["ga"] != c["gb"]:
+                c["avanza"] = "a" if c["ga"] > c["gb"] else "b"
     t["arbol"] = arbol(rondas)
     for f in t["filas"]:   # la fase de grupos terminó: las flechas de la última fecha no dicen nada
         f["mov"] = None
     nuestras = [i for i, r in enumerate(rondas) if any(c["nos"] for c in r["cruces"])]
     grupo = next((m.group(1) for p in partidos_comp if (m := re.search(r"\(Gr\.?\s*([A-Z0-9]+)\)", p["jornada"]))), None)
-    e = {"grupo": grupo, "cruce": None, "ronda": None}
+    e = {"grupo": grupo, "cruce": None, "ronda": None, "previa": "Fase de grupos" if grupo else "Fase regular"}
     if not nuestras:
         e.update(titulo="Fase eliminatoria", corto="Afuera", texto=f"No clasificamos a {rondas[0]['txt'].lower()}.")
     else:
@@ -460,8 +464,13 @@ def fase_eliminatoria(t: dict, partidos_comp: list) -> None:
         jugado = all(x["ga"] is not None for x in c["partidos"])
         corto = next((v for k, v in RONDA_CORTA if k in r["nombre"].lower()), r["txt"])
         e.update(ronda=r, cruce=c, partido=p_liga)
-        if i + 1 < len(rondas):
-            e.update(titulo=f"Eliminados en {r['txt'].lower()}", corto="Eliminados", fuera=True)
+        nos_lado = "a" if c["a"]["nos"] else "b"
+        perdimos = c.get("avanza") not in (None, nos_lado)
+        if i + 1 < len(rondas) or perdimos:
+            e.update(titulo=f"Eliminados en {r['txt'].lower()}", corto="Eliminados", fuera=True,
+                     ronda_corta=corto)
+        elif jugado and c.get("avanza") == nos_lado and i == len(t["arbol"]) - 1:
+            e.update(titulo="¡Campeones!", corto="Campeones", campeon=True)
         elif jugado:
             e.update(titulo=r["txt"], corto=corto)
         elif i == 0:
@@ -599,7 +608,7 @@ def main():
     # Orden de las competencias: primero la que se juega antes; después las que no publican
     # fixture (VPUG); al final las que ya no tienen partidos por jugar, y después las tablas finales.
     def orden_comp(t):
-        if t["final"]:
+        if t["final"] or (t.get("elim") or {}).get("fuera"):
             return (3, "")
         prox = [p["dt"] for p in proximos if p.get("competencia_id") == t["id"]]
         if prox:

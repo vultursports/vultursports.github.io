@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import forma, chip, fila_partido, tabla_pos, avatar, cierre, bk_llave %}
+{% from "_macros.html" import forma, chip, fila_partido, tabla_pos, avatar, cierre, cierre_elim, bk_llave %}
 {% block contenido %}
 
 {% for proximo in tarjetas %}
@@ -92,16 +92,17 @@
       <p class="fuente"><a class="ver-tabla" href="/tablas/#comp-{{ t.id }}">Ver tabla final</a>. Fuente: <a href="{{ t.url_origen }}" target="_blank" rel="noopener">{{ t.liga_ui.nombre }}</a></p>
     </article>
     {% elif t.elim %}{% set E = t.elim %}
-    <article class="comp liga-{{ t.liga }}">
+    <article class="comp{% if E.fuera %} final{% endif %} liga-{{ t.liga }}">
       <header>
         <h3>{{ chip(t.liga_ui) }} {{ t.competencia }}</h3>
-        <p class="pos-badge elim"><b>{{ E.corto }}</b>fase eliminatoria</p>
+        {% if E.fuera %}<p class="sello-final">Torneo finalizado</p>{% else %}<p class="pos-badge elim"><b>{{ E.corto }}</b>fase eliminatoria</p>{% endif %}
       </header>
-      <p class="elim-estado{% if E.fuera %} fuera{% endif %}"><b>{{ E.titulo }}</b>{% if E.texto %} {{ E.texto }}{% endif %}</p>
+      {% if E.fuera %}{{ cierre_elim(t) }}{% else %}
+      <p class="elim-estado"><b>{{ E.titulo }}</b>{% if E.texto %} {{ E.texto }}{% endif %}</p>{% endif %}
       <ol class="camino" aria-label="Camino a la final">{% for x in E.camino %}<li class="cm-{{ x.estado }}"{% if x.estado == 'actual' %} aria-current="step"{% endif %}>{{ x.txt }}</li>{% endfor %}</ol>
       {% if E.cruce %}<div class="elim-llave">{{ bk_llave(E.cruce) }}</div>{% endif %}
-      {% if t.vultur %}<p class="elim-grupos">Fase de grupos: {{ t.vultur.pos }}°{% if E.grupo %} del Grupo {{ E.grupo }}{% endif %}, {{ t.vultur.pts }} {{ 'punto' if t.vultur.pts == 1 else 'puntos' }}.</p>{% endif %}
-      {% if t.forma %}<p class="forma-linea">Forma {{ forma(t.forma) }}</p>{% endif %}
+      {% if t.vultur and not E.fuera %}<p class="elim-grupos">{{ E.previa }}: {{ t.vultur.pos }}°{% if E.grupo %} del Grupo {{ E.grupo }}{% endif %}, {{ t.vultur.pts }} {{ 'punto' if t.vultur.pts == 1 else 'puntos' }}.</p>{% endif %}
+      {% if t.forma %}<p class="forma-linea">{{ 'Cierre' if E.fuera else 'Forma' }} {{ forma(t.forma) }}</p>{% endif %}
       <p class="fuente"><a class="ver-tabla" href="/tablas/#comp-{{ t.id }}">Ver cruces y tabla</a>{% if E.partido %} · <a href="{{ E.partido.pagina }}">Detalles del partido</a>{% endif %}. Fuente: <a href="{{ t.url_origen }}" target="_blank" rel="noopener">{{ t.liga_ui.nombre }}</a></p>
     </article>
     {% else %}
