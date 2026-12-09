@@ -49,14 +49,14 @@
     "pos": 3,
     "equipo": "InfinitX",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-904-1793284842685.webp",
-    "pj": 16,
+    "pj": 17,
     "g": 13,
-    "e": 2,
+    "e": 3,
     "p": 1,
-    "gf": 23,
-    "gc": 3,
+    "gf": 25,
+    "gc": 5,
     "dg": 20,
-    "pts": 41,
+    "pts": 42,
     "zona": "reducido",
     "es_vultur": false,
     "mov": -2
@@ -111,6 +111,22 @@
    },
    {
     "pos": 7,
+    "equipo": "Vidon Bar CBA",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp",
+    "pj": 18,
+    "g": 10,
+    "e": 3,
+    "p": 5,
+    "gf": 17,
+    "gc": 11,
+    "dg": 6,
+    "pts": 33,
+    "zona": "reducido",
+    "es_vultur": false,
+    "mov": 0
+   },
+   {
+    "pos": 8,
     "equipo": "Vultur Sports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp",
     "pj": 17,
@@ -123,23 +139,7 @@
     "pts": 32,
     "zona": "reducido",
     "es_vultur": true,
-    "mov": 3
-   },
-   {
-    "pos": 8,
-    "equipo": "Vidon Bar CBA",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp",
-    "pj": 17,
-    "g": 10,
-    "e": 2,
-    "p": 5,
-    "gf": 15,
-    "gc": 9,
-    "dg": 6,
-    "pts": 32,
-    "zona": "reducido",
-    "es_vultur": false,
-    "mov": -1
+    "mov": 2
    },
    {
     "pos": 9,
@@ -334,7 +334,7 @@
     "mov": -1
    }
   ],
-  "actualizado": "2026-12-09T17:01:07+00:00",
+  "actualizado": "2026-12-09T18:09:45+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -727,7 +727,7 @@
     "mov": 0
    }
   ],
-  "actualizado": "2026-12-09T17:01:45+00:00",
+  "actualizado": "2026-12-09T18:10:15+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -989,7 +989,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-09T17:02:28+00:00",
+  "actualizado": "2026-12-09T18:10:55+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]
