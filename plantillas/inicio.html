@@ -99,11 +99,13 @@
       </header>
       {% if E.fuera %}{{ cierre_elim(t) }}{% else %}
       <p class="elim-estado"><b>{{ E.titulo }}</b>{% if E.texto %} {{ E.texto }}{% endif %}</p>{% endif %}
+      {% if not E.fuera %}
       <ol class="camino" aria-label="Camino a la final">{% for x in E.camino %}<li class="cm-{{ x.estado }}"{% if x.estado == 'actual' %} aria-current="step"{% endif %}>{{ x.txt }}</li>{% endfor %}</ol>
       {% if E.cruce %}<div class="elim-llave">{{ bk_llave(E.cruce) }}</div>{% endif %}
+      {% endif %}
       {% if t.vultur and not E.fuera %}<p class="elim-grupos">{{ E.previa }}: {{ t.vultur.pos }}°{% if E.grupo %} del Grupo {{ E.grupo }}{% endif %}, {{ t.vultur.pts }} {{ 'punto' if t.vultur.pts == 1 else 'puntos' }}.</p>{% endif %}
       {% if t.forma %}<p class="forma-linea">{{ 'Cierre' if E.fuera else 'Forma' }} {{ forma(t.forma) }}</p>{% endif %}
-      <p class="fuente"><a class="ver-tabla" href="/tablas/#comp-{{ t.id }}">Ver cruces y tabla</a>{% if E.partido %} · <a href="{{ E.partido.pagina }}">Detalles del partido</a>{% endif %}. Fuente: <a href="{{ t.url_origen }}" target="_blank" rel="noopener">{{ t.liga_ui.nombre }}</a></p>
+      <p class="fuente"><a class="ver-tabla" href="/tablas/#comp-{{ t.id }}">{{ 'Ver tabla' if E.fuera else 'Ver cruces y tabla' }}</a>{% if E.partido %} · <a href="{{ E.partido.pagina }}">Detalles del partido</a>{% endif %}. Fuente: <a href="{{ t.url_origen }}" target="_blank" rel="noopener">{{ t.liga_ui.nombre }}</a></p>
     </article>
     {% else %}
     <article class="comp liga-{{ t.liga }}">
