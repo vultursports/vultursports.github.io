@@ -117,7 +117,7 @@
 {% if c %}
 {% set p0 = c.partidos[0] %}
 <div class="bk-llave{% if c.nos %} nosotros{% endif %}{% if c.ga is not none %} jugada{% endif %}">
-  <p class="bk-meta">{% if c.partidos|length > 1 %}{% for x in c.partidos %}{% if not loop.first %} · {% endif %}{{ 'Ida' if loop.first else 'Vuelta' }} {% if x.ga is not none %}{{ x.ga }}-{{ x.gb }}{% else %}{{ x.dia }}{% endif %}{% endfor %}{% elif c.ga is not none %}Jugado el {{ p0.dia }}{% else %}<time datetime="{{ p0.fecha_utc }}">{{ p0.dia }} · {{ p0.hora }}</time>{% endif %}</p>
+  <p class="bk-meta">{% if not c.partidos %}Fecha a confirmar{% elif c.partidos|length > 1 %}{% for x in c.partidos %}{% if not loop.first %} · {% endif %}{{ 'Ida' if loop.first else 'Vuelta' }} {% if x.ga is not none %}{{ x.ga }}-{{ x.gb }}{% else %}{{ x.dia }}{% endif %}{% endfor %}{% elif c.ga is not none %}Jugado el {{ p0.dia }}{% else %}<time datetime="{{ p0.fecha_utc }}">{{ p0.dia }} · {{ p0.hora }}</time>{% endif %}</p>
   {% for lado, e, g in [('a', c.a, c.ga), ('b', c.b, c.gb)] %}
   <div class="bk-eq{% if e.nos %} es-nos{% endif %}{% if c.avanza == lado %} avanza{% elif c.avanza %} queda{% endif %}">
     {% if e.escudo %}<img src="{{ e.escudo }}" alt="" width="20" height="20" loading="lazy">{% else %}<span class="sin-escudo chico" aria-hidden="true"></span>{% endif %}

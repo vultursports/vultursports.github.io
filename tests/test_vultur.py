@@ -252,20 +252,24 @@ class DatosEA(unittest.TestCase):
         (EA guarda la hora de fin). El partido de la ida no es un reinicio del de VPUG, ni la vuelta
         de la ida."""
         from conectores import ea
-        p = [self.liga("vpug", "2026-12-10T01:30:00Z", "ALMA CRIOLLA", None, None),
-             self.liga("ida", "2026-12-10T02:00:00Z", "Alma Criolla CF", None, None),
-             self.liga("vuelta", "2026-12-10T02:30:00Z", "Alma Criolla CF", None, None)]
-        eas = {"1": {**self.ea("1", "2026-12-10T02:04:20Z", "ALMA CRIOLLA", 0, 1), "goles_jugadores": [0, 1], "minutos": 91},
-               "2": {**self.ea("2", "2026-12-10T02:27:10Z", "ALMA CRIOLLA", 0, 3), "goles_jugadores": [0, 2], "minutos": 92},
-               "3": {**self.ea("3", "2026-12-10T02:57:18Z", "ALMA CRIOLLA", 2, 1), "goles_jugadores": [2, 1], "minutos": 92}}
+        p = [self.liga("vpug", "2026-12-10T01:30:00Z", "ALMA CRIOLLA", None, None, competencia_id="vpug"),
+             self.liga("ida", "2026-12-10T02:00:00Z", "Alma Criolla CF", None, None, competencia_id="vpn"),
+             self.liga("vuelta", "2026-12-10T02:30:00Z", "Alma Criolla CF", None, None, competencia_id="vpn")]
+        eas = {"1": {**self.ea("1", "2026-12-10T02:04:20Z", "ALMA CRIOLLA", 0, 1), "goles_jugadores": [0, 1],
+                     "goles_recibidos": [0, 1], "minutos": 91},
+               "2": {**self.ea("2", "2026-12-10T02:27:10Z", "ALMA CRIOLLA", 0, 3), "goles_jugadores": [0, 2],
+                     "goles_recibidos": [2, 2], "minutos": 92},
+               "3": {**self.ea("3", "2026-12-10T02:57:18Z", "ALMA CRIOLLA", 2, 1), "goles_jugadores": [1, 1],
+                     "goles_recibidos": [2, 1], "minutos": 92}}
         u = ea.unir(p, eas)
-        self.assertEqual(u["vpug"]["id"], "1")
-        self.assertNotIn("ida", u)  # su partido de EA tiene el marcador dudoso: sin provisorio
-        self.assertEqual(u["vuelta"]["id"], "3")
-        # Solo la ida y vuelta, con la ida bien registrada: cada una con su partido
-        eas["2"]["goles_jugadores"] = [0, 3]
-        u = ea.unir(p[1:], {"2": eas["2"], "3": eas["3"]})
-        self.assertEqual((u["ida"]["id"], u["vuelta"]["id"]), ("2", "3"))
+        self.assertEqual(u["vpug"]["id"], "1")   # otra liga: el orden sale del horario
+        self.assertNotIn("ida", u)                # ida y vuelta sin resultado: no se sabe el orden
+        self.assertNotIn("vuelta", u)
+        # Con los oficiales (ida 2-1, vuelta 2-2): se jugó primero la vuelta, se une por el marcador
+        p[1].update(gf=2, gc=1)
+        p[2].update(gf=2, gc=2)
+        u = ea.unir(p, eas)
+        self.assertEqual((u["vpug"]["id"], u["ida"]["id"], u["vuelta"]["id"]), ("1", "3", "2"))
 
     def test_goles_perdidos_de_un_expulsado(self):
         """Al goleador lo sacaron del lobby al final: EA dejó su registro vacío y perdió sus goles,
@@ -371,6 +375,23 @@ class PlayoffsVpn(unittest.TestCase):
         self.assertEqual(nuestro["avanza"], "b")
         self.assertIsNone(r[1]["cruces"][0]["partidos"][0]["ga"])
         self.assertIsNone(vpn.eliminatoria([], 1, {}))
+
+    def test_ronda_siguiente_sin_publicar(self):
+        """Octavos jugados y VPN sin publicar los cuartos (10/12/2026): avanzamos por el global y la
+        ronda siguiente se arma con los ganadores, de a dos llaves seguidas."""
+        ms = [self.m(1, 1, 2, "2026-12-10T02:00:00.000Z", 0, 2), self.m(1, 2, 1, "2026-12-10T02:30:00.000Z", 1, 0),
+              self.m(1, 3, 4, "2026-12-10T02:00:00.000Z", 2, 1), self.m(1, 4, 3, "2026-12-10T02:30:00.000Z", 2, 2),
+              self.m(1, 5, 6, "2026-12-10T02:00:00.000Z", 1, 1), self.m(1, 6, 5, "2026-12-10T02:30:00.000Z", 1, 1),
+              self.m(1, 7, 8, "2026-12-10T02:00:00.000Z", 1, 0), self.m(1, 8, 7, "2026-12-10T02:30:00.000Z", 0, 0)]
+        t = {"filas": [], "eliminatoria": vpn.eliminatoria(ms, 3, vpn.nombres_rondas(ms))}
+        build.fase_eliminatoria(t, [])
+        cuartos = t["eliminatoria"][-1]
+        self.assertEqual(cuartos["nombre"], "Semifinal")
+        self.assertEqual([(c["a"]["nombre"], c["b"]["nombre"]) for c in cuartos["cruces"]],
+                         [("Equipo 2", "Equipo 3"), ("Por definir", "Equipo 7")])  # 5-6 empatada: penales
+        self.assertEqual(t["elim"]["titulo"], "En semifinal")
+        self.assertEqual(t["elim"]["rival"]["nombre"], "Equipo 2")
+        self.assertFalse(t["arbol"][1]["publicada"])
 
 
 class WoLva(unittest.TestCase):

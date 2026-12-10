@@ -402,7 +402,7 @@ def arbol(rondas: list) -> list:
         if k < len(rondas):
             r = rondas[k]
             slots = list(r["cruces"]) + [None] * max(0, cant - len(r["cruces"]))
-            cols.append({"txt": r["txt"], "slots": slots, "publicada": True})
+            cols.append({"txt": r["txt"], "slots": slots, "publicada": not r.get("proyectada")})
         else:
             nombre = NOMBRE_POR_CRUCES.get(cant, f"Ronda {k + 1}")
             cols.append({"txt": nombre, "slots": [None] * cant, "publicada": False})
@@ -424,6 +424,27 @@ def arbol(rondas: list) -> list:
         col["pares"] = [col["slots"][i:i + 2] for i in range(0, len(col["slots"]), 2)]
         col["nos"] = any(c and c["nos"] for c in col["slots"])
     return cols
+
+
+def proyectar_ronda(rondas: list) -> None:
+    """La liga todavía no publicó la ronda siguiente pero ya se sabe quién avanzó: se arma con los
+    ganadores, de a dos llaves seguidas en el orden del cuadro (como lo dibuja la liga), sin fechas.
+    Si de un lado todavía no hay ganador, queda "Por definir". Se reemplaza sola cuando la liga
+    publica la ronda (10/12/2026: VPN tardó en publicar los cuartos)."""
+    ult = rondas[-1] if rondas else None
+    if not ult or len(ult["cruces"]) < 2:
+        return
+    ganador = lambda c: (c[c["avanza"]] if c and c.get("avanza") else None)
+    cruces = []
+    for i in range(0, len(ult["cruces"]), 2):
+        a, b = (ganador(c) for c in (ult["cruces"][i:i + 2] + [None])[:2])
+        if a or b:
+            a, b = (x or {"nombre": "Por definir", "escudo": None, "nos": False} for x in (a, b))
+            cruces.append({"a": dict(a), "b": dict(b), "partidos": [], "avanza": None, "proyectado": True,
+                           "nos": a["nos"] or b["nos"], "ga": None, "gb": None})
+    if cruces:
+        nombre = NOMBRE_POR_CRUCES.get((len(ult["cruces"]) + 1) // 2, "Ronda siguiente")
+        rondas.append({"nombre": nombre, "txt": ronda_txt(nombre), "cruces": cruces, "proyectada": True})
 
 
 def fase_eliminatoria(t: dict, partidos_comp: list) -> None:
@@ -448,6 +469,7 @@ def fase_eliminatoria(t: dict, partidos_comp: list) -> None:
             # siguiente todavía no esté publicada. Si quedó empatada (penales) no se deduce.
             if not c.get("avanza") and c["ga"] is not None and c["ga"] != c["gb"]:
                 c["avanza"] = "a" if c["ga"] > c["gb"] else "b"
+    proyectar_ronda(rondas)
     t["arbol"] = arbol(rondas)
     for f in t["filas"]:   # la fase de grupos terminó: las flechas de la última fecha no dicen nada
         f["mov"] = None
@@ -461,7 +483,7 @@ def fase_eliminatoria(t: dict, partidos_comp: list) -> None:
         r = rondas[i]
         c = next(c for c in r["cruces"] if c["nos"])
         p_liga = next((p for p in partidos_comp if p["jornada"] == r["nombre"]), None)
-        jugado = all(x["ga"] is not None for x in c["partidos"])
+        jugado = bool(c["partidos"]) and all(x["ga"] is not None for x in c["partidos"])
         corto = next((v for k, v in RONDA_CORTA if k in r["nombre"].lower()), r["txt"])
         e.update(ronda=r, cruce=c, partido=p_liga)
         nos_lado = "a" if c["a"]["nos"] else "b"

@@ -203,6 +203,9 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
       Un solo partido con otro marcador (por ejemplo, una sanción de la liga) no se une.
     - Sin resultado (la liga no lo cargó todavía): nombre parecido y marcador confiable. Sirve para
       mostrar un resultado provisorio.
+    - Ida y vuelta la misma noche (misma competencia y rival): sin resultado no hay provisorio (no se
+      sabe el orden en que se jugaron); con resultado se une el partido de EA de la noche con el mismo
+      marcador (también por los goles recibidos). Si ninguno coincide, se sigue con las reglas de arriba.
     - Los W.O. no se jugaron: no se unen. Cada partido de EA se usa una sola vez.
     """
     ahora = ahora or datetime.now(timezone.utc)
@@ -221,6 +224,26 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
         hasta = min([f + DESPUES] + [_dt(q["fecha_utc"]) + DURACION_MIN for q in partidos
                                      if q.get("estado") != "wo" and f < _dt(q["fecha_utc"]) <= f + DESPUES
                                      and parecido(p["rival"]["nombre"], q["rival"]["nombre"]) >= MIN_PARECIDO])
+        # Ida y vuelta en la misma noche (misma competencia y rival): no se sabe en qué orden se
+        # jugaron (10/12/2026 contra Alma Criolla se jugó primero la vuelta). Sin resultado oficial no
+        # hay provisorio; con resultado, vale el partido de EA de esa noche con el mismo marcador.
+        hermanos = [q for q in partidos if q is not p and q.get("estado") != "wo"
+                    and q.get("competencia_id") == p.get("competencia_id")
+                    and abs(_dt(q["fecha_utc"]) - f) <= DESPUES
+                    and parecido(p["rival"]["nombre"], q["rival"]["nombre"]) >= MIN_PARECIDO]
+        if hermanos:
+            if p.get("gf") is None:
+                continue
+            fechas = [f] + [_dt(q["fecha_utc"]) for q in hermanos]
+            desde_n, hasta_n = min(fechas) - ANTES, max(fechas) + DESPUES
+            for m in ea_partidos.values():
+                sim = parecido(p["rival"]["nombre"], m["rival"]["nombre"])
+                if (desde_n <= _dt(m["fecha_utc"]) <= hasta_n and sim >= MIN_PARECIDO
+                        and (m.get("minutos") is None or m["minutos"] >= MIN_MINUTOS)
+                        and (p["gf"], p.get("gc")) in marcadores(m) | {tuple(m.get("goles_recibidos") or ())}):
+                    pares.append((0, -sim, abs(_dt(m["fecha_utc"]) - f - timedelta(minutes=20)), p["id"], m["id"]))
+            if any(x[3] == p["id"] for x in pares):
+                continue
         grupos = {}
         for m in ea_partidos.values():
             if f - ANTES <= _dt(m["fecha_utc"]) <= hasta:
@@ -241,9 +264,9 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
             elif not marcador_seguro(m):
                 continue
             d = _dt(m["fecha_utc"]) - f
-            pares.append((-sim, abs(d - timedelta(minutes=20)), p["id"], m["id"]))
+            pares.append((1, -sim, abs(d - timedelta(minutes=20)), p["id"], m["id"]))
     usados_p, usados_m, res = set(), set(), {}
-    for _, _, pid, mid in sorted(pares):
+    for *_, pid, mid in sorted(pares):   # primero los de ida y vuelta unidos por el marcador
         if pid in usados_p or mid in usados_m:
             continue
         usados_p.add(pid); usados_m.add(mid)
