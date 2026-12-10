@@ -17,14 +17,14 @@
     "pos": 1,
     "equipo": "Pueblo Manya",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-168-1793990713827.webp",
-    "pj": 18,
-    "g": 15,
+    "pj": 19,
+    "g": 16,
     "e": 2,
     "p": 1,
-    "gf": 30,
+    "gf": 31,
     "gc": 10,
-    "dg": 20,
-    "pts": 47,
+    "dg": 21,
+    "pts": 50,
     "zona": "ascenso",
     "es_vultur": false,
     "mov": 1
@@ -33,14 +33,14 @@
     "pos": 2,
     "equipo": "Attlas eSports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp",
-    "pj": 18,
-    "g": 14,
+    "pj": 19,
+    "g": 15,
     "e": 1,
     "p": 3,
-    "gf": 26,
+    "gf": 29,
     "gc": 7,
-    "dg": 19,
-    "pts": 43,
+    "dg": 22,
+    "pts": 46,
     "zona": "ascenso",
     "es_vultur": false,
     "mov": 6
@@ -65,13 +65,13 @@
     "pos": 4,
     "equipo": "AllBoysCantera",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp",
-    "pj": 18,
+    "pj": 19,
     "g": 11,
     "e": 3,
-    "p": 4,
+    "p": 5,
     "gf": 17,
-    "gc": 6,
-    "dg": 11,
+    "gc": 7,
+    "dg": 10,
     "pts": 36,
     "zona": "reducido",
     "es_vultur": false,
@@ -193,13 +193,13 @@
     "pos": 12,
     "equipo": "La Blanca Fc",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-155-1793989269922.webp",
-    "pj": 16,
+    "pj": 17,
     "g": 7,
     "e": 3,
-    "p": 6,
+    "p": 7,
     "gf": 19,
-    "gc": 19,
-    "dg": 0,
+    "gc": 22,
+    "dg": -3,
     "pts": 24,
     "zona": null,
     "es_vultur": false,
@@ -334,7 +334,7 @@
     "mov": -1
    }
   ],
-  "actualizado": "2026-12-10T12:01:04+00:00",
+  "actualizado": "2026-12-10T13:01:15+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -934,7 +934,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-10T12:01:42+00:00",
+  "actualizado": "2026-12-10T13:01:52+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -1366,7 +1366,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-10T12:02:23+00:00",
+  "actualizado": "2026-12-10T13:02:33+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]

@@ -81,7 +81,7 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-168-1793990713827.webp"
    },
    "valor": 15,
-   "partidos": 14
+   "partidos": 15
   },
   {
    "id": 904,
@@ -103,7 +103,7 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
    },
    "valor": 8,
-   "partidos": 12
+   "partidos": 13
   },
   {
    "id": 1841,
@@ -125,7 +125,7 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
    },
    "valor": 5,
-   "partidos": 14
+   "partidos": 15
   }
  ]
 }
