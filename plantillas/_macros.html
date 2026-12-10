@@ -141,7 +141,7 @@
       <div class="bk-col">
         {% for par in col.pares %}
         <div class="bk-par{% if par|length == 1 %} solo{% endif %}">
-          {% for c in par %}<div class="bk-slot{% if c and c.nos %} nos{% endif %}">{{ bk_llave(c) }}</div>{% endfor %}
+          {% for c in par %}<div class="bk-slot{% if c and c.nos %} nos{% if c.avanza and c[c.avanza].nos %} pasa{% endif %}{% endif %}">{{ bk_llave(c) }}</div>{% endfor %}
         </div>
         {% endfor %}
       </div>

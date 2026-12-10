@@ -406,6 +406,10 @@ section + section > .enc, .partidos + .enc { margin-top: 28px; }
   .pagina:not(.todas-juntas) .bk-ronda + .bk-ronda .bk-slot.nos::before { border-top-color: var(--rojo); }
   .pagina:not(.todas-juntas) .bk-ronda:not(.ultima) .bk-slot.nos::after { content: ""; position: absolute; right: calc(var(--gap) / -2); top: 50%;
     width: calc(var(--gap) / 2); border-top: 1px solid var(--rojo); z-index: 1; }
+  /* Si pasamos de ronda, el trayecto sigue en rojo por la vertical del corchete hasta la llave siguiente */
+  .pagina:not(.todas-juntas) .bk-ronda:not(.ultima) .bk-par:not(.solo) .bk-slot.pasa:first-child::after { bottom: 0; border-right: 1px solid var(--rojo); }
+  .pagina:not(.todas-juntas) .bk-ronda:not(.ultima) .bk-par:not(.solo) .bk-slot.pasa:last-child::after { top: 0; bottom: 50%;
+    border-top: 0; border-bottom: 1px solid var(--rojo); border-right: 1px solid var(--rojo); }
 }
 /* Inicio: camino a la final (rondas del cuadro) y nuestra llave */
 .camino { list-style: none; margin: 2px 0 12px; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 3px; }
