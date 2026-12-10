@@ -137,6 +137,14 @@ def main() -> int:
                     carga.append({"liga": clave, "partido": p["id"], "rival": p["rival"]["nombre"],
                                   "jugado": p["fecha_utc"], "detectado": ahora_iso()})
                 partidos[p["id"]] = p
+            # Un partido sin jugar que desaparece de una competencia que la fuente sigue devolviendo
+            # fue borrado o reprogramado por la liga (p. ej. VPN rehace los cruces de playoffs con
+            # otros ids): se descarta para no mostrarlo repetido. Los jugados se conservan siempre.
+            nuevos = {p["id"] for p in out["partidos"]}
+            comps = {p.get("competencia_id") for p in out["partidos"]}
+            for pid, v in previos.items():
+                if pid not in nuevos and v.get("gf") is None and v.get("competencia_id") in comps:
+                    del partidos[pid]
             ahora = ahora_iso()
             publicadas = set()  # tablas de torneos en juego
             for t in out["tablas"]:
