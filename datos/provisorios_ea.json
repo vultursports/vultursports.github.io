@@ -26,7 +26,12 @@
    1
   ],
   "visto": "2026-12-10T06:46:41+00:00",
-  "oficial": null,
-  "coincide": null
+  "oficial": [
+   2,
+   2
+  ],
+  "coincide": false,
+  "estado_oficial": "finalizado",
+  "cargado": "2026-12-10T19:02:28+00:00"
  }
 }

@@ -45797,15 +45797,150 @@
    "nombre": "Alma Criolla CF",
    "escudo": "https://media.virtualpronetwork.com/teamlogos/506e303327fbd3fe62ff202d7f359d30_thumb.png"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 2,
+  "gc": 1,
+  "estado": "finalizado",
   "url_origen": "https://virtualpronetwork.com/uy/matches/786366",
   "temporada": {
    "clave": "vpn-6449",
    "nombre": "Liga Argentina 4ta División T11"
   },
-  "stats": []
+  "stats": [
+   {
+    "alias": "MichaelGB1981",
+    "alias_id": "277620",
+    "posicion": "PO",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "MixaelYT",
+    "alias_id": "272945",
+    "posicion": "LTD",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "Corona_ruso",
+    "alias_id": "279383",
+    "posicion": "DFC",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": true,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "Zk__godd",
+    "alias_id": "289333",
+    "posicion": "DFC",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "Tiro_loko12",
+    "alias_id": "279373",
+    "posicion": "LTI",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "canflecto12",
+    "alias_id": "279385",
+    "posicion": "MCD",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "MateoAlvarezIACC",
+    "alias_id": "289479",
+    "posicion": "MD",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "soldierjah22",
+    "alias_id": "270808",
+    "posicion": "MI",
+    "goles": 0,
+    "asistencias": 1,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "-D1rty-Arg",
+    "alias_id": "289726",
+    "posicion": "MCO",
+    "goles": 1,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "VSP-Ch4cKaL",
+    "alias_id": "272943",
+    "posicion": "DD",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "xRagnar-_zZ",
+    "alias_id": "283161",
+    "posicion": "DI",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   }
+  ],
+  "equipo_stats": null,
+  "formacion": "4-1-2-1-2"
  },
  {
   "id": "vpn-786367",
@@ -45819,15 +45954,150 @@
    "nombre": "Alma Criolla CF",
    "escudo": "https://media.virtualpronetwork.com/teamlogos/506e303327fbd3fe62ff202d7f359d30_thumb.png"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 2,
+  "gc": 2,
+  "estado": "finalizado",
   "url_origen": "https://virtualpronetwork.com/uy/matches/786367",
   "temporada": {
    "clave": "vpn-6449",
    "nombre": "Liga Argentina 4ta División T11"
   },
-  "stats": []
+  "stats": [
+   {
+    "alias": "MichaelGB1981",
+    "alias_id": "277620",
+    "posicion": "PO",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "MixaelYT",
+    "alias_id": "272945",
+    "posicion": "LTD",
+    "goles": 0,
+    "asistencias": 1,
+    "mvp": true,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "Corona_ruso",
+    "alias_id": "279383",
+    "posicion": "DFC",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "Zk__godd",
+    "alias_id": "289333",
+    "posicion": "DFC",
+    "goles": 1,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "Tiro_loko12",
+    "alias_id": "279373",
+    "posicion": "LTI",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "canflecto12",
+    "alias_id": "279385",
+    "posicion": "MCD",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "MateoAlvarezIACC",
+    "alias_id": "289479",
+    "posicion": "MD",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "soldierjah22",
+    "alias_id": "270808",
+    "posicion": "MI",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "-D1rty-Arg",
+    "alias_id": "289726",
+    "posicion": "MCO",
+    "goles": 0,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "VSP-Ch4cKaL",
+    "alias_id": "272943",
+    "posicion": "DD",
+    "goles": 0,
+    "asistencias": 1,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   },
+   {
+    "alias": "xRagnar-_zZ",
+    "alias_id": "283161",
+    "posicion": "DI",
+    "goles": 1,
+    "asistencias": 0,
+    "mvp": false,
+    "rating": null,
+    "amarillas": 0,
+    "rojas": 0,
+    "valla_invicta": false
+   }
+  ],
+  "equipo_stats": null,
+  "formacion": "4-1-2-1-2"
  },
  {
   "id": "vpug-774",

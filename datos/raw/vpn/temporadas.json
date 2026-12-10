@@ -50,6 +50,11 @@
    "movement": null,
    "badges": [
     {
+     "key": "playoffs",
+     "label": "Playoffs",
+     "tone": "info"
+    },
+    {
      "key": "active",
      "label": "En curso",
      "tone": "live"
@@ -58,15 +63,15 @@
    "stats": [
     {
      "label": "PJ",
-     "value": "20"
+     "value": "22"
     },
     {
      "label": "G-E-P",
-     "value": "12-5-3"
+     "value": "13-6-3"
     },
     {
      "label": "Goles",
-     "value": "29:12"
+     "value": "33:15"
     },
     {
      "label": "PTS",
@@ -93,9 +98,11 @@
     "L",
     "D",
     "W",
+    "D",
+    "W",
     "D"
    ],
-   "formLabel": "20 partidos: 12 ganados, 5 empatados, 3 perdidos",
+   "formLabel": "22 partidos: 13 ganados, 6 empatados, 3 perdidos",
    "lastMatch": null,
    "squadLabel": "17 jugadores utilizados",
    "stars": [
@@ -153,7 +160,7 @@
     {
      "key": "appearances",
      "label": "Más partidos",
-     "value": "19",
+     "value": "21",
      "unit": "PJ",
      "player": {
       "id": 277620,

@@ -215,5 +215,19 @@
   "rival": "Nacional de uy",
   "jugado": "2026-12-09T02:00:00Z",
   "detectado": "2026-12-09T03:02:53+00:00"
+ },
+ {
+  "liga": "vpn",
+  "partido": "vpn-786366",
+  "rival": "Alma Criolla CF",
+  "jugado": "2026-12-10T02:00:00Z",
+  "detectado": "2026-12-10T19:01:39+00:00"
+ },
+ {
+  "liga": "vpn",
+  "partido": "vpn-786367",
+  "rival": "Alma Criolla CF",
+  "jugado": "2026-12-10T02:30:00Z",
+  "detectado": "2026-12-10T19:01:39+00:00"
  }
 ]
