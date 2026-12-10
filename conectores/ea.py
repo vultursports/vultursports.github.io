@@ -189,7 +189,8 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
     """Devuelve {id del partido de la liga: partido de EA}. El resultado oficial es SIEMPRE el de la
     competencia: EA solo aporta las estadísticas.
 
-    - Se buscan los partidos de EA dentro del horario (de 5 minutos antes a 75 después) y se agrupan
+    - Se buscan los partidos de EA dentro del horario (de 5 minutos antes a 75 después, o hasta 5
+      minutos antes de nuestro siguiente partido si empieza antes) y se agrupan
       por rival. Si contra el mismo rival hubo más de un intento seguido (se salieron para reiniciar),
       vale el último completo: el de menos de 20 minutos no cuenta.
     - Siempre con un rival de nombre parecido: un amistoso contra otro equipo a la misma hora y con
@@ -204,6 +205,7 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
     - Los W.O. no se jugaron: no se unen. Cada partido de EA se usa una sola vez.
     """
     ahora = ahora or datetime.now(timezone.utc)
+    inicios = sorted({_dt(p["fecha_utc"]) for p in partidos})
     pares = []
     for p in partidos:
         if p.get("estado") == "wo" or p.get("manual"):
@@ -211,9 +213,13 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
         f = _dt(p["fecha_utc"])
         if f > ahora:
             continue
+        # El horario termina donde empieza nuestro siguiente partido: en una ida y vuelta contra el
+        # mismo rival (octavos VPN contra Alma Criolla, 10/12/2026) los partidos de la vuelta no son
+        # "reinicios" de la ida.
+        hasta = min([f + DESPUES] + [g - ANTES for g in inicios if g > f])
         grupos = {}
         for m in ea_partidos.values():
-            if -ANTES <= _dt(m["fecha_utc"]) - f <= DESPUES:
+            if f - ANTES <= _dt(m["fecha_utc"]) <= hasta:
                 grupos.setdefault(m["rival"].get("ea_id") or _clave(m["rival"]["nombre"]), []).append(m)
         for intentos in grupos.values():
             completos = sorted((m for m in intentos if m.get("minutos") is None or m["minutos"] >= MIN_MINUTOS),

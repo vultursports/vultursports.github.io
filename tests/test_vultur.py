@@ -247,6 +247,19 @@ class DatosEA(unittest.TestCase):
         p2 = [self.liga("n", "2026-11-20T02:00:00Z", "MARPLA FC", None, None)]
         self.assertEqual(ea.unir(p2, {"2": real}), {})
 
+    def test_ida_y_vuelta_mismo_rival(self):
+        """Octavos VPN contra Alma Criolla (10/12/2026): ida a las 02:00 y vuelta a las 02:30, la vuelta
+        reiniciada. Los partidos de la vuelta no cuentan como reinicios de la ida."""
+        from conectores import ea
+        p = [self.liga("ida", "2026-12-10T02:00:00Z", "Alma Criolla CF", None, None),
+             self.liga("vuelta", "2026-12-10T02:30:00Z", "Alma Criolla CF", None, None)]
+        eas = {"1": {**self.ea("1", "2026-12-10T02:04:20Z", "ALMA CRIOLLA", 0, 1), "goles_jugadores": [0, 1], "minutos": 91},
+               "2": {**self.ea("2", "2026-12-10T02:27:10Z", "ALMA CRIOLLA", 0, 3), "goles_jugadores": [0, 2], "minutos": 92},
+               "3": {**self.ea("3", "2026-12-10T02:57:18Z", "ALMA CRIOLLA", 2, 1), "goles_jugadores": [2, 1], "minutos": 92}}
+        u = ea.unir(p, eas)
+        self.assertEqual(u["ida"]["id"], "1")
+        self.assertEqual(u["vuelta"]["id"], "3")
+
     def test_goles_perdidos_de_un_expulsado(self):
         """Al goleador lo sacaron del lobby al final: EA dejó su registro vacío y perdió sus goles,
         pero los rivales tienen los goles recibidos."""
