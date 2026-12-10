@@ -190,7 +190,7 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
     competencia: EA solo aporta las estadísticas.
 
     - Se buscan los partidos de EA dentro del horario (de 5 minutos antes a 75 después, o hasta 5
-      minutos antes de nuestro siguiente partido si empieza antes) y se agrupan
+      minutos antes de la vuelta si es una ida y vuelta contra el mismo rival) y se agrupan
       por rival. Si contra el mismo rival hubo más de un intento seguido (se salieron para reiniciar),
       vale el último completo: el de menos de 20 minutos no cuenta.
     - Siempre con un rival de nombre parecido: un amistoso contra otro equipo a la misma hora y con
@@ -205,7 +205,6 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
     - Los W.O. no se jugaron: no se unen. Cada partido de EA se usa una sola vez.
     """
     ahora = ahora or datetime.now(timezone.utc)
-    inicios = sorted({_dt(p["fecha_utc"]) for p in partidos})
     pares = []
     for p in partidos:
         if p.get("estado") == "wo" or p.get("manual"):
@@ -213,10 +212,12 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
         f = _dt(p["fecha_utc"])
         if f > ahora:
             continue
-        # El horario termina donde empieza nuestro siguiente partido: en una ida y vuelta contra el
-        # mismo rival (octavos VPN contra Alma Criolla, 10/12/2026) los partidos de la vuelta no son
-        # "reinicios" de la ida.
-        hasta = min([f + DESPUES] + [g - ANTES for g in inicios if g > f])
+        # En una ida y vuelta contra el mismo rival (octavos VPN contra Alma Criolla, 10/12/2026) el
+        # horario de la ida termina donde empieza la vuelta: los partidos de la vuelta no son
+        # "reinicios" de la ida. Solo cuenta el mismo rival: las ligas juegan en horarios superpuestos.
+        hasta = min([f + DESPUES] + [_dt(q["fecha_utc"]) - ANTES for q in partidos
+                                     if q.get("estado") != "wo" and f < _dt(q["fecha_utc"]) <= f + DESPUES
+                                     and parecido(p["rival"]["nombre"], q["rival"]["nombre"]) >= MIN_PARECIDO])
         grupos = {}
         for m in ea_partidos.values():
             if f - ANTES <= _dt(m["fecha_utc"]) <= hasta:
