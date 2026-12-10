@@ -49,14 +49,14 @@
     "pos": 3,
     "equipo": "InfinitX",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-904-1793284842685.webp",
-    "pj": 17,
-    "g": 13,
+    "pj": 18,
+    "g": 14,
     "e": 3,
     "p": 1,
-    "gf": 25,
+    "gf": 29,
     "gc": 5,
-    "dg": 20,
-    "pts": 42,
+    "dg": 24,
+    "pts": 45,
     "zona": "reducido",
     "es_vultur": false,
     "mov": -2
@@ -97,14 +97,14 @@
     "pos": 6,
     "equipo": "NHP 20",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp",
-    "pj": 17,
+    "pj": 18,
     "g": 10,
-    "e": 4,
+    "e": 5,
     "p": 3,
     "gf": 23,
     "gc": 12,
     "dg": 11,
-    "pts": 34,
+    "pts": 35,
     "zona": "reducido",
     "es_vultur": false,
     "mov": 3
@@ -161,13 +161,13 @@
     "pos": 10,
     "equipo": "Almirante Brown",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-1443-1793679154880.webp",
-    "pj": 18,
+    "pj": 19,
     "g": 9,
     "e": 2,
-    "p": 7,
+    "p": 8,
     "gf": 14,
-    "gc": 23,
-    "dg": -9,
+    "gc": 24,
+    "dg": -10,
     "pts": 29,
     "zona": "reducido",
     "es_vultur": false,
@@ -175,47 +175,47 @@
    },
    {
     "pos": 11,
+    "equipo": "La Blanca Fc",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-155-1793989269922.webp",
+    "pj": 18,
+    "g": 8,
+    "e": 3,
+    "p": 7,
+    "gf": 20,
+    "gc": 22,
+    "dg": -2,
+    "pts": 27,
+    "zona": null,
+    "es_vultur": false,
+    "mov": -5
+   },
+   {
+    "pos": 12,
     "equipo": "Interior SAD",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp",
-    "pj": 17,
+    "pj": 18,
     "g": 8,
-    "e": 1,
+    "e": 2,
     "p": 8,
     "gf": 11,
     "gc": 18,
     "dg": -7,
-    "pts": 25,
+    "pts": 26,
     "zona": null,
     "es_vultur": false,
-    "mov": 1
-   },
-   {
-    "pos": 12,
-    "equipo": "La Blanca Fc",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-155-1793989269922.webp",
-    "pj": 17,
-    "g": 7,
-    "e": 3,
-    "p": 7,
-    "gf": 19,
-    "gc": 22,
-    "dg": -3,
-    "pts": 24,
-    "zona": null,
-    "es_vultur": false,
-    "mov": -6
+    "mov": 0
    },
    {
     "pos": 13,
     "equipo": "JOVATOS JUNIORS",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-137-1793991216536.webp",
-    "pj": 18,
+    "pj": 19,
     "g": 6,
     "e": 4,
-    "p": 8,
+    "p": 9,
     "gf": 9,
-    "gc": 19,
-    "dg": -10,
+    "gc": 23,
+    "dg": -14,
     "pts": 22,
     "zona": null,
     "es_vultur": false,
@@ -334,7 +334,7 @@
     "mov": -1
    }
   ],
-  "actualizado": "2026-12-10T14:01:28+00:00",
+  "actualizado": "2026-12-10T15:02:33+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -362,7 +362,7 @@
     "pts": 54,
     "zona": "ascenso",
     "pos_fuente": 1,
-    "pos_ant_fuente": 1,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -380,7 +380,7 @@
     "pts": 46,
     "zona": "playoff",
     "pos_fuente": 2,
-    "pos_ant_fuente": 2,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -398,7 +398,7 @@
     "pts": 46,
     "zona": "playoff",
     "pos_fuente": 3,
-    "pos_ant_fuente": 3,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -416,7 +416,7 @@
     "pts": 41,
     "zona": "playoff",
     "pos_fuente": 4,
-    "pos_ant_fuente": 4,
+    "pos_ant_fuente": null,
     "es_vultur": true,
     "mov": 0
    },
@@ -434,9 +434,9 @@
     "pts": 41,
     "zona": "playoff",
     "pos_fuente": 5,
-    "pos_ant_fuente": 6,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 1
+    "mov": 2
    },
    {
     "pos": 6,
@@ -452,9 +452,9 @@
     "pts": 38,
     "zona": "playoff",
     "pos_fuente": 6,
-    "pos_ant_fuente": 7,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 1
+    "mov": -1
    },
    {
     "pos": 7,
@@ -470,9 +470,9 @@
     "pts": 38,
     "zona": "playoff",
     "pos_fuente": 7,
-    "pos_ant_fuente": 5,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -2
+    "mov": -1
    },
    {
     "pos": 8,
@@ -488,9 +488,9 @@
     "pts": 33,
     "zona": "playoff",
     "pos_fuente": 8,
-    "pos_ant_fuente": 10,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 2
+    "mov": 0
    },
    {
     "pos": 9,
@@ -506,9 +506,9 @@
     "pts": 33,
     "zona": "playoff",
     "pos_fuente": 9,
-    "pos_ant_fuente": 8,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -1
+    "mov": 0
    },
    {
     "pos": 10,
@@ -524,9 +524,9 @@
     "pts": 32,
     "zona": null,
     "pos_fuente": 10,
-    "pos_ant_fuente": 9,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -1
+    "mov": 0
    },
    {
     "pos": 11,
@@ -542,7 +542,7 @@
     "pts": 32,
     "zona": null,
     "pos_fuente": 11,
-    "pos_ant_fuente": 11,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -560,9 +560,9 @@
     "pts": 25,
     "zona": null,
     "pos_fuente": 12,
-    "pos_ant_fuente": 12,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 13,
@@ -578,9 +578,9 @@
     "pts": 24,
     "zona": null,
     "pos_fuente": 13,
-    "pos_ant_fuente": 13,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
     "pos": 14,
@@ -596,9 +596,9 @@
     "pts": 21,
     "zona": null,
     "pos_fuente": 14,
-    "pos_ant_fuente": 16,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 2
+    "mov": 1
    },
    {
     "pos": 15,
@@ -614,9 +614,9 @@
     "pts": 20,
     "zona": null,
     "pos_fuente": 15,
-    "pos_ant_fuente": 15,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 16,
@@ -632,9 +632,9 @@
     "pts": 20,
     "zona": null,
     "pos_fuente": 16,
-    "pos_ant_fuente": 14,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -2
+    "mov": 1
    },
    {
     "pos": 17,
@@ -650,9 +650,9 @@
     "pts": 18,
     "zona": null,
     "pos_fuente": 17,
-    "pos_ant_fuente": 17,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -3
    },
    {
     "pos": 18,
@@ -668,9 +668,9 @@
     "pts": 14,
     "zona": null,
     "pos_fuente": 18,
-    "pos_ant_fuente": 18,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 19,
@@ -686,9 +686,9 @@
     "pts": 13,
     "zona": null,
     "pos_fuente": 19,
-    "pos_ant_fuente": 19,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
     "pos": 20,
@@ -704,7 +704,7 @@
     "pts": 9,
     "zona": null,
     "pos_fuente": 20,
-    "pos_ant_fuente": 20,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -722,7 +722,7 @@
     "pts": 0,
     "zona": null,
     "pos_fuente": 21,
-    "pos_ant_fuente": 21,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    }
@@ -870,13 +870,13 @@
       "partidos": [
        {
         "fecha_utc": "2026-12-10T02:00:00Z",
-        "ga": null,
-        "gb": null
+        "ga": 0,
+        "gb": 0
        },
        {
         "fecha_utc": "2026-12-10T02:30:00Z",
-        "ga": null,
-        "gb": null
+        "ga": 2,
+        "gb": 1
        }
       ],
       "avanza": null
@@ -934,7 +934,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-10T14:02:05+00:00",
+  "actualizado": "2026-12-10T15:03:09+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -1366,7 +1366,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-10T14:02:54+00:00",
+  "actualizado": "2026-12-10T15:03:49+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]
