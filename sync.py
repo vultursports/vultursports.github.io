@@ -105,6 +105,29 @@ def sincronizar_ea(ecfg: dict, partidos: list, estado: dict) -> None:
         e.update(error=str(ex)[:300], fallos_seguidos=e.get("fallos_seguidos", 0) + 1)
 
 
+def registrar_provisorios(partidos: list) -> None:
+    """TEMPORAL (pedido del 10/12/2026, borrar cuando se termine de revisar): guarda cada resultado
+    provisorio de EA y, cuando la liga carga el oficial, lo pone al lado para ver si las reglas de
+    unión aciertan. Mismas condiciones que build.completar_con_ea para mostrar el provisorio."""
+    registro = leer("provisorios_ea.json", {})
+    ea_partidos = leer("ea_partidos.json", {})
+    por_id = {x["id"]: x for x in partidos}
+    for pid, m in (ea.unir(partidos, ea_partidos) if ea_partidos else {}).items():
+        p, r = por_id[pid], registro.get(pid)
+        if p.get("gf") is None and ea.datos_completos(m) and (not r or r.get("oficial") is None):
+            registro[pid] = {"liga": p["liga"], "rival": p["rival"]["nombre"], "jornada": p.get("jornada"),
+                             "fecha_utc": p["fecha_utc"], "ea_id": m["id"], "ea_fin": m["fecha_utc"],
+                             "provisorio": list(ea.marcador_seguro(m)), "visto": (r or {}).get("visto") or ahora_iso(),
+                             "oficial": None, "coincide": None}
+    for pid, r in registro.items():
+        p = por_id.get(pid)
+        if r["oficial"] is None and p and p.get("gf") is not None:
+            r.update(oficial=[p["gf"], p["gc"]], estado_oficial=p.get("estado"), cargado=ahora_iso())
+            r["coincide"] = r["oficial"] == r["provisorio"]
+    if registro:
+        escribir("provisorios_ea.json", dict(sorted(registro.items(), key=lambda kv: kv[1]["fecha_utc"])))
+
+
 def main() -> int:
     cargar_env()
     cfg = yaml.safe_load((RAIZ / "config" / "ligas.yaml").read_text(encoding="utf-8"))
@@ -205,6 +228,10 @@ def main() -> int:
             partidos[p["id"]] = p
 
     sincronizar_ea(cfg["ligas"].get("ea") or {}, list(partidos.values()), estado)
+    try:  # TEMPORAL: registro para comparar provisorios con oficiales (no debe frenar al robot)
+        registrar_provisorios(list(partidos.values()))
+    except Exception:
+        traceback.print_exc()
     calcular_movimientos(tablas)
     escribir("partidos.json", sorted(partidos.values(), key=lambda p: p["fecha_utc"]))
     escribir("tablas.json", list(tablas.values()))

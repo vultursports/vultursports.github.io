@@ -1,0 +1,32 @@
+{
+ "vpug-765": {
+  "liga": "vpug",
+  "rival": "ALMA CRIOLLA",
+  "jornada": "Fecha 18",
+  "fecha_utc": "2026-12-10T01:30:00Z",
+  "ea_id": "243646185890140",
+  "ea_fin": "2026-12-10T02:04:20Z",
+  "provisorio": [
+   0,
+   1
+  ],
+  "visto": "2026-12-10T06:46:41+00:00",
+  "oficial": null,
+  "coincide": null
+ },
+ "vpn-786367": {
+  "liga": "vpn",
+  "rival": "Alma Criolla CF",
+  "jornada": "Octavos de Final",
+  "fecha_utc": "2026-12-10T02:30:00Z",
+  "ea_id": "243724249980043",
+  "ea_fin": "2026-12-10T02:57:18Z",
+  "provisorio": [
+   2,
+   1
+  ],
+  "visto": "2026-12-10T06:46:41+00:00",
+  "oficial": null,
+  "coincide": null
+ }
+}
