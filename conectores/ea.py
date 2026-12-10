@@ -145,6 +145,7 @@ def _clave_espacios(s: str) -> str:
 
 # El partido de EA queda registrado al terminar: entre 5 minutos antes y 75 después del horario de la liga
 ANTES, DESPUES = timedelta(minutes=5), timedelta(minutes=75)
+DURACION_MIN = timedelta(minutes=12)  # lo mínimo que tarda en jugarse un partido entero
 MIN_MINUTOS = 20   # intentos cortados (se desconectó alguien y se volvió a jugar) no cuentan
 
 
@@ -189,8 +190,8 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
     """Devuelve {id del partido de la liga: partido de EA}. El resultado oficial es SIEMPRE el de la
     competencia: EA solo aporta las estadísticas.
 
-    - Se buscan los partidos de EA dentro del horario (de 5 minutos antes a 75 después, o hasta 5
-      minutos antes de la vuelta si es una ida y vuelta contra el mismo rival) y se agrupan
+    - Se buscan los partidos de EA (la hora es la de fin) dentro del horario (de 5 minutos antes a
+      75 después, o hasta 12 minutos después de que empieza otro partido contra el mismo rival) y se agrupan
       por rival. Si contra el mismo rival hubo más de un intento seguido (se salieron para reiniciar),
       vale el último completo: el de menos de 20 minutos no cuenta.
     - Siempre con un rival de nombre parecido: un amistoso contra otro equipo a la misma hora y con
@@ -212,10 +213,12 @@ def unir(partidos: list, ea_partidos: dict, ahora: datetime | None = None) -> di
         f = _dt(p["fecha_utc"])
         if f > ahora:
             continue
-        # En una ida y vuelta contra el mismo rival (octavos VPN contra Alma Criolla, 10/12/2026) el
-        # horario de la ida termina donde empieza la vuelta: los partidos de la vuelta no son
-        # "reinicios" de la ida. Solo cuenta el mismo rival: las ligas juegan en horarios superpuestos.
-        hasta = min([f + DESPUES] + [_dt(q["fecha_utc"]) - ANTES for q in partidos
+        # Contra el mismo rival dos veces en la noche (10/12/2026: VPUG 22:30 y la ida y vuelta de VPN
+        # 23:00 y 23:30 contra Alma Criolla) los partidos del turno siguiente no son "reinicios" de
+        # este. EA guarda la hora en que TERMINA el partido y un partido entero dura más de
+        # DURACION_MIN: lo que termina antes de eso es de este turno. Solo cuenta el mismo rival:
+        # las ligas juegan en horarios superpuestos.
+        hasta = min([f + DESPUES] + [_dt(q["fecha_utc"]) + DURACION_MIN for q in partidos
                                      if q.get("estado") != "wo" and f < _dt(q["fecha_utc"]) <= f + DESPUES
                                      and parecido(p["rival"]["nombre"], q["rival"]["nombre"]) >= MIN_PARECIDO])
         grupos = {}

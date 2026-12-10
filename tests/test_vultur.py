@@ -248,17 +248,24 @@ class DatosEA(unittest.TestCase):
         self.assertEqual(ea.unir(p2, {"2": real}), {})
 
     def test_ida_y_vuelta_mismo_rival(self):
-        """Octavos VPN contra Alma Criolla (10/12/2026): ida a las 02:00 y vuelta a las 02:30, la vuelta
-        reiniciada. Los partidos de la vuelta no cuentan como reinicios de la ida."""
+        """10/12/2026 contra Alma Criolla: VPUG a las 01:30 y la ida y vuelta de VPN a las 02:00 y 02:30
+        (EA guarda la hora de fin). El partido de la ida no es un reinicio del de VPUG, ni la vuelta
+        de la ida."""
         from conectores import ea
-        p = [self.liga("ida", "2026-12-10T02:00:00Z", "Alma Criolla CF", None, None),
+        p = [self.liga("vpug", "2026-12-10T01:30:00Z", "ALMA CRIOLLA", None, None),
+             self.liga("ida", "2026-12-10T02:00:00Z", "Alma Criolla CF", None, None),
              self.liga("vuelta", "2026-12-10T02:30:00Z", "Alma Criolla CF", None, None)]
         eas = {"1": {**self.ea("1", "2026-12-10T02:04:20Z", "ALMA CRIOLLA", 0, 1), "goles_jugadores": [0, 1], "minutos": 91},
                "2": {**self.ea("2", "2026-12-10T02:27:10Z", "ALMA CRIOLLA", 0, 3), "goles_jugadores": [0, 2], "minutos": 92},
                "3": {**self.ea("3", "2026-12-10T02:57:18Z", "ALMA CRIOLLA", 2, 1), "goles_jugadores": [2, 1], "minutos": 92}}
         u = ea.unir(p, eas)
-        self.assertEqual(u["ida"]["id"], "1")
+        self.assertEqual(u["vpug"]["id"], "1")
+        self.assertNotIn("ida", u)  # su partido de EA tiene el marcador dudoso: sin provisorio
         self.assertEqual(u["vuelta"]["id"], "3")
+        # Solo la ida y vuelta, con la ida bien registrada: cada una con su partido
+        eas["2"]["goles_jugadores"] = [0, 3]
+        u = ea.unir(p[1:], {"2": eas["2"], "3": eas["3"]})
+        self.assertEqual((u["ida"]["id"], u["vuelta"]["id"]), ("2", "3"))
 
     def test_goles_perdidos_de_un_expulsado(self):
         """Al goleador lo sacaron del lobby al final: EA dejó su registro vacío y perdió sus goles,
