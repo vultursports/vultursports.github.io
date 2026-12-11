@@ -192,6 +192,24 @@
   {
    "posicion": 10,
    "club": {
+    "id": 162,
+    "nombre": "Interior SAD",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp"
+   },
+   "pj": 19,
+   "g": 9,
+   "e": 2,
+   "p": 8,
+   "gf": 12,
+   "gc": 18,
+   "dg": -6,
+   "descuento": 0,
+   "pts": 29,
+   "zona": "REDUCIDO"
+  },
+  {
+   "posicion": 11,
+   "club": {
     "id": 179,
     "nombre": "Almirante Brown",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-1443-1793679154880.webp"
@@ -205,10 +223,10 @@
    "dg": -10,
    "descuento": 0,
    "pts": 29,
-   "zona": "REDUCIDO"
+   "zona": null
   },
   {
-   "posicion": 11,
+   "posicion": 12,
    "club": {
     "id": 155,
     "nombre": "La Blanca Fc",
@@ -223,24 +241,6 @@
    "dg": -2,
    "descuento": 0,
    "pts": 28,
-   "zona": null
-  },
-  {
-   "posicion": 12,
-   "club": {
-    "id": 162,
-    "nombre": "Interior SAD",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp"
-   },
-   "pj": 18,
-   "g": 8,
-   "e": 2,
-   "p": 8,
-   "gf": 11,
-   "gc": 18,
-   "dg": -7,
-   "descuento": 0,
-   "pts": 26,
    "zona": null
   },
   {
@@ -304,13 +304,13 @@
     "nombre": "LMJ eSports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-150-1793806728684.webp"
    },
-   "pj": 18,
+   "pj": 19,
    "g": 4,
    "e": 3,
-   "p": 11,
+   "p": 12,
    "gf": 10,
-   "gc": 19,
-   "dg": -9,
+   "gc": 20,
+   "dg": -10,
    "descuento": 0,
    "pts": 15,
    "zona": null

@@ -159,6 +159,22 @@
    },
    {
     "pos": 10,
+    "equipo": "Interior SAD",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp",
+    "pj": 19,
+    "g": 9,
+    "e": 2,
+    "p": 8,
+    "gf": 12,
+    "gc": 18,
+    "dg": -6,
+    "pts": 29,
+    "zona": "reducido",
+    "es_vultur": false,
+    "mov": 2
+   },
+   {
+    "pos": 11,
     "equipo": "Almirante Brown",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-1443-1793679154880.webp",
     "pj": 19,
@@ -169,12 +185,12 @@
     "gc": 24,
     "dg": -10,
     "pts": 29,
-    "zona": "reducido",
+    "zona": null,
     "es_vultur": false,
-    "mov": 6
+    "mov": 5
    },
    {
-    "pos": 11,
+    "pos": 12,
     "equipo": "La Blanca Fc",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-155-1793989269922.webp",
     "pj": 19,
@@ -187,23 +203,7 @@
     "pts": 28,
     "zona": null,
     "es_vultur": false,
-    "mov": -5
-   },
-   {
-    "pos": 12,
-    "equipo": "Interior SAD",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp",
-    "pj": 18,
-    "g": 8,
-    "e": 2,
-    "p": 8,
-    "gf": 11,
-    "gc": 18,
-    "dg": -7,
-    "pts": 26,
-    "zona": null,
-    "es_vultur": false,
-    "mov": 0
+    "mov": -6
    },
    {
     "pos": 13,
@@ -257,13 +257,13 @@
     "pos": 16,
     "equipo": "LMJ eSports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-150-1793806728684.webp",
-    "pj": 18,
+    "pj": 19,
     "g": 4,
     "e": 3,
-    "p": 11,
+    "p": 12,
     "gf": 10,
-    "gc": 19,
-    "dg": -9,
+    "gc": 20,
+    "dg": -10,
     "pts": 15,
     "zona": null,
     "es_vultur": false,
@@ -334,7 +334,7 @@
     "mov": -1
    }
   ],
-  "actualizado": "2026-12-11T14:01:05+00:00",
+  "actualizado": "2026-12-11T15:01:01+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -1039,7 +1039,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-11T14:01:43+00:00",
+  "actualizado": "2026-12-11T15:01:37+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -1471,7 +1471,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-11T14:02:23+00:00",
+  "actualizado": "2026-12-11T15:02:17+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]

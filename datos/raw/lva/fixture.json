@@ -2184,9 +2184,9 @@
    "id": "7ab46f43-949b-4223-a68c-577d643df70e",
    "stage": "Fecha 10",
    "match_date": "2026-12-11T02:00:00+00:00",
-   "status": "scheduled",
+   "status": "approved",
    "home_goals": 0,
-   "away_goals": 0,
+   "away_goals": 1,
    "home_team": {
     "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
     "name": "Platinum CA",
