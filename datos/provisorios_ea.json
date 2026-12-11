@@ -11,8 +11,13 @@
    1
   ],
   "visto": "2026-12-10T06:46:41+00:00",
-  "oficial": null,
-  "coincide": null
+  "oficial": [
+   0,
+   1
+  ],
+  "coincide": true,
+  "estado_oficial": "finalizado",
+  "cargado": "2026-12-11T14:02:29+00:00"
  },
  "vpn-786367": {
   "liga": "vpn",
@@ -46,7 +51,12 @@
    0
   ],
   "visto": "2026-12-11T03:06:14+00:00",
-  "oficial": null,
-  "coincide": null
+  "oficial": [
+   3,
+   0
+  ],
+  "coincide": true,
+  "estado_oficial": "finalizado",
+  "cargado": "2026-12-11T14:02:29+00:00"
  }
 }

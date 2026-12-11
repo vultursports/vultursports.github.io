@@ -5,11 +5,17 @@
   "goleadores": [
    {
     "alias": "ARIELORTEGA",
-    "valor": 12,
+    "valor": 15,
+    "partidos": 16
+   }
+  ],
+  "asistidores": [
+   {
+    "alias": "Ivan Aguirrez",
+    "valor": 6,
     "partidos": 14
    }
   ],
-  "asistidores": [],
   "url_origen": "https://vpugvirtualprouruguaygaming.com/liga/estadisticas"
  }
 ]

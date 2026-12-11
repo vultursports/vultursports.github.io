@@ -5,7 +5,16 @@
   "stat": "goles",
   "pos": 1,
   "alias": "ARIELORTEGA",
-  "valor": 12,
+  "valor": 15,
+  "url_origen": "https://vpugvirtualprouruguaygaming.com/liga/estadisticas"
+ },
+ {
+  "liga": "vpug",
+  "competencia": "Tercera División",
+  "stat": "asistencias",
+  "pos": 5,
+  "alias": "Ivan Aguirrez",
+  "valor": 6,
   "url_origen": "https://vpugvirtualprouruguaygaming.com/liga/estadisticas"
  }
 ]
