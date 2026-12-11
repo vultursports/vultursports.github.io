@@ -33,5 +33,20 @@
   "coincide": false,
   "estado_oficial": "finalizado",
   "cargado": "2026-12-10T19:02:28+00:00"
+ },
+ "vpug-774": {
+  "liga": "vpug",
+  "rival": "AtorrantesFC",
+  "jornada": "Fecha 19",
+  "fecha_utc": "2026-12-11T01:30:00Z",
+  "ea_id": "245630341300212",
+  "ea_fin": "2026-12-11T02:10:21Z",
+  "provisorio": [
+   3,
+   0
+  ],
+  "visto": "2026-12-11T03:02:15+00:00",
+  "oficial": null,
+  "coincide": null
  }
 }
