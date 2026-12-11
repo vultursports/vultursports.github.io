@@ -207,6 +207,22 @@
    },
    {
     "pos": 13,
+    "equipo": "Celestiales",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1796410730577.webp",
+    "pj": 19,
+    "g": 7,
+    "e": 2,
+    "p": 10,
+    "gf": 12,
+    "gc": 20,
+    "dg": -8,
+    "pts": 23,
+    "zona": null,
+    "es_vultur": false,
+    "mov": 1
+   },
+   {
+    "pos": 14,
     "equipo": "JOVATOS JUNIORS",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-137-1793991216536.webp",
     "pj": 19,
@@ -219,23 +235,7 @@
     "pts": 22,
     "zona": null,
     "es_vultur": false,
-    "mov": 2
-   },
-   {
-    "pos": 14,
-    "equipo": "Celestiales",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1796410730577.webp",
-    "pj": 19,
-    "g": 6,
-    "e": 3,
-    "p": 10,
-    "gf": 11,
-    "gc": 20,
-    "dg": -9,
-    "pts": 21,
-    "zona": null,
-    "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 15,
@@ -275,12 +275,12 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-173-1793593039599.webp",
     "pj": 19,
     "g": 2,
-    "e": 5,
-    "p": 12,
+    "e": 4,
+    "p": 13,
     "gf": 8,
-    "gc": 14,
-    "dg": -6,
-    "pts": 11,
+    "gc": 15,
+    "dg": -7,
+    "pts": 10,
     "zona": null,
     "es_vultur": false,
     "mov": -4
@@ -334,7 +334,7 @@
     "mov": -1
    }
   ],
-  "actualizado": "2026-12-11T17:01:17+00:00",
+  "actualizado": "2026-12-11T18:01:02+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -1039,7 +1039,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-11T17:02:00+00:00",
+  "actualizado": "2026-12-11T18:01:38+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -1160,26 +1160,6 @@
      },
      {
       "a": {
-       "nombre": "Deportivo Centro",
-       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
-       "nos": false
-      },
-      "b": {
-       "nombre": "Virge Nes",
-       "escudo": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png",
-       "nos": false
-      },
-      "partidos": [
-       {
-        "fecha_utc": "2026-12-09T02:00:00Z",
-        "ga": 5,
-        "gb": 4
-       }
-      ],
-      "avanza": "a"
-     },
-     {
-      "a": {
        "nombre": "Attlas eSports",
        "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
        "nos": false
@@ -1280,6 +1260,26 @@
      },
      {
       "a": {
+       "nombre": "Deportivo Centro",
+       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Virge Nes",
+       "escudo": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-09T02:00:00Z",
+        "ga": 5,
+        "gb": 4
+       }
+      ],
+      "avanza": "a"
+     },
+     {
+      "a": {
        "nombre": "UNITED MITO FC",
        "escudo": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png",
        "nos": false
@@ -1305,13 +1305,13 @@
     "cruces": [
      {
       "a": {
-       "nombre": "Deportivo Centro",
-       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
+       "nombre": "Sequence FC",
+       "escudo": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png",
        "nos": false
       },
       "b": {
-       "nombre": "Attlas eSports",
-       "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
+       "nombre": "RICURA FC",
+       "escudo": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg",
        "nos": false
       },
       "partidos": [
@@ -1345,6 +1345,26 @@
      },
      {
       "a": {
+       "nombre": "Deportivo Centro",
+       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Attlas eSports",
+       "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-11T02:00:00Z",
+        "ga": 0,
+        "gb": 1
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
        "nombre": "Fc Echeverria",
        "escudo": "https://i.ibb.co/Mrhwfpm/1001273871.png",
        "nos": false
@@ -1362,32 +1382,52 @@
        }
       ],
       "avanza": null
-     },
-     {
-      "a": {
-       "nombre": "Sequence FC",
-       "escudo": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png",
-       "nos": false
-      },
-      "b": {
-       "nombre": "RICURA FC",
-       "escudo": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg",
-       "nos": false
-      },
-      "partidos": [
-       {
-        "fecha_utc": "2026-12-11T02:00:00Z",
-        "ga": 0,
-        "gb": 1
-       }
-      ],
-      "avanza": null
      }
     ]
    },
    {
     "nombre": "Cuartos de Final (Vuelta)",
     "cruces": [
+     {
+      "a": {
+       "nombre": "Attlas eSports",
+       "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Deportivo Centro",
+       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-11T02:30:00Z",
+        "ga": 3,
+        "gb": 0
+       }
+      ],
+      "avanza": "a"
+     },
+     {
+      "a": {
+       "nombre": "RICURA FC",
+       "escudo": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Sequence FC",
+       "escudo": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-11T02:30:00Z",
+        "ga": 4,
+        "gb": 2
+       }
+      ],
+      "avanza": "a"
+     },
      {
       "a": {
        "nombre": "Villa San Carlos",
@@ -1427,46 +1467,6 @@
        }
       ],
       "avanza": "b"
-     },
-     {
-      "a": {
-       "nombre": "RICURA FC",
-       "escudo": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg",
-       "nos": false
-      },
-      "b": {
-       "nombre": "Sequence FC",
-       "escudo": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png",
-       "nos": false
-      },
-      "partidos": [
-       {
-        "fecha_utc": "2026-12-11T02:30:00Z",
-        "ga": 4,
-        "gb": 2
-       }
-      ],
-      "avanza": "a"
-     },
-     {
-      "a": {
-       "nombre": "Attlas eSports",
-       "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
-       "nos": false
-      },
-      "b": {
-       "nombre": "Deportivo Centro",
-       "escudo": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png",
-       "nos": false
-      },
-      "partidos": [
-       {
-        "fecha_utc": "2026-12-11T02:30:00Z",
-        "ga": 3,
-        "gb": 0
-       }
-      ],
-      "avanza": "a"
      }
     ]
    },
@@ -1475,13 +1475,13 @@
     "cruces": [
      {
       "a": {
-       "nombre": "RICURA FC",
-       "escudo": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg",
+       "nombre": "Villa San Carlos",
+       "escudo": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png",
        "nos": false
       },
       "b": {
-       "nombre": "Fc Echeverria",
-       "escudo": "https://i.ibb.co/Mrhwfpm/1001273871.png",
+       "nombre": "Attlas eSports",
+       "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
        "nos": false
       },
       "partidos": [
@@ -1495,13 +1495,13 @@
      },
      {
       "a": {
-       "nombre": "Villa San Carlos",
-       "escudo": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png",
+       "nombre": "RICURA FC",
+       "escudo": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg",
        "nos": false
       },
       "b": {
-       "nombre": "Attlas eSports",
-       "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
+       "nombre": "Fc Echeverria",
+       "escudo": "https://i.ibb.co/Mrhwfpm/1001273871.png",
        "nos": false
       },
       "partidos": [
@@ -1561,7 +1561,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-11T16:02:25+00:00",
+  "actualizado": "2026-12-11T18:02:21+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]

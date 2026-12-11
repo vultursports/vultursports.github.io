@@ -739,24 +739,6 @@
    }
   },
   {
-   "id": "0d64abb6-608c-4de0-88d9-3d10ed2fc8a8",
-   "stage": "Fecha 5 (Gr. C)",
-   "match_date": "2026-12-04T02:30:00+00:00",
-   "status": "approved",
-   "home_goals": 0,
-   "away_goals": 4,
-   "home_team": {
-    "id": "86f0bc7e-d6c0-45c8-abb2-d57ff9a1b2ec",
-    "name": "PANDA UFC",
-    "logo_url": "https://i.ibb.co/FkwdZSM5/panda-fc.png"
-   },
-   "away_team": {
-    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
-    "name": "Deportivo Centro",
-    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
-   }
-  },
-  {
    "id": "595e09ee-7fa1-4046-954a-daf91e318504",
    "stage": "Fecha 5 (Gr. B)",
    "match_date": "2026-12-04T02:30:00+00:00",
@@ -772,6 +754,24 @@
     "id": "4958a386-5f8f-4bf0-9703-98b4db969816",
     "name": "La Blanca FC",
     "logo_url": "https://i.ibb.co/3mdzBxgP/Whats-App-Image-2026-10-21-at-10-17-19-PM.png"
+   }
+  },
+  {
+   "id": "42fb8e50-965b-41f6-b731-3ea821cbca0f",
+   "stage": "Fecha 5 (Gr. C)",
+   "match_date": "2026-12-04T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 2,
+   "away_goals": 1,
+   "home_team": {
+    "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
+    "name": "Inter Regional",
+    "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
+   },
+   "away_team": {
+    "id": "4777b38e-c725-4fdf-868c-214d8cb33da4",
+    "name": "COMPLICADOS SA",
+    "logo_url": "https://i.ibb.co/ch08zD5N/Whats-App-Image-2026-10-07-at-4-40-26-PM.png"
    }
   },
   {
@@ -847,21 +847,21 @@
    }
   },
   {
-   "id": "42fb8e50-965b-41f6-b731-3ea821cbca0f",
-   "stage": "Fecha 5 (Gr. C)",
+   "id": "b147fb12-af32-4fd1-8f59-522d1c169b61",
+   "stage": "Fecha 5 (Gr. E)",
    "match_date": "2026-12-04T02:30:00+00:00",
    "status": "approved",
-   "home_goals": 2,
+   "home_goals": 0,
    "away_goals": 1,
    "home_team": {
-    "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
-    "name": "Inter Regional",
-    "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
+    "id": "3efe5a08-ccba-43e2-b155-2660e1d20c2d",
+    "name": "CELTA DEL VINO",
+    "logo_url": "https://i.ibb.co/Jh1GmLg/1001525369.png"
    },
    "away_team": {
-    "id": "4777b38e-c725-4fdf-868c-214d8cb33da4",
-    "name": "COMPLICADOS SA",
-    "logo_url": "https://i.ibb.co/ch08zD5N/Whats-App-Image-2026-10-07-at-4-40-26-PM.png"
+    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
+    "name": "Virge Nes",
+    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
    }
   },
   {
@@ -883,21 +883,21 @@
    }
   },
   {
-   "id": "b147fb12-af32-4fd1-8f59-522d1c169b61",
-   "stage": "Fecha 5 (Gr. E)",
+   "id": "0d64abb6-608c-4de0-88d9-3d10ed2fc8a8",
+   "stage": "Fecha 5 (Gr. C)",
    "match_date": "2026-12-04T02:30:00+00:00",
    "status": "approved",
    "home_goals": 0,
-   "away_goals": 1,
+   "away_goals": 4,
    "home_team": {
-    "id": "3efe5a08-ccba-43e2-b155-2660e1d20c2d",
-    "name": "CELTA DEL VINO",
-    "logo_url": "https://i.ibb.co/Jh1GmLg/1001525369.png"
+    "id": "86f0bc7e-d6c0-45c8-abb2-d57ff9a1b2ec",
+    "name": "PANDA UFC",
+    "logo_url": "https://i.ibb.co/FkwdZSM5/panda-fc.png"
    },
    "away_team": {
-    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
-    "name": "Virge Nes",
-    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
+    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
+    "name": "Deportivo Centro",
+    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
    }
   },
   {
@@ -916,24 +916,6 @@
     "id": "31c3782e-f4c0-46b4-abe9-9dc5891a8676",
     "name": "Nacional de uy",
     "logo_url": "https://i.ibb.co/YBRkPk8Y/logos-1794106409795.png"
-   }
-  },
-  {
-   "id": "f14fea83-e613-46e2-a659-4b3b9435c0fb",
-   "stage": "Octavos de Final",
-   "match_date": "2026-12-09T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 5,
-   "away_goals": 4,
-   "home_team": {
-    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
-    "name": "Deportivo Centro",
-    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
-   },
-   "away_team": {
-    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
-    "name": "Virge Nes",
-    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
    }
   },
   {
@@ -1027,6 +1009,24 @@
    }
   },
   {
+   "id": "f14fea83-e613-46e2-a659-4b3b9435c0fb",
+   "stage": "Octavos de Final",
+   "match_date": "2026-12-09T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 5,
+   "away_goals": 4,
+   "home_team": {
+    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
+    "name": "Deportivo Centro",
+    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
+   },
+   "away_team": {
+    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
+    "name": "Virge Nes",
+    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
+   }
+  },
+  {
    "id": "8d63157e-d98d-4b58-be41-3d1585cc1bcd",
    "stage": "Octavos de Final",
    "match_date": "2026-12-09T02:00:00+00:00",
@@ -1045,21 +1045,21 @@
    }
   },
   {
-   "id": "eedf45d1-a679-4510-83e1-8de460cee1e2",
+   "id": "420f4210-88bc-4b2a-ae0a-33481c4d03c9",
    "stage": "Cuartos de Final (Ida)",
    "match_date": "2026-12-11T02:00:00+00:00",
    "status": "approved",
    "home_goals": 0,
    "away_goals": 1,
    "home_team": {
-    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
-    "name": "Deportivo Centro",
-    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
+    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
+    "name": "Sequence FC",
+    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
    },
    "away_team": {
-    "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
-    "name": "Attlas eSports",
-    "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
+    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
+    "name": "RICURA FC",
+    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
    }
   },
   {
@@ -1081,6 +1081,24 @@
    }
   },
   {
+   "id": "eedf45d1-a679-4510-83e1-8de460cee1e2",
+   "stage": "Cuartos de Final (Ida)",
+   "match_date": "2026-12-11T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 0,
+   "away_goals": 1,
+   "home_team": {
+    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
+    "name": "Deportivo Centro",
+    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
+   },
+   "away_team": {
+    "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
+    "name": "Attlas eSports",
+    "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
+   }
+  },
+  {
    "id": "2241112a-24dd-4968-badb-13e92b0a056d",
    "stage": "Cuartos de Final (Ida)",
    "match_date": "2026-12-11T02:00:00+00:00",
@@ -1099,21 +1117,39 @@
    }
   },
   {
-   "id": "420f4210-88bc-4b2a-ae0a-33481c4d03c9",
-   "stage": "Cuartos de Final (Ida)",
-   "match_date": "2026-12-11T02:00:00+00:00",
+   "id": "f1f43108-9e87-46a5-a885-578c69920f73",
+   "stage": "Cuartos de Final (Vuelta)",
+   "match_date": "2026-12-11T02:30:00+00:00",
    "status": "approved",
-   "home_goals": 0,
-   "away_goals": 1,
+   "home_goals": 3,
+   "away_goals": 0,
    "home_team": {
-    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
-    "name": "Sequence FC",
-    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
+    "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
+    "name": "Attlas eSports",
+    "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
    },
    "away_team": {
+    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
+    "name": "Deportivo Centro",
+    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
+   }
+  },
+  {
+   "id": "79507337-7ca8-431f-bcb8-390381165484",
+   "stage": "Cuartos de Final (Vuelta)",
+   "match_date": "2026-12-11T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 4,
+   "away_goals": 2,
+   "home_team": {
     "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
     "name": "RICURA FC",
     "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
+   },
+   "away_team": {
+    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
+    "name": "Sequence FC",
+    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
    }
   },
   {
@@ -1153,39 +1189,21 @@
    }
   },
   {
-   "id": "79507337-7ca8-431f-bcb8-390381165484",
-   "stage": "Cuartos de Final (Vuelta)",
-   "match_date": "2026-12-11T02:30:00+00:00",
-   "status": "approved",
-   "home_goals": 4,
-   "away_goals": 2,
-   "home_team": {
-    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
-    "name": "RICURA FC",
-    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
-   },
-   "away_team": {
-    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
-    "name": "Sequence FC",
-    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
-   }
-  },
-  {
-   "id": "f1f43108-9e87-46a5-a885-578c69920f73",
-   "stage": "Cuartos de Final (Vuelta)",
-   "match_date": "2026-12-11T02:30:00+00:00",
-   "status": "approved",
-   "home_goals": 3,
+   "id": "83f1421d-328c-408f-a811-411282a62cc9",
+   "stage": "Semifinal (Ida)",
+   "match_date": "2026-12-16T02:00:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
    "away_goals": 0,
    "home_team": {
+    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
+    "name": "Villa San Carlos",
+    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
+   },
+   "away_team": {
     "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
     "name": "Attlas eSports",
     "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
-   },
-   "away_team": {
-    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
-    "name": "Deportivo Centro",
-    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
    }
   },
   {
@@ -1204,24 +1222,6 @@
     "id": "6cbc3640-a3f9-448f-a2ff-d07c39699aed",
     "name": "Fc Echeverria ",
     "logo_url": "https://i.ibb.co/Mrhwfpm/1001273871.png"
-   }
-  },
-  {
-   "id": "83f1421d-328c-408f-a811-411282a62cc9",
-   "stage": "Semifinal (Ida)",
-   "match_date": "2026-12-16T02:00:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
-    "name": "Villa San Carlos",
-    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
-   },
-   "away_team": {
-    "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
-    "name": "Attlas eSports",
-    "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
    }
   },
   {
@@ -1263,6 +1263,24 @@
  ],
  "27c51cd2-17d1-4a2c-b229-1554beb6b5a5": [
   {
+   "id": "71d8c2e9-715b-4080-9e03-fe57003c28fe",
+   "stage": "Fecha 1",
+   "match_date": "2026-12-02T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
+    "name": "Platinum CA",
+    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
+   },
+   "away_team": {
+    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
+    "name": "Club Atlético Libertad eSports",
+    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+   }
+  },
+  {
    "id": "e24a4b98-2b94-4f7a-a1ad-34a7130d055d",
    "stage": "Fecha 1",
    "match_date": "2026-12-02T02:00:00+00:00",
@@ -1281,39 +1299,21 @@
    }
   },
   {
-   "id": "010cb22e-c562-4ead-9ad9-92442648e574",
+   "id": "47816bbe-7db9-43bd-8f40-9c5e5d45b5ff",
    "stage": "Fecha 1",
    "match_date": "2026-12-02T02:00:00+00:00",
    "status": "approved",
-   "home_goals": 1,
-   "away_goals": 1,
+   "home_goals": 2,
+   "away_goals": 4,
    "home_team": {
-    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
-    "name": "El Salchicha FC",
-    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
+    "name": "Centenario eSports",
+    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
    },
    "away_team": {
-    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
-    "name": "Sportivo Oeste",
-    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
-   }
-  },
-  {
-   "id": "71d8c2e9-715b-4080-9e03-fe57003c28fe",
-   "stage": "Fecha 1",
-   "match_date": "2026-12-02T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
-    "name": "Platinum CA",
-    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
-   },
-   "away_team": {
-    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
-    "name": "Club Atlético Libertad eSports",
-    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
+    "name": "800Dolares Fc",
+    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
    }
   },
   {
@@ -1353,57 +1353,39 @@
    }
   },
   {
-   "id": "47816bbe-7db9-43bd-8f40-9c5e5d45b5ff",
+   "id": "010cb22e-c562-4ead-9ad9-92442648e574",
    "stage": "Fecha 1",
    "match_date": "2026-12-02T02:00:00+00:00",
    "status": "approved",
-   "home_goals": 2,
-   "away_goals": 4,
-   "home_team": {
-    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
-    "name": "Centenario eSports",
-    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
-   },
-   "away_team": {
-    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
-    "name": "800Dolares Fc",
-    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
-   }
-  },
-  {
-   "id": "f5cd6f72-f01c-435b-aaf8-e92d1615ee27",
-   "stage": "Fecha 2",
-   "match_date": "2026-12-02T02:30:00+00:00",
-   "status": "approved",
    "home_goals": 1,
-   "away_goals": 2,
+   "away_goals": 1,
    "home_team": {
-    "id": "ec11a322-04f7-4e49-b325-3d06e6a3f716",
-    "name": "Hiroshimaa",
-    "logo_url": "https://i.ibb.co/cK8ZhSp1/logos-1794857365238.png"
+    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
+    "name": "El Salchicha FC",
+    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
    },
    "away_team": {
-    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
-    "name": "Centenario eSports",
-    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
+    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
+    "name": "Sportivo Oeste",
+    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
    }
   },
   {
-   "id": "4ee1e130-2ab9-451a-9073-81771e6467fe",
+   "id": "3374cf93-e327-410b-9d67-de3f90c09352",
    "stage": "Fecha 2",
    "match_date": "2026-12-02T02:30:00+00:00",
    "status": "approved",
-   "home_goals": 0,
-   "away_goals": 2,
+   "home_goals": 3,
+   "away_goals": 0,
    "home_team": {
-    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
-    "name": "800Dolares Fc",
-    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
+    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
+    "name": "Club Atlético Libertad eSports",
+    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
    },
    "away_team": {
-    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
-    "name": "Platinum CA",
-    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
+    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
+    "name": "Los CogeAbuelas",
+    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
    }
   },
   {
@@ -1425,21 +1407,21 @@
    }
   },
   {
-   "id": "3374cf93-e327-410b-9d67-de3f90c09352",
+   "id": "4ee1e130-2ab9-451a-9073-81771e6467fe",
    "stage": "Fecha 2",
    "match_date": "2026-12-02T02:30:00+00:00",
    "status": "approved",
-   "home_goals": 3,
-   "away_goals": 0,
+   "home_goals": 0,
+   "away_goals": 2,
    "home_team": {
-    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
-    "name": "Club Atlético Libertad eSports",
-    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
+    "name": "800Dolares Fc",
+    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
    },
    "away_team": {
-    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
-    "name": "Los CogeAbuelas",
-    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
+    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
+    "name": "Platinum CA",
+    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
    }
   },
   {
@@ -1479,21 +1461,39 @@
    }
   },
   {
-   "id": "c124f8ab-99c6-4489-ba6a-aab5db4e6f7d",
+   "id": "f5cd6f72-f01c-435b-aaf8-e92d1615ee27",
+   "stage": "Fecha 2",
+   "match_date": "2026-12-02T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 2,
+   "home_team": {
+    "id": "ec11a322-04f7-4e49-b325-3d06e6a3f716",
+    "name": "Hiroshimaa",
+    "logo_url": "https://i.ibb.co/cK8ZhSp1/logos-1794857365238.png"
+   },
+   "away_team": {
+    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
+    "name": "Centenario eSports",
+    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
+   }
+  },
+  {
+   "id": "24bc4dff-694f-47c5-8b85-4630fe1ed96f",
    "stage": "Fecha 3",
    "match_date": "2026-12-02T02:59:00+00:00",
    "status": "approved",
-   "home_goals": 0,
+   "home_goals": 2,
    "away_goals": 1,
    "home_team": {
-    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
-    "name": "Los CogeAbuelas",
-    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
+    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
+    "name": "El Salchicha FC",
+    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
    },
    "away_team": {
-    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
-    "name": "800Dolares Fc",
-    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
+    "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
+    "name": "LOS CHUKY FC",
+    "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
    }
   },
   {
@@ -1512,6 +1512,42 @@
     "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
     "name": "Club Atlético Libertad eSports",
     "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+   }
+  },
+  {
+   "id": "431dc48a-866c-4809-9d19-0d89ff9fed7a",
+   "stage": "Fecha 3",
+   "match_date": "2026-12-02T02:59:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 0,
+   "home_team": {
+    "id": "dc133340-dc50-402b-8bbd-6060a96aef79",
+    "name": "Academia Decana",
+    "logo_url": "https://i.ibb.co/RpdzdY8n/logos-1795229555795.png"
+   },
+   "away_team": {
+    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
+    "name": "Sportivo Oeste",
+    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
+   }
+  },
+  {
+   "id": "c124f8ab-99c6-4489-ba6a-aab5db4e6f7d",
+   "stage": "Fecha 3",
+   "match_date": "2026-12-02T02:59:00+00:00",
+   "status": "approved",
+   "home_goals": 0,
+   "away_goals": 1,
+   "home_team": {
+    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
+    "name": "Los CogeAbuelas",
+    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
+   },
+   "away_team": {
+    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
+    "name": "800Dolares Fc",
+    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
    }
   },
   {
@@ -1551,42 +1587,6 @@
    }
   },
   {
-   "id": "24bc4dff-694f-47c5-8b85-4630fe1ed96f",
-   "stage": "Fecha 3",
-   "match_date": "2026-12-02T02:59:00+00:00",
-   "status": "approved",
-   "home_goals": 2,
-   "away_goals": 1,
-   "home_team": {
-    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
-    "name": "El Salchicha FC",
-    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
-   },
-   "away_team": {
-    "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
-    "name": "LOS CHUKY FC",
-    "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
-   }
-  },
-  {
-   "id": "431dc48a-866c-4809-9d19-0d89ff9fed7a",
-   "stage": "Fecha 3",
-   "match_date": "2026-12-02T02:59:00+00:00",
-   "status": "approved",
-   "home_goals": 1,
-   "away_goals": 0,
-   "home_team": {
-    "id": "dc133340-dc50-402b-8bbd-6060a96aef79",
-    "name": "Academia Decana",
-    "logo_url": "https://i.ibb.co/RpdzdY8n/logos-1795229555795.png"
-   },
-   "away_team": {
-    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
-    "name": "Sportivo Oeste",
-    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
-   }
-  },
-  {
    "id": "c86d4b9d-b47a-4816-907b-56c49d073d25",
    "stage": "Fecha 4",
    "match_date": "2026-12-04T02:00:00+00:00",
@@ -1623,21 +1623,21 @@
    }
   },
   {
-   "id": "951fbc27-51bb-4fd2-b634-734901e59402",
+   "id": "d390b46e-e379-46dd-a6ed-5cff8123d739",
    "stage": "Fecha 4",
    "match_date": "2026-12-04T02:00:00+00:00",
    "status": "approved",
-   "home_goals": 2,
-   "away_goals": 1,
+   "home_goals": 0,
+   "away_goals": 3,
    "home_team": {
-    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
-    "name": "800Dolares Fc",
-    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
+    "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
+    "name": "LOS CHUKY FC",
+    "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
    },
    "away_team": {
-    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
-    "name": "Real Pipinho FC",
-    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
+    "id": "dc133340-dc50-402b-8bbd-6060a96aef79",
+    "name": "Academia Decana",
+    "logo_url": "https://i.ibb.co/RpdzdY8n/logos-1795229555795.png"
    }
   },
   {
@@ -1659,21 +1659,21 @@
    }
   },
   {
-   "id": "d390b46e-e379-46dd-a6ed-5cff8123d739",
+   "id": "951fbc27-51bb-4fd2-b634-734901e59402",
    "stage": "Fecha 4",
    "match_date": "2026-12-04T02:00:00+00:00",
    "status": "approved",
-   "home_goals": 0,
-   "away_goals": 3,
+   "home_goals": 2,
+   "away_goals": 1,
    "home_team": {
-    "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
-    "name": "LOS CHUKY FC",
-    "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
+    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
+    "name": "800Dolares Fc",
+    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
    },
    "away_team": {
-    "id": "dc133340-dc50-402b-8bbd-6060a96aef79",
-    "name": "Academia Decana",
-    "logo_url": "https://i.ibb.co/RpdzdY8n/logos-1795229555795.png"
+    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
+    "name": "Real Pipinho FC",
+    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
    }
   },
   {
@@ -1803,24 +1803,6 @@
    }
   },
   {
-   "id": "e21ab206-131e-4db8-8334-f1d9d2911b23",
-   "stage": "Fecha 6",
-   "match_date": "2026-12-04T02:59:00+00:00",
-   "status": "approved",
-   "home_goals": 1,
-   "away_goals": 4,
-   "home_team": {
-    "id": "91e0fffa-cc95-47b2-b1bc-df7c7a8fb2fb",
-    "name": "Lomas Turbo FC",
-    "logo_url": "https://i.ibb.co/YF30qxp8/logos-1796164580777.png"
-   },
-   "away_team": {
-    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
-    "name": "Real Pipinho FC",
-    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
-   }
-  },
-  {
    "id": "0ef5e0eb-fb3c-4906-bbd0-6fb379fdf02e",
    "stage": "Fecha 6",
    "match_date": "2026-12-04T02:59:00+00:00",
@@ -1857,21 +1839,21 @@
    }
   },
   {
-   "id": "036040c1-928b-415e-9b1b-dd0a8b27085b",
+   "id": "6dd7ce6b-4730-4f04-8390-2cb9ec258b9b",
    "stage": "Fecha 6",
    "match_date": "2026-12-04T02:59:00+00:00",
    "status": "approved",
    "home_goals": 0,
-   "away_goals": 3,
+   "away_goals": 1,
    "home_team": {
-    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
-    "name": "800Dolares Fc",
-    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
+    "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
+    "name": "LOS CHUKY FC",
+    "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
    },
    "away_team": {
-    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
-    "name": "El Salchicha FC",
-    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
+    "name": "Platinum CA",
+    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
    }
   },
   {
@@ -1893,21 +1875,57 @@
    }
   },
   {
-   "id": "6dd7ce6b-4730-4f04-8390-2cb9ec258b9b",
+   "id": "e21ab206-131e-4db8-8334-f1d9d2911b23",
+   "stage": "Fecha 6",
+   "match_date": "2026-12-04T02:59:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 4,
+   "home_team": {
+    "id": "91e0fffa-cc95-47b2-b1bc-df7c7a8fb2fb",
+    "name": "Lomas Turbo FC",
+    "logo_url": "https://i.ibb.co/YF30qxp8/logos-1796164580777.png"
+   },
+   "away_team": {
+    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
+    "name": "Real Pipinho FC",
+    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
+   }
+  },
+  {
+   "id": "036040c1-928b-415e-9b1b-dd0a8b27085b",
    "stage": "Fecha 6",
    "match_date": "2026-12-04T02:59:00+00:00",
    "status": "approved",
    "home_goals": 0,
-   "away_goals": 1,
+   "away_goals": 3,
    "home_team": {
-    "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
-    "name": "LOS CHUKY FC",
-    "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
+    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
+    "name": "800Dolares Fc",
+    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
    },
    "away_team": {
+    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
+    "name": "El Salchicha FC",
+    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+   }
+  },
+  {
+   "id": "a325a232-66a8-44e3-a027-4295ab69b3ed",
+   "stage": "Fecha 7",
+   "match_date": "2026-12-09T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 0,
+   "home_team": {
     "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
     "name": "Platinum CA",
     "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
+   },
+   "away_team": {
+    "id": "dc133340-dc50-402b-8bbd-6060a96aef79",
+    "name": "Academia Decana",
+    "logo_url": "https://i.ibb.co/RpdzdY8n/logos-1795229555795.png"
    }
   },
   {
@@ -1947,6 +1965,24 @@
    }
   },
   {
+   "id": "c825fcae-f00d-4e8b-b08b-75fb73cc733e",
+   "stage": "Fecha 7",
+   "match_date": "2026-12-09T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 3,
+   "away_goals": 0,
+   "home_team": {
+    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
+    "name": "Real Pipinho FC",
+    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
+   },
+   "away_team": {
+    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
+    "name": "Sportivo Oeste",
+    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
+   }
+  },
+  {
    "id": "13c0353b-a0ff-4e0d-bdb6-cc5bcb357c0f",
    "stage": "Fecha 7",
    "match_date": "2026-12-09T02:00:00+00:00",
@@ -1962,24 +1998,6 @@
     "id": "91e0fffa-cc95-47b2-b1bc-df7c7a8fb2fb",
     "name": "Lomas Turbo FC",
     "logo_url": "https://i.ibb.co/YF30qxp8/logos-1796164580777.png"
-   }
-  },
-  {
-   "id": "a325a232-66a8-44e3-a027-4295ab69b3ed",
-   "stage": "Fecha 7",
-   "match_date": "2026-12-09T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 1,
-   "away_goals": 0,
-   "home_team": {
-    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
-    "name": "Platinum CA",
-    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
-   },
-   "away_team": {
-    "id": "dc133340-dc50-402b-8bbd-6060a96aef79",
-    "name": "Academia Decana",
-    "logo_url": "https://i.ibb.co/RpdzdY8n/logos-1795229555795.png"
    }
   },
   {
@@ -2001,57 +2019,21 @@
    }
   },
   {
-   "id": "c825fcae-f00d-4e8b-b08b-75fb73cc733e",
-   "stage": "Fecha 7",
-   "match_date": "2026-12-09T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 3,
-   "away_goals": 0,
-   "home_team": {
-    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
-    "name": "Real Pipinho FC",
-    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
-   },
-   "away_team": {
-    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
-    "name": "Sportivo Oeste",
-    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
-   }
-  },
-  {
-   "id": "e0b653bb-d893-461d-acf8-b7eaa537c2a7",
+   "id": "e06fb8f8-37e4-453d-8f58-5a9a464c3c7d",
    "stage": "Fecha 8",
    "match_date": "2026-12-09T02:30:00+00:00",
    "status": "approved",
    "home_goals": 1,
-   "away_goals": 3,
+   "away_goals": 1,
    "home_team": {
-    "id": "dc133340-dc50-402b-8bbd-6060a96aef79",
-    "name": "Academia Decana",
-    "logo_url": "https://i.ibb.co/RpdzdY8n/logos-1795229555795.png"
+    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
+    "name": "Centenario eSports",
+    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
    },
    "away_team": {
-    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
-    "name": "Los CogeAbuelas",
-    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
-   }
-  },
-  {
-   "id": "be38ee7c-46eb-48ae-93fc-c6963cdbc8c2",
-   "stage": "Fecha 8",
-   "match_date": "2026-12-09T02:30:00+00:00",
-   "status": "approved",
-   "home_goals": 0,
-   "away_goals": 3,
-   "home_team": {
-    "id": "ec11a322-04f7-4e49-b325-3d06e6a3f716",
-    "name": "Hiroshimaa",
-    "logo_url": "https://i.ibb.co/cK8ZhSp1/logos-1794857365238.png"
-   },
-   "away_team": {
-    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
-    "name": "El Salchicha FC",
-    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
+    "name": "Platinum CA",
+    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
    }
   },
   {
@@ -2073,21 +2055,39 @@
    }
   },
   {
-   "id": "e06fb8f8-37e4-453d-8f58-5a9a464c3c7d",
+   "id": "c790801a-8944-455a-b324-144d6a84bd05",
    "stage": "Fecha 8",
    "match_date": "2026-12-09T02:30:00+00:00",
    "status": "approved",
    "home_goals": 1,
-   "away_goals": 1,
+   "away_goals": 4,
    "home_team": {
-    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
-    "name": "Centenario eSports",
-    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
+    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
+    "name": "Sportivo Oeste",
+    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
    },
    "away_team": {
-    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
-    "name": "Platinum CA",
-    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
+    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
+    "name": "Club Atlético Libertad eSports",
+    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+   }
+  },
+  {
+   "id": "e0b653bb-d893-461d-acf8-b7eaa537c2a7",
+   "stage": "Fecha 8",
+   "match_date": "2026-12-09T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 3,
+   "home_team": {
+    "id": "dc133340-dc50-402b-8bbd-6060a96aef79",
+    "name": "Academia Decana",
+    "logo_url": "https://i.ibb.co/RpdzdY8n/logos-1795229555795.png"
+   },
+   "away_team": {
+    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
+    "name": "Los CogeAbuelas",
+    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
    }
   },
   {
@@ -2109,39 +2109,21 @@
    }
   },
   {
-   "id": "c790801a-8944-455a-b324-144d6a84bd05",
+   "id": "be38ee7c-46eb-48ae-93fc-c6963cdbc8c2",
    "stage": "Fecha 8",
    "match_date": "2026-12-09T02:30:00+00:00",
    "status": "approved",
-   "home_goals": 1,
-   "away_goals": 4,
+   "home_goals": 0,
+   "away_goals": 3,
    "home_team": {
-    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
-    "name": "Sportivo Oeste",
-    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
+    "id": "ec11a322-04f7-4e49-b325-3d06e6a3f716",
+    "name": "Hiroshimaa",
+    "logo_url": "https://i.ibb.co/cK8ZhSp1/logos-1794857365238.png"
    },
    "away_team": {
-    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
-    "name": "Club Atlético Libertad eSports",
-    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
-   }
-  },
-  {
-   "id": "2103e95f-4e50-4d27-bf7e-53aa0be11228",
-   "stage": "Fecha 9",
-   "match_date": "2026-12-09T02:59:00+00:00",
-   "status": "approved",
-   "home_goals": 4,
-   "away_goals": 2,
-   "home_team": {
-    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
-    "name": "Club Atlético Libertad eSports",
-    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
-   },
-   "away_team": {
-    "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
-    "name": "LOS CHUKY FC",
-    "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
+    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
+    "name": "El Salchicha FC",
+    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
    }
   },
   {
@@ -2160,6 +2142,24 @@
     "id": "91e0fffa-cc95-47b2-b1bc-df7c7a8fb2fb",
     "name": "Lomas Turbo FC",
     "logo_url": "https://i.ibb.co/YF30qxp8/logos-1796164580777.png"
+   }
+  },
+  {
+   "id": "2103e95f-4e50-4d27-bf7e-53aa0be11228",
+   "stage": "Fecha 9",
+   "match_date": "2026-12-09T02:59:00+00:00",
+   "status": "approved",
+   "home_goals": 4,
+   "away_goals": 2,
+   "home_team": {
+    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
+    "name": "Club Atlético Libertad eSports",
+    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+   },
+   "away_team": {
+    "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
+    "name": "LOS CHUKY FC",
+    "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
    }
   },
   {
@@ -2235,24 +2235,6 @@
    }
   },
   {
-   "id": "d6129130-e515-44d9-ad45-29bd19340b2f",
-   "stage": "Fecha 10",
-   "match_date": "2026-12-11T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
-    "name": "Centenario eSports",
-    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
-   },
-   "away_team": {
-    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
-    "name": "Real Pipinho FC",
-    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
-   }
-  },
-  {
    "id": "d3443223-653e-468a-b11b-764ed1005f6e",
    "stage": "Fecha 10",
    "match_date": "2026-12-11T02:00:00+00:00",
@@ -2268,24 +2250,6 @@
     "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
     "name": "800Dolares Fc",
     "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
-   }
-  },
-  {
-   "id": "07784158-69b9-40c0-8a96-275152c670ba",
-   "stage": "Fecha 10",
-   "match_date": "2026-12-11T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 1,
-   "away_goals": 0,
-   "home_team": {
-    "id": "91e0fffa-cc95-47b2-b1bc-df7c7a8fb2fb",
-    "name": "Lomas Turbo FC",
-    "logo_url": "https://i.ibb.co/YF30qxp8/logos-1796164580777.png"
-   },
-   "away_team": {
-    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
-    "name": "El Salchicha FC",
-    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
    }
   },
   {
@@ -2307,21 +2271,21 @@
    }
   },
   {
-   "id": "2a5918be-6d50-4a67-84e0-9ea0c3fbab37",
+   "id": "d6129130-e515-44d9-ad45-29bd19340b2f",
    "stage": "Fecha 10",
    "match_date": "2026-12-11T02:00:00+00:00",
    "status": "approved",
    "home_goals": 0,
-   "away_goals": 3,
+   "away_goals": 0,
    "home_team": {
-    "id": "dc133340-dc50-402b-8bbd-6060a96aef79",
-    "name": "Academia Decana",
-    "logo_url": "https://i.ibb.co/RpdzdY8n/logos-1795229555795.png"
+    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
+    "name": "Centenario eSports",
+    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
    },
    "away_team": {
-    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
-    "name": "Club Atlético Libertad eSports",
-    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
+    "name": "Real Pipinho FC",
+    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
    }
   },
   {
@@ -2343,21 +2307,39 @@
    }
   },
   {
-   "id": "731b9fc3-e648-485b-bafd-0399b1112da4",
-   "stage": "Fecha 11",
-   "match_date": "2026-12-11T02:30:00+00:00",
+   "id": "07784158-69b9-40c0-8a96-275152c670ba",
+   "stage": "Fecha 10",
+   "match_date": "2026-12-11T02:00:00+00:00",
    "status": "approved",
-   "home_goals": 3,
-   "away_goals": 2,
+   "home_goals": 1,
+   "away_goals": 0,
    "home_team": {
+    "id": "91e0fffa-cc95-47b2-b1bc-df7c7a8fb2fb",
+    "name": "Lomas Turbo FC",
+    "logo_url": "https://i.ibb.co/YF30qxp8/logos-1796164580777.png"
+   },
+   "away_team": {
     "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
     "name": "El Salchicha FC",
     "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+   }
+  },
+  {
+   "id": "2a5918be-6d50-4a67-84e0-9ea0c3fbab37",
+   "stage": "Fecha 10",
+   "match_date": "2026-12-11T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 0,
+   "away_goals": 3,
+   "home_team": {
+    "id": "dc133340-dc50-402b-8bbd-6060a96aef79",
+    "name": "Academia Decana",
+    "logo_url": "https://i.ibb.co/RpdzdY8n/logos-1795229555795.png"
    },
    "away_team": {
-    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
-    "name": "Los CogeAbuelas",
-    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
+    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
+    "name": "Club Atlético Libertad eSports",
+    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
    }
   },
   {
@@ -2448,6 +2430,168 @@
     "id": "a421bc5e-ae52-4daf-a0e0-51037d753330",
     "name": "LOS CHUKY FC",
     "logo_url": "https://i.ibb.co/bg2j9fBH/logos-1795628132695.png"
+   }
+  },
+  {
+   "id": "731b9fc3-e648-485b-bafd-0399b1112da4",
+   "stage": "Fecha 11",
+   "match_date": "2026-12-11T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 3,
+   "away_goals": 2,
+   "home_team": {
+    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
+    "name": "El Salchicha FC",
+    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+   },
+   "away_team": {
+    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
+    "name": "Los CogeAbuelas",
+    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
+   }
+  },
+  {
+   "id": "b9ef1e04-4977-46bb-be17-738ddd50c84a",
+   "stage": "Cuartos de Final (Ida)",
+   "match_date": "2026-12-16T02:00:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "ec11a322-04f7-4e49-b325-3d06e6a3f716",
+    "name": "Hiroshimaa",
+    "logo_url": "https://i.ibb.co/cK8ZhSp1/logos-1794857365238.png"
+   },
+   "away_team": {
+    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
+    "name": "El Salchicha FC",
+    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+   }
+  },
+  {
+   "id": "5371e010-4015-4203-9458-3cd45632b490",
+   "stage": "Cuartos de Final (Ida)",
+   "match_date": "2026-12-16T02:00:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
+    "name": "Los CogeAbuelas",
+    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
+   },
+   "away_team": {
+    "id": "91e0fffa-cc95-47b2-b1bc-df7c7a8fb2fb",
+    "name": "Lomas Turbo FC",
+    "logo_url": "https://i.ibb.co/YF30qxp8/logos-1796164580777.png"
+   }
+  },
+  {
+   "id": "946b75f5-b3d1-442b-90b1-28c9387eedcb",
+   "stage": "Cuartos de Final (Ida)",
+   "match_date": "2026-12-16T02:00:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
+    "name": "Centenario eSports",
+    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
+   },
+   "away_team": {
+    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
+    "name": "Real Pipinho FC",
+    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
+   }
+  },
+  {
+   "id": "d574fce7-bdbb-4b0d-8ac4-42cb94f3abff",
+   "stage": "Cuartos de Final (Ida)",
+   "match_date": "2026-12-16T02:00:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
+    "name": "Platinum CA",
+    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
+   },
+   "away_team": {
+    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
+    "name": "800Dolares Fc",
+    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
+   }
+  },
+  {
+   "id": "bf63be34-a9ca-4146-af89-00d1f620e4d7",
+   "stage": "Cuartos de Final (Vuelta)",
+   "match_date": "2026-12-16T02:30:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
+    "name": "El Salchicha FC",
+    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+   },
+   "away_team": {
+    "id": "ec11a322-04f7-4e49-b325-3d06e6a3f716",
+    "name": "Hiroshimaa",
+    "logo_url": "https://i.ibb.co/cK8ZhSp1/logos-1794857365238.png"
+   }
+  },
+  {
+   "id": "0a62a829-4290-4857-a0bb-403b443405c8",
+   "stage": "Cuartos de Final (Vuelta)",
+   "match_date": "2026-12-16T02:30:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
+    "name": "Real Pipinho FC",
+    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
+   },
+   "away_team": {
+    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
+    "name": "Centenario eSports",
+    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
+   }
+  },
+  {
+   "id": "0b539d13-1fdf-448b-a622-47690bac8f91",
+   "stage": "Cuartos de Final (Vuelta)",
+   "match_date": "2026-12-16T02:30:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "91e0fffa-cc95-47b2-b1bc-df7c7a8fb2fb",
+    "name": "Lomas Turbo FC",
+    "logo_url": "https://i.ibb.co/YF30qxp8/logos-1796164580777.png"
+   },
+   "away_team": {
+    "id": "837e0cec-1d67-4c2a-aa10-52147fe69058",
+    "name": "Los CogeAbuelas",
+    "logo_url": "https://i.ibb.co/q34cqnTM/logos-1794860414306.png"
+   }
+  },
+  {
+   "id": "45add55c-49ad-46d9-939c-2405cf4a431b",
+   "stage": "Cuartos de Final (Vuelta)",
+   "match_date": "2026-12-16T02:30:00+00:00",
+   "status": "scheduled",
+   "home_goals": 0,
+   "away_goals": 0,
+   "home_team": {
+    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
+    "name": "800Dolares Fc",
+    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
+   },
+   "away_team": {
+    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
+    "name": "Platinum CA",
+    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
    }
   }
  ]

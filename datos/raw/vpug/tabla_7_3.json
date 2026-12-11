@@ -246,6 +246,24 @@
   {
    "posicion": 13,
    "club": {
+    "id": 139,
+    "nombre": "Celestiales",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1796410730577.webp"
+   },
+   "pj": 19,
+   "g": 7,
+   "e": 2,
+   "p": 10,
+   "gf": 12,
+   "gc": 20,
+   "dg": -8,
+   "descuento": 0,
+   "pts": 23,
+   "zona": null
+  },
+  {
+   "posicion": 14,
+   "club": {
     "id": 137,
     "nombre": "JOVATOS JUNIORS",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-137-1793991216536.webp"
@@ -259,24 +277,6 @@
    "dg": -14,
    "descuento": 0,
    "pts": 22,
-   "zona": null
-  },
-  {
-   "posicion": 14,
-   "club": {
-    "id": 139,
-    "nombre": "Celestiales",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-139-1796410730577.webp"
-   },
-   "pj": 19,
-   "g": 6,
-   "e": 3,
-   "p": 10,
-   "gf": 11,
-   "gc": 20,
-   "dg": -9,
-   "descuento": 0,
-   "pts": 21,
    "zona": null
   },
   {
@@ -324,13 +324,13 @@
    },
    "pj": 19,
    "g": 2,
-   "e": 5,
-   "p": 12,
+   "e": 4,
+   "p": 13,
    "gf": 8,
-   "gc": 14,
-   "dg": -6,
+   "gc": 15,
+   "dg": -7,
    "descuento": 0,
-   "pts": 11,
+   "pts": 10,
    "zona": null
   },
   {
