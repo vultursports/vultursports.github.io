@@ -721,24 +721,6 @@
    }
   },
   {
-   "id": "0d64abb6-608c-4de0-88d9-3d10ed2fc8a8",
-   "stage": "Fecha 5 (Gr. C)",
-   "match_date": "2026-12-04T02:30:00+00:00",
-   "status": "approved",
-   "home_goals": 0,
-   "away_goals": 4,
-   "home_team": {
-    "id": "86f0bc7e-d6c0-45c8-abb2-d57ff9a1b2ec",
-    "name": "PANDA UFC",
-    "logo_url": "https://i.ibb.co/FkwdZSM5/panda-fc.png"
-   },
-   "away_team": {
-    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
-    "name": "Deportivo Centro",
-    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
-   }
-  },
-  {
    "id": "595e09ee-7fa1-4046-954a-daf91e318504",
    "stage": "Fecha 5 (Gr. B)",
    "match_date": "2026-12-04T02:30:00+00:00",
@@ -757,39 +739,39 @@
    }
   },
   {
-   "id": "0ac90e12-44fa-4786-ae45-7b026f3c366a",
-   "stage": "Fecha 5 (Gr. A)",
-   "match_date": "2026-12-04T02:30:00+00:00",
-   "status": "approved",
-   "home_goals": 0,
-   "away_goals": 1,
-   "home_team": {
-    "id": "7c547535-04ac-45a6-9713-5077073d1d54",
-    "name": "Zenthor FC",
-    "logo_url": "https://i.ibb.co/XGsFB41/391414.png"
-   },
-   "away_team": {
-    "id": "af7aa677-258c-4569-b1e3-70adfd550f96",
-    "name": "Acassuso eSports",
-    "logo_url": "https://i.ibb.co/0VfsC6zN/Gemini-Generated-Image-qp4i5uqp4i5uqp4i.jpg"
-   }
-  },
-  {
-   "id": "b3f08a1f-fe29-4aad-92d9-91e887d81077",
-   "stage": "Fecha 5 (Gr. D)",
+   "id": "0d64abb6-608c-4de0-88d9-3d10ed2fc8a8",
+   "stage": "Fecha 5 (Gr. C)",
    "match_date": "2026-12-04T02:30:00+00:00",
    "status": "approved",
    "home_goals": 0,
    "away_goals": 4,
    "home_team": {
-    "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
-    "name": "Celestiales",
-    "logo_url": "https://i.ibb.co/SDV2KbHK/1001534294.png"
+    "id": "86f0bc7e-d6c0-45c8-abb2-d57ff9a1b2ec",
+    "name": "PANDA UFC",
+    "logo_url": "https://i.ibb.co/FkwdZSM5/panda-fc.png"
    },
    "away_team": {
-    "id": "3d51b37d-5bba-42ca-a47e-599cb9f22f00",
-    "name": "Vultur Sports",
-    "logo_url": "https://i.ibb.co/ymxKzdx2/VULTUR.png"
+    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
+    "name": "Deportivo Centro",
+    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
+   }
+  },
+  {
+   "id": "42fb8e50-965b-41f6-b731-3ea821cbca0f",
+   "stage": "Fecha 5 (Gr. C)",
+   "match_date": "2026-12-04T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 2,
+   "away_goals": 1,
+   "home_team": {
+    "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
+    "name": "Inter Regional",
+    "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
+   },
+   "away_team": {
+    "id": "4777b38e-c725-4fdf-868c-214d8cb33da4",
+    "name": "COMPLICADOS SA",
+    "logo_url": "https://i.ibb.co/ch08zD5N/Whats-App-Image-2026-10-07-at-4-40-26-PM.png"
    }
   },
   {
@@ -865,6 +847,24 @@
    }
   },
   {
+   "id": "b3f08a1f-fe29-4aad-92d9-91e887d81077",
+   "stage": "Fecha 5 (Gr. D)",
+   "match_date": "2026-12-04T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 0,
+   "away_goals": 4,
+   "home_team": {
+    "id": "38ac57c5-4817-4c7e-9347-bf197dfcb276",
+    "name": "Celestiales",
+    "logo_url": "https://i.ibb.co/SDV2KbHK/1001534294.png"
+   },
+   "away_team": {
+    "id": "3d51b37d-5bba-42ca-a47e-599cb9f22f00",
+    "name": "Vultur Sports",
+    "logo_url": "https://i.ibb.co/ymxKzdx2/VULTUR.png"
+   }
+  },
+  {
    "id": "9a7be2db-f88b-44f6-8947-8c0a21e9cf0b",
    "stage": "Fecha 5 (Gr. E)",
    "match_date": "2026-12-04T02:30:00+00:00",
@@ -883,21 +883,21 @@
    }
   },
   {
-   "id": "42fb8e50-965b-41f6-b731-3ea821cbca0f",
-   "stage": "Fecha 5 (Gr. C)",
+   "id": "0ac90e12-44fa-4786-ae45-7b026f3c366a",
+   "stage": "Fecha 5 (Gr. A)",
    "match_date": "2026-12-04T02:30:00+00:00",
    "status": "approved",
-   "home_goals": 2,
+   "home_goals": 0,
    "away_goals": 1,
    "home_team": {
-    "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
-    "name": "Inter Regional",
-    "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
+    "id": "7c547535-04ac-45a6-9713-5077073d1d54",
+    "name": "Zenthor FC",
+    "logo_url": "https://i.ibb.co/XGsFB41/391414.png"
    },
    "away_team": {
-    "id": "4777b38e-c725-4fdf-868c-214d8cb33da4",
-    "name": "COMPLICADOS SA",
-    "logo_url": "https://i.ibb.co/ch08zD5N/Whats-App-Image-2026-10-07-at-4-40-26-PM.png"
+    "id": "af7aa677-258c-4569-b1e3-70adfd550f96",
+    "name": "Acassuso eSports",
+    "logo_url": "https://i.ibb.co/0VfsC6zN/Gemini-Generated-Image-qp4i5uqp4i5uqp4i.jpg"
    }
   },
   {
@@ -916,6 +916,24 @@
     "id": "31c3782e-f4c0-46b4-abe9-9dc5891a8676",
     "name": "Nacional de uy",
     "logo_url": "https://i.ibb.co/YBRkPk8Y/logos-1794106409795.png"
+   }
+  },
+  {
+   "id": "8d63157e-d98d-4b58-be41-3d1585cc1bcd",
+   "stage": "Octavos de Final",
+   "match_date": "2026-12-09T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 2,
+   "away_goals": 0,
+   "home_team": {
+    "id": "6485babe-5793-45e9-9cf5-4bf35682434b",
+    "name": "UNITED MITO FC",
+    "logo_url": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png"
+   },
+   "away_team": {
+    "id": "3efe5a08-ccba-43e2-b155-2660e1d20c2d",
+    "name": "CELTA DEL VINO",
+    "logo_url": "https://i.ibb.co/Jh1GmLg/1001525369.png"
    }
   },
   {
@@ -955,24 +973,6 @@
    }
   },
   {
-   "id": "d7695af8-bb37-406e-9829-67fb1733b6f5",
-   "stage": "Octavos de Final",
-   "match_date": "2026-12-09T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 1,
-   "away_goals": 0,
-   "home_team": {
-    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
-    "name": "Villa San Carlos",
-    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
-   },
-   "away_team": {
-    "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
-    "name": "Inter Regional",
-    "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
-   }
-  },
-  {
    "id": "8a8905a6-3f47-472f-8ccc-c3157ce3e60e",
    "stage": "Octavos de Final",
    "match_date": "2026-12-09T02:00:00+00:00",
@@ -988,24 +988,6 @@
     "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
     "name": "Sequence FC",
     "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
-   }
-  },
-  {
-   "id": "7aefb562-e9b2-4158-ae7e-500194081587",
-   "stage": "Octavos de Final",
-   "match_date": "2026-12-09T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 4,
-   "away_goals": 1,
-   "home_team": {
-    "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
-    "name": "Attlas eSports",
-    "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
-   },
-   "away_team": {
-    "id": "3ad1f410-2585-485c-856d-cf5c62f6e8c7",
-    "name": "MQ SAVIO FC",
-    "logo_url": "https://i.ibb.co/MvZxVzx/1001517874.jpg"
    }
   },
   {
@@ -1027,39 +1009,57 @@
    }
   },
   {
-   "id": "8d63157e-d98d-4b58-be41-3d1585cc1bcd",
+   "id": "7aefb562-e9b2-4158-ae7e-500194081587",
    "stage": "Octavos de Final",
    "match_date": "2026-12-09T02:00:00+00:00",
    "status": "approved",
-   "home_goals": 2,
-   "away_goals": 0,
+   "home_goals": 4,
+   "away_goals": 1,
    "home_team": {
-    "id": "6485babe-5793-45e9-9cf5-4bf35682434b",
-    "name": "UNITED MITO FC",
-    "logo_url": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png"
+    "id": "8e42cb5b-290f-4a69-8429-13738bbdfdb2",
+    "name": "Attlas eSports",
+    "logo_url": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
    },
    "away_team": {
-    "id": "3efe5a08-ccba-43e2-b155-2660e1d20c2d",
-    "name": "CELTA DEL VINO",
-    "logo_url": "https://i.ibb.co/Jh1GmLg/1001525369.png"
+    "id": "3ad1f410-2585-485c-856d-cf5c62f6e8c7",
+    "name": "MQ SAVIO FC",
+    "logo_url": "https://i.ibb.co/MvZxVzx/1001517874.jpg"
    }
   },
   {
-   "id": "2241112a-24dd-4968-badb-13e92b0a056d",
-   "stage": "Cuartos de Final (Ida)",
-   "match_date": "2026-12-11T02:00:00+00:00",
-   "status": "pending_approval",
+   "id": "d7695af8-bb37-406e-9829-67fb1733b6f5",
+   "stage": "Octavos de Final",
+   "match_date": "2026-12-09T02:00:00+00:00",
+   "status": "approved",
    "home_goals": 1,
    "away_goals": 0,
    "home_team": {
-    "id": "6cbc3640-a3f9-448f-a2ff-d07c39699aed",
-    "name": "Fc Echeverria ",
-    "logo_url": "https://i.ibb.co/Mrhwfpm/1001273871.png"
+    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
+    "name": "Villa San Carlos",
+    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
    },
    "away_team": {
-    "id": "31c3782e-f4c0-46b4-abe9-9dc5891a8676",
-    "name": "Nacional de uy",
-    "logo_url": "https://i.ibb.co/YBRkPk8Y/logos-1794106409795.png"
+    "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
+    "name": "Inter Regional",
+    "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
+   }
+  },
+  {
+   "id": "420f4210-88bc-4b2a-ae0a-33481c4d03c9",
+   "stage": "Cuartos de Final (Ida)",
+   "match_date": "2026-12-11T02:00:00+00:00",
+   "status": "pending_approval",
+   "home_goals": 0,
+   "away_goals": 1,
+   "home_team": {
+    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
+    "name": "Sequence FC",
+    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
+   },
+   "away_team": {
+    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
+    "name": "RICURA FC",
+    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
    }
   },
   {
@@ -1081,6 +1081,24 @@
    }
   },
   {
+   "id": "2241112a-24dd-4968-badb-13e92b0a056d",
+   "stage": "Cuartos de Final (Ida)",
+   "match_date": "2026-12-11T02:00:00+00:00",
+   "status": "pending_approval",
+   "home_goals": 1,
+   "away_goals": 0,
+   "home_team": {
+    "id": "6cbc3640-a3f9-448f-a2ff-d07c39699aed",
+    "name": "Fc Echeverria ",
+    "logo_url": "https://i.ibb.co/Mrhwfpm/1001273871.png"
+   },
+   "away_team": {
+    "id": "31c3782e-f4c0-46b4-abe9-9dc5891a8676",
+    "name": "Nacional de uy",
+    "logo_url": "https://i.ibb.co/YBRkPk8Y/logos-1794106409795.png"
+   }
+  },
+  {
    "id": "c2aab534-b221-4f95-b066-39b929a4b270",
    "stage": "Cuartos de Final (Ida)",
    "match_date": "2026-12-11T02:00:00+00:00",
@@ -1099,24 +1117,6 @@
    }
   },
   {
-   "id": "420f4210-88bc-4b2a-ae0a-33481c4d03c9",
-   "stage": "Cuartos de Final (Ida)",
-   "match_date": "2026-12-11T02:00:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
-    "name": "Sequence FC",
-    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
-   },
-   "away_team": {
-    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
-    "name": "RICURA FC",
-    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
-   }
-  },
-  {
    "id": "f1f43108-9e87-46a5-a885-578c69920f73",
    "stage": "Cuartos de Final (Vuelta)",
    "match_date": "2026-12-11T02:30:00+00:00",
@@ -1132,24 +1132,6 @@
     "id": "c446d68b-509c-4270-bdb9-93e00596c682",
     "name": "Deportivo Centro",
     "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
-   }
-  },
-  {
-   "id": "79507337-7ca8-431f-bcb8-390381165484",
-   "stage": "Cuartos de Final (Vuelta)",
-   "match_date": "2026-12-11T02:30:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
-    "name": "RICURA FC",
-    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
-   },
-   "away_team": {
-    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
-    "name": "Sequence FC",
-    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
    }
   },
   {
@@ -1186,6 +1168,24 @@
     "id": "6485babe-5793-45e9-9cf5-4bf35682434b",
     "name": "UNITED MITO FC",
     "logo_url": "https://i.ibb.co/Xrxyj3cv/Logo-Mito.png"
+   }
+  },
+  {
+   "id": "79507337-7ca8-431f-bcb8-390381165484",
+   "stage": "Cuartos de Final (Vuelta)",
+   "match_date": "2026-12-11T02:30:00+00:00",
+   "status": "pending_approval",
+   "home_goals": 4,
+   "away_goals": 2,
+   "home_team": {
+    "id": "c7f32ef5-5a3c-4ae9-bb41-fd7bb20401e7",
+    "name": "RICURA FC",
+    "logo_url": "https://i.ibb.co/WpW6wZRZ/Whats-App-Image-2026-10-18-at-11-36-28-PM.jpg"
+   },
+   "away_team": {
+    "id": "06bfb7d8-4704-4f4f-b7e3-e4c37c2ae528",
+    "name": "Sequence FC",
+    "logo_url": "https://i.ibb.co/mrcxqbMS/logos-1793401259966.png"
    }
   }
  ],
