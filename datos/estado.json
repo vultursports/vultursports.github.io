@@ -1,35 +1,35 @@
 {
  "ligas": {
   "vpug": {
-   "intento": "2026-12-12T00:00:50+00:00",
-   "ok": "2026-12-12T00:01:33+00:00",
+   "intento": "2026-12-12T01:00:43+00:00",
+   "ok": "2026-12-12T01:01:25+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 19,
    "tablas": 1
   },
   "vpn": {
-   "intento": "2026-12-12T00:01:33+00:00",
-   "ok": "2026-12-12T00:02:10+00:00",
+   "intento": "2026-12-12T01:01:25+00:00",
+   "ok": "2026-12-12T01:02:01+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 183,
    "tablas": 1
   },
   "lva": {
-   "intento": "2026-12-12T00:02:10+00:00",
+   "intento": "2026-12-12T01:02:01+00:00",
    "ok": "2026-12-12T00:02:55+00:00",
-   "error": null,
-   "fallos_seguidos": 0,
+   "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://ligavirtualargentina.com/tabla-posiciones\", waiting until \"networkidle\"\n",
+   "fallos_seguidos": 1,
    "partidos": 175,
    "tablas": 1
   }
  },
- "sync": "2026-12-12T00:03:00+00:00",
+ "sync": "2026-12-12T01:02:46+00:00",
  "fuentes": {
   "ea": {
-   "intento": "2026-12-12T00:02:55+00:00",
-   "ok": "2026-12-12T00:03:00+00:00",
+   "intento": "2026-12-12T01:02:41+00:00",
+   "ok": "2026-12-12T01:02:45+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 31
