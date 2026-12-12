@@ -1045,3 +1045,7 @@ a, button, label, summary { -webkit-tap-highlight-color: transparent; }
   #tabla-plantel .eqi span { max-width: 11rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   #nota-ea { display: none; }
 }
+
+/* Memoria: las secciones fuera de pantalla no se dibujan hasta que se llega a ellas (el contenido es el
+   mismo; en la página de un jugador con muchos partidos ahorra ~20 MB). "auto" recuerda el alto real. */
+.pagina section { content-visibility: auto; contain-intrinsic-size: auto 500px; }
