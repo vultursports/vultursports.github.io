@@ -32,6 +32,16 @@ def _torneo_de(url: str) -> str | None:
     return v[3:] if v.startswith("eq.") else None
 
 
+def ir(pg, url: str) -> None:
+    """La web de la LVA a veces tarda en cargar (~7% de las actualizaciones fallaban por un timeout
+    de 30 s): se espera más y se reintenta una vez antes de darla por caída."""
+    try:
+        pg.goto(url, wait_until="networkidle", timeout=60000)
+    except Exception:
+        pg.wait_for_timeout(5000)
+        pg.goto(url, wait_until="networkidle", timeout=60000)
+
+
 def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
     from playwright.sync_api import sync_playwright
 
@@ -58,7 +68,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
         pg.on("response", capturar)
 
         # 1) Fixture: un pedido por torneo
-        pg.goto(f"{SITIO}/fixture", wait_until="networkidle")
+        ir(pg, f"{SITIO}/fixture")
         torneos = pg.eval_on_selector_all("select option", "os => os.map(o => [o.value, o.text.trim()])")
         for val, _ in torneos:
             pg.select_option("select", val)
@@ -114,7 +124,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
                        for _, ms in mios.values() for m in ms)
 
         # 2) Tablas (se leen de la tabla que muestra la página)
-        pg.goto(f"{SITIO}/tabla-posiciones", wait_until="networkidle")
+        ir(pg, f"{SITIO}/tabla-posiciones")
         for tid, (nombre, _) in [(t, v) for t, v in mios.items() if t in activos]:
             pg.select_option("select", tid)
             pg.wait_for_timeout(2500)
@@ -152,7 +162,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
 
         # 3) Estadísticas por jugador (la página carga las de todos los partidos del torneo)
         respuestas.clear()
-        pg.goto(f"{SITIO}/estadisticas", wait_until="networkidle")
+        ir(pg, f"{SITIO}/estadisticas")
         destacados = []
         for tid in [t for t in mios if t in activos]:
             try:
@@ -193,9 +203,9 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
                     if s.get("team_id") == team_id:
                         stats_por_partido.setdefault(s["match_id"], []).append(s)
         # Sanciones publicadas por la LVA (páginas públicas de estadísticas y de sanciones)
-        pg.goto(f"{SITIO}/equipos", wait_until="networkidle")  # carga todos los torneos con su campeón
+        ir(pg, f"{SITIO}/equipos")  # carga todos los torneos con su campeón
         pg.wait_for_timeout(1500)
-        pg.goto(f"{SITIO}/sanciones", wait_until="networkidle")
+        ir(pg, f"{SITIO}/sanciones")
         pg.wait_for_timeout(2500)
         sanciones_raw = {}
         for url, datos in respuestas:
@@ -283,7 +293,7 @@ def _abrir_detalle(pg, tid: str, m: dict) -> None:
     """Abre en el fixture el "Ver detalles" de un partido: va a su fecha con las flechas y toca el botón
     de la tarjeta que tiene a los dos equipos."""
     import re
-    pg.goto(f"{SITIO}/fixture", wait_until="networkidle")
+    ir(pg, f"{SITIO}/fixture")
     pg.select_option("select", tid)
     pg.wait_for_timeout(2500)
     meta = int(re.search(r"\d+", m.get("stage") or "").group())

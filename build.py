@@ -523,7 +523,10 @@ def generar_ics(partidos, club) -> str:
     lineas = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Vultur Sports//Calendario//ES",
               "CALSCALE:GREGORIAN", "METHOD:PUBLISH", f"X-WR-CALNAME:{club} — Partidos",
               "X-WR-TIMEZONE:America/Argentina/Buenos_Aires", "REFRESH-INTERVAL;VALUE=DURATION:PT3H"]
-    for p in partidos:
+    # Solo los partidos de los últimos 60 días y los que vienen: un calendario suscripto no necesita
+    # el historial desde 2024 (el archivo bajaba cada 3 horas entero). El historial sigue en la web.
+    desde = ahora - timedelta(days=60)
+    for p in (x for x in partidos if x["dt"] >= desde):
         res = f" ({p['gf']}-{p['gc']})" if p["resultado"] else ""
         titulo = f"{p['liga_ui']['corto']}: Vultur Sports vs {p['rival']['nombre']}{res}"
         desc = f"{p['competencia']}, {p['jornada']}. {p['condicion']}. Fuente: {p['url_origen']}"
@@ -625,6 +628,16 @@ def main():
     # calendario, en "Jugados", con un "?" hasta que aparezca el marcador.
     sin_resultado = [p for p in partidos if p["resultado"] is None and p["fin_tarjeta"] <= ahora]
     cal_jugados = sorted(jugados + sin_resultado + wo_adelantados, key=lambda p: p["dt"], reverse=True)
+    # En "Jugados" solo las competencias vigentes de cada liga (pedido del 11/12/2026): cuando empieza
+    # otra, las anteriores salen de la lista (los partidos se conservan: estadísticas, rivales, páginas).
+    # Vigente = tiene su tabla publicada (la final se quita sola cuando arranca otro torneo), le quedan
+    # partidos o es la última que jugamos en esa liga.
+    ultima = {}
+    for p in sorted(partidos, key=lambda p: p["dt"]):
+        ultima[p["liga"]] = p.get("competencia_id")
+    vigentes = ({t["id"] for t in tablas} | set(ultima.values())
+                | {p.get("competencia_id") for p in proximos + sin_resultado})
+    cal_jugados = [p for p in cal_jugados if p.get("competencia_id") in vigentes]
     proximo = proximos[0] if proximos else None
 
     # Orden de las competencias: primero la que se juega antes; después las que no publican
