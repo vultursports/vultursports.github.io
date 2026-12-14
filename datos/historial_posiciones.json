@@ -1600,5 +1600,16 @@
    },
    "pj_max": 4
   }
+ },
+ "lva-a6466ae8": {
+  "2026-12-13": {
+   "pos": {
+    "interregional": 1,
+    "attlasesports": 2,
+    "vultursports": 3,
+    "afaesports": 4
+   },
+   "pj_max": 0
+  }
  }
 }
