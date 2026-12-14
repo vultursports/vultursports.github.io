@@ -7659,305 +7659,6 @@
    }
   }
  },
- "241466437640422": {
-  "id": "241466437640422",
-  "fecha_utc": "2026-12-09T02:53:57Z",
-  "gf": 0,
-  "gc": 3,
-  "goles_jugadores": [
-   0,
-   3
-  ],
-  "goles_recibidos": [
-   0,
-   3
-  ],
-  "minutos": 93,
-  "abandono": false,
-  "rival": {
-   "nombre": "Nacional Esport",
-   "ea_id": "1777962"
-  },
-  "jugadores": [
-   {
-    "alias": "VSP-Ch4cKaL",
-    "pos": "forward",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 2,
-    "pases": 11,
-    "pases_int": 15,
-    "entradas": 0,
-    "entradas_int": 0,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 5.9,
-    "segundos": 5607,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "SoldierJah22",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 23,
-    "pases_int": 25,
-    "entradas": 4,
-    "entradas_int": 7,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.8,
-    "segundos": 5607,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "MateoAlvarezIACC",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 1,
-    "pases": 24,
-    "pases_int": 27,
-    "entradas": 1,
-    "entradas_int": 3,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.5,
-    "segundos": 5607,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Zk__godd",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 11,
-    "pases_int": 13,
-    "entradas": 0,
-    "entradas_int": 1,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.9,
-    "segundos": 5607,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Bsperanza93",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 20,
-    "pases_int": 26,
-    "entradas": 2,
-    "entradas_int": 4,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.8,
-    "segundos": 5607,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "xRagnar-_zZ",
-    "pos": "forward",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 1,
-    "pases": 24,
-    "pases_int": 28,
-    "entradas": 0,
-    "entradas_int": 5,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.4,
-    "segundos": 5607,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "-D1rty-Arg",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 18,
-    "pases_int": 25,
-    "entradas": 0,
-    "entradas_int": 2,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.6,
-    "segundos": 5607,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "ByCrisMor09",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 15,
-    "pases_int": 18,
-    "entradas": 0,
-    "entradas_int": 3,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.9,
-    "segundos": 5607,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Corona_ruso",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 0,
-    "pases_int": 0,
-    "entradas": 0,
-    "entradas_int": 0,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 3.0,
-    "segundos": 0,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "tiro_loko12",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 1,
-    "pases": 21,
-    "pases_int": 28,
-    "entradas": 2,
-    "entradas_int": 5,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.6,
-    "segundos": 5607,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "MichaelGB1981",
-    "pos": "goalkeeper",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 4,
-    "pases_int": 4,
-    "entradas": 0,
-    "entradas_int": 0,
-    "atajadas": 5,
-    "rojas": 0,
-    "mom": false,
-    "nota": 5.5,
-    "segundos": 5607,
-    "atajadas_tipo": {
-     "reflejo": 1,
-     "estirada": 1,
-     "ubicacion": 1
-    },
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   }
-  ],
-  "equipo": {
-   "nosotros": {
-    "tiros": 5,
-    "pases": 171,
-    "pases_int": 209,
-    "entradas": 9,
-    "entradas_int": 30,
-    "atajadas": 5,
-    "nota": 6.54
-   },
-   "rival": {
-    "tiros": 6,
-    "pases": 70,
-    "pases_int": 108,
-    "entradas": 10,
-    "entradas_int": 24,
-    "atajadas": 3,
-    "nota": 7.32
-   }
-  }
- },
  "243646185890140": {
   "id": "243646185890140",
   "fecha_utc": "2026-12-10T02:04:20Z",
@@ -9145,600 +8846,6 @@
    }
   }
  },
- "245632377530396": {
-  "id": "245632377530396",
-  "fecha_utc": "2026-12-11T02:31:12Z",
-  "gf": 0,
-  "gc": 1,
-  "goles_jugadores": [
-   0,
-   1
-  ],
-  "goles_recibidos": [
-   0,
-   1
-  ],
-  "minutos": 91,
-  "abandono": false,
-  "rival": {
-   "nombre": "El Gallo Fc",
-   "ea_id": "931399"
-  },
-  "jugadores": [
-   {
-    "alias": "VSP-Ch4cKaL",
-    "pos": "forward",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 1,
-    "pases": 16,
-    "pases_int": 18,
-    "entradas": 0,
-    "entradas_int": 1,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.2,
-    "segundos": 5468,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "joaquinporta",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 14,
-    "pases_int": 16,
-    "entradas": 1,
-    "entradas_int": 3,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.7,
-    "segundos": 5468,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Bsperanza93",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 10,
-    "pases_int": 14,
-    "entradas": 0,
-    "entradas_int": 0,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.1,
-    "segundos": 5468,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "xRagnar-_zZ",
-    "pos": "forward",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 1,
-    "pases": 19,
-    "pases_int": 20,
-    "entradas": 1,
-    "entradas_int": 1,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.5,
-    "segundos": 5468,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "-D1rty-Arg",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 25,
-    "pases_int": 30,
-    "entradas": 0,
-    "entradas_int": 5,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.1,
-    "segundos": 5468,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "ByCrisMor09",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 13,
-    "pases_int": 16,
-    "entradas": 1,
-    "entradas_int": 2,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.4,
-    "segundos": 5468,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Corona_ruso",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 10,
-    "pases_int": 12,
-    "entradas": 2,
-    "entradas_int": 4,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.0,
-    "segundos": 5468,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "tiro_loko12",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 16,
-    "pases_int": 17,
-    "entradas": 2,
-    "entradas_int": 2,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.3,
-    "segundos": 5468,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "MichaelGB1981",
-    "pos": "goalkeeper",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 7,
-    "pases_int": 8,
-    "entradas": 0,
-    "entradas_int": 0,
-    "atajadas": 6,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.4,
-    "segundos": 5468,
-    "atajadas_tipo": {
-     "ubicacion": 3
-    },
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Matiass_2710",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 13,
-    "pases_int": 17,
-    "entradas": 0,
-    "entradas_int": 0,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.2,
-    "segundos": 5468,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Hardkizera",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 20,
-    "pases_int": 24,
-    "entradas": 1,
-    "entradas_int": 4,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.7,
-    "segundos": 5468,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   }
-  ],
-  "equipo": {
-   "nosotros": {
-    "tiros": 2,
-    "pases": 163,
-    "pases_int": 192,
-    "entradas": 8,
-    "entradas_int": 22,
-    "atajadas": 6,
-    "nota": 6.78
-   },
-   "rival": {
-    "tiros": 9,
-    "pases": 120,
-    "pases_int": 145,
-    "entradas": 14,
-    "entradas_int": 42,
-    "atajadas": 0,
-    "nota": 6.97
-   }
-  }
- },
- "245462997290419": {
-  "id": "245462997290419",
-  "fecha_utc": "2026-12-11T02:51:20Z",
-  "gf": 3,
-  "gc": 0,
-  "goles_jugadores": [
-   1,
-   0
-  ],
-  "goles_recibidos": [
-   1,
-   1
-  ],
-  "minutos": 92,
-  "abandono": false,
-  "rival": {
-   "nombre": "Germinal eSp",
-   "ea_id": "51425"
-  },
-  "jugadores": [
-   {
-    "alias": "VSP-Ch4cKaL",
-    "pos": "forward",
-    "goles": 1,
-    "asistencias": 0,
-    "tiros": 4,
-    "pases": 15,
-    "pases_int": 19,
-    "entradas": 1,
-    "entradas_int": 2,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.3,
-    "segundos": 5417,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "MateoAlvarezIACC",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 20,
-    "pases_int": 24,
-    "entradas": 4,
-    "entradas_int": 11,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.5,
-    "segundos": 5417,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Bsperanza93",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 14,
-    "pases_int": 17,
-    "entradas": 3,
-    "entradas_int": 3,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 8.0,
-    "segundos": 5416,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "xRagnar-_zZ",
-    "pos": "forward",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 1,
-    "pases": 20,
-    "pases_int": 25,
-    "entradas": 0,
-    "entradas_int": 5,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.5,
-    "segundos": 5417,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "-D1rty-Arg",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 2,
-    "pases": 20,
-    "pases_int": 25,
-    "entradas": 5,
-    "entradas_int": 12,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": true,
-    "nota": 8.1,
-    "segundos": 5416,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "ByCrisMor09",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 0,
-    "pases_int": 0,
-    "entradas": 0,
-    "entradas_int": 0,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 3.0,
-    "segundos": 0,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Corona_ruso",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 9,
-    "pases_int": 12,
-    "entradas": 1,
-    "entradas_int": 7,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.1,
-    "segundos": 5417,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "tiro_loko12",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 1,
-    "pases": 11,
-    "pases_int": 14,
-    "entradas": 0,
-    "entradas_int": 2,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.4,
-    "segundos": 5417,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "MichaelGB1981",
-    "pos": "goalkeeper",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 6,
-    "pases_int": 6,
-    "entradas": 0,
-    "entradas_int": 0,
-    "atajadas": 3,
-    "rojas": 0,
-    "mom": false,
-    "nota": 6.0,
-    "segundos": 5416,
-    "atajadas_tipo": {
-     "ubicacion": 1
-    },
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Matiass_2710",
-    "pos": "defender",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 6,
-    "pases_int": 7,
-    "entradas": 1,
-    "entradas_int": 2,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.2,
-    "segundos": 5417,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "alias": "Hardkizera",
-    "pos": "midfielder",
-    "goles": 0,
-    "asistencias": 0,
-    "tiros": 0,
-    "pases": 16,
-    "pases_int": 21,
-    "entradas": 1,
-    "entradas_int": 3,
-    "atajadas": 0,
-    "rojas": 0,
-    "mom": false,
-    "nota": 7.1,
-    "segundos": 5417,
-    "atajadas_tipo": {},
-    "eventos": [
-     "",
-     "",
-     "",
-     ""
-    ]
-   }
-  ],
-  "equipo": {
-   "nosotros": {
-    "tiros": 8,
-    "pases": 137,
-    "pases_int": 170,
-    "entradas": 16,
-    "entradas_int": 47,
-    "atajadas": 3,
-    "nota": 6.75
-   },
-   "rival": {
-    "tiros": 1,
-    "pases": 12,
-    "pases_int": 14,
-    "entradas": 2,
-    "entradas_int": 6,
-    "atajadas": 0,
-    "nota": 6.66
-   }
-  }
- },
  "245696410030479": {
   "id": "245696410030479",
   "fecha_utc": "2026-12-11T03:13:01Z",
@@ -10008,6 +9115,601 @@
     "entradas_int": 1,
     "atajadas": 0,
     "nota": 5.22
+   }
+  }
+ },
+ "251986775020299": {
+  "id": "251986775020299",
+  "fecha_utc": "2026-12-14T02:21:50Z",
+  "gf": 1,
+  "gc": 0,
+  "goles_jugadores": [
+   1,
+   0
+  ],
+  "goles_recibidos": [
+   1,
+   0
+  ],
+  "minutos": 92,
+  "abandono": false,
+  "rival": {
+   "nombre": "DIV PALERMO",
+   "ea_id": "624526"
+  },
+  "jugadores": [
+   {
+    "alias": "VSP-Ch4cKaL",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 1,
+    "tiros": 0,
+    "pases": 15,
+    "pases_int": 22,
+    "entradas": 2,
+    "entradas_int": 4,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.7,
+    "segundos": 5531,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "canflecto12",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 18,
+    "pases_int": 19,
+    "entradas": 0,
+    "entradas_int": 0,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.9,
+    "segundos": 5531,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "SoldierJah22",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 1,
+    "pases": 16,
+    "pases_int": 19,
+    "entradas": 1,
+    "entradas_int": 5,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.4,
+    "segundos": 5531,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "joaquinporta",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 16,
+    "pases_int": 25,
+    "entradas": 0,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.7,
+    "segundos": 5531,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Zk__godd",
+    "pos": "forward",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 7,
+    "pases_int": 10,
+    "entradas": 0,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.2,
+    "segundos": 5531,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Bsperanza93",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 16,
+    "pases_int": 19,
+    "entradas": 1,
+    "entradas_int": 3,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.0,
+    "segundos": 5531,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "xRagnar-_zZ",
+    "pos": "forward",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 2,
+    "pases": 12,
+    "pases_int": 15,
+    "entradas": 1,
+    "entradas_int": 4,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.0,
+    "segundos": 5531,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Corona_ruso",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 10,
+    "pases_int": 12,
+    "entradas": 2,
+    "entradas_int": 5,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.5,
+    "segundos": 5531,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "tiro_loko12",
+    "pos": "defender",
+    "goles": 1,
+    "asistencias": 0,
+    "tiros": 1,
+    "pases": 11,
+    "pases_int": 14,
+    "entradas": 0,
+    "entradas_int": 1,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.5,
+    "segundos": 5531,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "MichaelGB1981",
+    "pos": "goalkeeper",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 4,
+    "pases_int": 5,
+    "entradas": 0,
+    "entradas_int": 0,
+    "atajadas": 4,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.8,
+    "segundos": 5531,
+    "atajadas_tipo": {
+     "centros": 1
+    },
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Matiass_2710",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 13,
+    "pases_int": 15,
+    "entradas": 2,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.6,
+    "segundos": 5531,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "equipo": {
+   "nosotros": {
+    "tiros": 4,
+    "pases": 138,
+    "pases_int": 175,
+    "entradas": 9,
+    "entradas_int": 28,
+    "atajadas": 4,
+    "nota": 7.12
+   },
+   "rival": {
+    "tiros": 3,
+    "pases": 154,
+    "pases_int": 190,
+    "entradas": 17,
+    "entradas_int": 47,
+    "atajadas": 1,
+    "nota": 7.3
+   }
+  }
+ },
+ "251954872920400": {
+  "id": "251954872920400",
+  "fecha_utc": "2026-12-14T02:53:02Z",
+  "gf": 0,
+  "gc": 1,
+  "goles_jugadores": [
+   0,
+   0
+  ],
+  "goles_recibidos": [
+   4,
+   5
+  ],
+  "minutos": 120,
+  "abandono": false,
+  "rival": {
+   "nombre": "DIV PALERMO",
+   "ea_id": "624526"
+  },
+  "jugadores": [
+   {
+    "alias": "VSP-Ch4cKaL",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 1,
+    "pases": 20,
+    "pases_int": 32,
+    "entradas": 2,
+    "entradas_int": 3,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.6,
+    "segundos": 7200,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "canflecto12",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 1,
+    "pases": 15,
+    "pases_int": 18,
+    "entradas": 1,
+    "entradas_int": 4,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.9,
+    "segundos": 7200,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "SoldierJah22",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 1,
+    "pases": 27,
+    "pases_int": 29,
+    "entradas": 2,
+    "entradas_int": 6,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.9,
+    "segundos": 7200,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "joaquinporta",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 1,
+    "pases": 13,
+    "pases_int": 22,
+    "entradas": 2,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.2,
+    "segundos": 7200,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Zk__godd",
+    "pos": "forward",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 1,
+    "pases": 13,
+    "pases_int": 15,
+    "entradas": 0,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.6,
+    "segundos": 7200,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Bsperanza93",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 17,
+    "pases_int": 19,
+    "entradas": 2,
+    "entradas_int": 4,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.7,
+    "segundos": 7200,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "xRagnar-_zZ",
+    "pos": "forward",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 2,
+    "pases": 19,
+    "pases_int": 23,
+    "entradas": 1,
+    "entradas_int": 6,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.6,
+    "segundos": 7200,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Corona_ruso",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 15,
+    "pases_int": 19,
+    "entradas": 3,
+    "entradas_int": 9,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.8,
+    "segundos": 7200,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "tiro_loko12",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 14,
+    "pases_int": 18,
+    "entradas": 4,
+    "entradas_int": 5,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.3,
+    "segundos": 7200,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "MichaelGB1981",
+    "pos": "goalkeeper",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 6,
+    "pases_int": 8,
+    "entradas": 0,
+    "entradas_int": 0,
+    "atajadas": 8,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.7,
+    "segundos": 7200,
+    "atajadas_tipo": {
+     "punos": 1,
+     "ubicacion": 1
+    },
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Matiass_2710",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 10,
+    "pases_int": 17,
+    "entradas": 2,
+    "entradas_int": 3,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.8,
+    "segundos": 7200,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "equipo": {
+   "nosotros": {
+    "tiros": 7,
+    "pases": 169,
+    "pases_int": 220,
+    "entradas": 19,
+    "entradas_int": 44,
+    "atajadas": 8,
+    "nota": 7.19
+   },
+   "rival": {
+    "tiros": 14,
+    "pases": 193,
+    "pases_int": 245,
+    "entradas": 19,
+    "entradas_int": 58,
+    "atajadas": 2,
+    "nota": 7.35
    }
   }
  }
