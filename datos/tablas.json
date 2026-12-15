@@ -441,7 +441,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-15T21:05:38+00:00",
+  "actualizado": "2026-12-15T21:09:49+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -1146,7 +1146,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-15T21:06:13+00:00",
+  "actualizado": "2026-12-15T21:10:23+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -1668,87 +1668,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-15T20:36:21+00:00",
+  "actualizado": "2026-12-15T21:11:05+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
- },
- {
-  "id": "lva-a6466ae8",
-  "liga": "lva",
-  "competencia": "Copa Ultimo Tango",
-  "temporada": "",
-  "logo": null,
-  "url_origen": "https://ligavirtualargentina.com/tabla-posiciones",
-  "nombres_zona": {
-   "clasifica": "Clasifican (2)"
-  },
-  "filas": [
-   {
-    "pos": 1,
-    "equipo": "Inter Regional",
-    "escudo": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png",
-    "pj": 0,
-    "g": 0,
-    "e": 0,
-    "p": 0,
-    "gf": 0,
-    "gc": 0,
-    "dg": 0,
-    "pts": 0,
-    "zona": "clasifica",
-    "es_vultur": false,
-    "mov": null
-   },
-   {
-    "pos": 2,
-    "equipo": "Attlas eSports",
-    "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png",
-    "pj": 0,
-    "g": 0,
-    "e": 0,
-    "p": 0,
-    "gf": 0,
-    "gc": 0,
-    "dg": 0,
-    "pts": 0,
-    "zona": "clasifica",
-    "es_vultur": false,
-    "mov": null
-   },
-   {
-    "pos": 3,
-    "equipo": "Vultur Sports",
-    "escudo": "https://i.ibb.co/ymxKzdx2/VULTUR.png",
-    "pj": 0,
-    "g": 0,
-    "e": 0,
-    "p": 0,
-    "gf": 0,
-    "gc": 0,
-    "dg": 0,
-    "pts": 0,
-    "zona": null,
-    "es_vultur": true,
-    "mov": null
-   },
-   {
-    "pos": 4,
-    "equipo": "AFA eSports",
-    "escudo": "https://i.ibb.co/rK804Nsd/d3fcafe7b6abb3c905c9ac622da7f941.jpg",
-    "pj": 0,
-    "g": 0,
-    "e": 0,
-    "p": 0,
-    "gf": 0,
-    "gc": 0,
-    "dg": 0,
-    "pts": 0,
-    "zona": null,
-    "es_vultur": false,
-    "mov": null
-   }
-  ],
-  "eliminatoria": null,
-  "actualizado": "2026-12-14T21:03:27+00:00",
-  "desde": "2026-12-14T05:03:09+00:00"
  }
 ]

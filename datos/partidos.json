@@ -46450,50 +46450,6 @@
   }
  },
  {
-  "id": "lva-b50b8803-ea3a-43b6-8d3d-bf8a29217601",
-  "liga": "lva",
-  "competencia_id": "lva-a6466ae8",
-  "competencia": "Copa Ultimo Tango",
-  "jornada": "Fecha 3 (Gr. D)",
-  "fecha_utc": "2026-12-14T03:00:00Z",
-  "local": true,
-  "rival": {
-   "nombre": "AFA eSports",
-   "escudo": "https://i.ibb.co/rK804Nsd/d3fcafe7b6abb3c905c9ac622da7f941.jpg"
-  },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
-  "url_origen": "https://ligavirtualargentina.com/fixture",
-  "temporada": {
-   "clave": "lva-a6466ae8",
-   "nombre": "Copa Ultimo Tango"
-  },
-  "stats": []
- },
- {
-  "id": "lva-c0ec3a19-a2de-4baf-995e-d607d78283d1",
-  "liga": "lva",
-  "competencia_id": "lva-a6466ae8",
-  "competencia": "Copa Ultimo Tango",
-  "jornada": "Fecha 1 (Gr. D)",
-  "fecha_utc": "2026-12-15T02:00:00Z",
-  "local": false,
-  "rival": {
-   "nombre": "Attlas eSports",
-   "escudo": "https://i.ibb.co/4g2Yqb2C/Whats-App-Image-2026-10-05-at-12-20-08-PM.png"
-  },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
-  "url_origen": "https://ligavirtualargentina.com/fixture",
-  "temporada": {
-   "clave": "lva-a6466ae8",
-   "nombre": "Copa Ultimo Tango"
-  },
-  "stats": []
- },
- {
   "id": "vpn-786394",
   "liga": "vpn",
   "competencia_id": "vpn-6449",
@@ -46668,28 +46624,6 @@
    }
   },
   "formacion": "4-1-2-1-2"
- },
- {
-  "id": "lva-44d9f8d8-f762-4633-b338-3a23c9e2a3a4",
-  "liga": "lva",
-  "competencia_id": "lva-a6466ae8",
-  "competencia": "Copa Ultimo Tango",
-  "jornada": "Fecha 2 (Gr. D)",
-  "fecha_utc": "2026-12-15T02:30:00Z",
-  "local": true,
-  "rival": {
-   "nombre": "Inter Regional",
-   "escudo": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
-  },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
-  "url_origen": "https://ligavirtualargentina.com/fixture",
-  "temporada": {
-   "clave": "lva-a6466ae8",
-   "nombre": "Copa Ultimo Tango"
-  },
-  "stats": []
  },
  {
   "id": "vpn-786395",
