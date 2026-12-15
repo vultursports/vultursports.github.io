@@ -30,6 +30,20 @@ def _data(c, bid: str, ruta: str, params: str):
     return pedir(c, f"{BASE}/_next/data/{bid}/{ruta}.json?{params}")["pageProps"]
 
 
+def fecha_de_ficha(c, bid: str, com: str, mid, fecha_lista: str) -> str:
+    """Fecha (UTC) que publica la ficha del partido; si no se puede leer, la de la lista."""
+    try:
+        f = (_data(c, bid, f"{com}/matches/{mid}", f"communitySlug={com}&id={mid}")["report"]["match"] or {}).get("date")
+    except (ErrorConector, KeyError, TypeError) as e:
+        print(f"  aviso VPN fecha del partido {mid}:", e)
+        return fecha_lista
+    if not f:
+        return fecha_lista
+    if f.replace(".000Z", "Z") != fecha_lista.replace(".000Z", "Z"):
+        print(f"  VPN partido {mid}: la lista dice {fecha_lista} y la ficha {f}; se usa la ficha")
+    return f
+
+
 def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
     """Devuelve {"partidos": [...], "tablas": [...]} normalizados."""
     com = cfg["comunidad"]
@@ -117,6 +131,14 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
                     guardar_raw("vpn", f"playoffs_{comp['season_id']}", llaves)
             except (ErrorConector, KeyError) as e:
                 print("  aviso VPN playoffs:", e)
+            # La fecha de nuestros partidos sin jugar sale de la ficha de cada partido: la lista de
+            # playoffs (y la tabla) de VPN puede quedar con la fecha vieja cuando la liga reprograma.
+            # Pasó el 14/12/2026 con los cuartos contra Ricura (lista: 16/12, ficha: 15/12 a las 23:00)
+            # y el sitio mostró el partido un día tarde. Se corrige antes de armar la llave y los partidos.
+            mia_previa = next((r for r in st["table"] if r["tid"] == tid), None)
+            for m in [x for x in llaves if tid in (x["team1"], x["team2"])] + (mia_previa["matches"] if mia_previa else []):
+                if not m["published"] and m.get("date"):
+                    m["date"] = fecha_de_ficha(c, bid, com, m["id"], m["date"])
             nombres_ronda = nombres_rondas(llaves)
             elim = eliminatoria(llaves, tid, nombres_ronda)
             if elim:

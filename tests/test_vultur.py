@@ -376,6 +376,22 @@ class PlayoffsVpn(unittest.TestCase):
         self.assertIsNone(r[1]["cruces"][0]["partidos"][0]["ga"])
         self.assertIsNone(vpn.eliminatoria([], 1, {}))
 
+    def test_fecha_sale_de_la_ficha(self):
+        """14/12/2026: la lista de playoffs decía 16/12 y la ficha del partido 15/12 (la real). Manda
+        la ficha; si la ficha no se puede leer, queda la de la lista."""
+        original = vpn._data
+        try:
+            vpn._data = lambda c, bid, ruta, params: {"report": {"match": {"date": "2026-12-15T02:00:00.000Z"}}}
+            self.assertEqual(vpn.fecha_de_ficha(None, "b", "uy", 786394, "2026-12-16T02:00:00.000Z"),
+                             "2026-12-15T02:00:00.000Z")
+            def falla(*a):
+                raise vpn.ErrorConector("caída")
+            vpn._data = falla
+            self.assertEqual(vpn.fecha_de_ficha(None, "b", "uy", 786394, "2026-12-16T02:00:00.000Z"),
+                             "2026-12-16T02:00:00.000Z")
+        finally:
+            vpn._data = original
+
     def test_ronda_siguiente_sin_publicar(self):
         """Octavos jugados y VPN sin publicar los cuartos (10/12/2026): avanzamos por el global y la
         ronda siguiente se arma con los ganadores, de a dos llaves seguidas."""
