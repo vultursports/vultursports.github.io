@@ -1,0 +1,330 @@
+{
+ "temporada": {
+  "id": 7,
+  "anio": 2026,
+  "numero": 1,
+  "nombre": "2026 · Temporada 1",
+  "estado": "EN_CURSO",
+  "mercadoAbierto": false
+ },
+ "division": {
+  "id": 3,
+  "nombre": "Tercera",
+  "nivel": 3,
+  "compite": true
+ },
+ "eliminatoria": {
+  "fase": "REDUCIDO",
+  "desde": 3,
+  "hasta": 10
+ },
+ "ligaTerminada": true,
+ "armada": true,
+ "rondas": [
+  {
+   "ronda": 1,
+   "nombre": "Cuartos de final",
+   "llaves": [
+    {
+     "id": 13,
+     "orden": 1,
+     "clubA": {
+      "id": 116,
+      "nombre": "Attlas eSports",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
+     },
+     "sembradoA": 3,
+     "clubB": {
+      "id": 162,
+      "nombre": "Interior SAD",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp"
+     },
+     "sembradoB": 10,
+     "ganador": null,
+     "estado": "PENDIENTE",
+     "globalA": null,
+     "globalB": null,
+     "partidos": [
+      {
+       "id": 990,
+       "jornada": 20,
+       "fase": "REDUCIDO",
+       "fechaHora": "2026-12-16T02:00:00.000Z",
+       "local": {
+        "id": 162,
+        "nombre": "Interior SAD",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp"
+       },
+       "visitante": {
+        "id": 116,
+        "nombre": "Attlas eSports",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
+       },
+       "golesLocal": null,
+       "golesVisitante": null,
+       "jugado": false,
+       "aplazado": false,
+       "llaveId": 13,
+       "torneoId": null,
+       "numeroEnLlave": 1,
+       "penalesLocal": null,
+       "penalesVisitante": null
+      },
+      {
+       "id": 991,
+       "jornada": 21,
+       "fase": "REDUCIDO",
+       "fechaHora": "2026-12-16T02:30:00.000Z",
+       "local": {
+        "id": 116,
+        "nombre": "Attlas eSports",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
+       },
+       "visitante": {
+        "id": 162,
+        "nombre": "Interior SAD",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp"
+       },
+       "golesLocal": null,
+       "golesVisitante": null,
+       "jugado": false,
+       "aplazado": false,
+       "llaveId": 13,
+       "torneoId": null,
+       "numeroEnLlave": 2,
+       "penalesLocal": null,
+       "penalesVisitante": null
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "orden": 2,
+     "clubA": {
+      "id": 124,
+      "nombre": "ALMA CRIOLLA",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
+     },
+     "sembradoA": 4,
+     "clubB": {
+      "id": 153,
+      "nombre": "NHP 20",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
+     },
+     "sembradoB": 9,
+     "ganador": null,
+     "estado": "PENDIENTE",
+     "globalA": null,
+     "globalB": null,
+     "partidos": [
+      {
+       "id": 992,
+       "jornada": 20,
+       "fase": "REDUCIDO",
+       "fechaHora": "2026-12-16T02:00:00.000Z",
+       "local": {
+        "id": 153,
+        "nombre": "NHP 20",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
+       },
+       "visitante": {
+        "id": 124,
+        "nombre": "ALMA CRIOLLA",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
+       },
+       "golesLocal": null,
+       "golesVisitante": null,
+       "jugado": false,
+       "aplazado": false,
+       "llaveId": 14,
+       "torneoId": null,
+       "numeroEnLlave": 1,
+       "penalesLocal": null,
+       "penalesVisitante": null
+      },
+      {
+       "id": 993,
+       "jornada": 21,
+       "fase": "REDUCIDO",
+       "fechaHora": "2026-12-16T02:30:00.000Z",
+       "local": {
+        "id": 124,
+        "nombre": "ALMA CRIOLLA",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
+       },
+       "visitante": {
+        "id": 153,
+        "nombre": "NHP 20",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
+       },
+       "golesLocal": null,
+       "golesVisitante": null,
+       "jugado": false,
+       "aplazado": false,
+       "llaveId": 14,
+       "torneoId": null,
+       "numeroEnLlave": 2,
+       "penalesLocal": null,
+       "penalesVisitante": null
+      }
+     ]
+    },
+    {
+     "id": 15,
+     "orden": 3,
+     "clubA": {
+      "id": 115,
+      "nombre": "AtorrantesFC",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-660-1793146525424.webp"
+     },
+     "sembradoA": 5,
+     "clubB": {
+      "id": 141,
+      "nombre": "Vultur Sports",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp"
+     },
+     "sembradoB": 8,
+     "ganador": null,
+     "estado": "PENDIENTE",
+     "globalA": null,
+     "globalB": null,
+     "partidos": [
+      {
+       "id": 994,
+       "jornada": 20,
+       "fase": "REDUCIDO",
+       "fechaHora": "2026-12-16T02:00:00.000Z",
+       "local": {
+        "id": 141,
+        "nombre": "Vultur Sports",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp"
+       },
+       "visitante": {
+        "id": 115,
+        "nombre": "AtorrantesFC",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-660-1793146525424.webp"
+       },
+       "golesLocal": null,
+       "golesVisitante": null,
+       "jugado": false,
+       "aplazado": false,
+       "llaveId": 15,
+       "torneoId": null,
+       "numeroEnLlave": 1,
+       "penalesLocal": null,
+       "penalesVisitante": null
+      },
+      {
+       "id": 995,
+       "jornada": 21,
+       "fase": "REDUCIDO",
+       "fechaHora": "2026-12-16T02:30:00.000Z",
+       "local": {
+        "id": 115,
+        "nombre": "AtorrantesFC",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-660-1793146525424.webp"
+       },
+       "visitante": {
+        "id": 141,
+        "nombre": "Vultur Sports",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp"
+       },
+       "golesLocal": null,
+       "golesVisitante": null,
+       "jugado": false,
+       "aplazado": false,
+       "llaveId": 15,
+       "torneoId": null,
+       "numeroEnLlave": 2,
+       "penalesLocal": null,
+       "penalesVisitante": null
+      }
+     ]
+    },
+    {
+     "id": 16,
+     "orden": 4,
+     "clubA": {
+      "id": 129,
+      "nombre": "AllBoysCantera",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+     },
+     "sembradoA": 6,
+     "clubB": {
+      "id": 126,
+      "nombre": "Vidon Bar CBA",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
+     },
+     "sembradoB": 7,
+     "ganador": null,
+     "estado": "PENDIENTE",
+     "globalA": null,
+     "globalB": null,
+     "partidos": [
+      {
+       "id": 996,
+       "jornada": 20,
+       "fase": "REDUCIDO",
+       "fechaHora": "2026-12-16T02:00:00.000Z",
+       "local": {
+        "id": 126,
+        "nombre": "Vidon Bar CBA",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
+       },
+       "visitante": {
+        "id": 129,
+        "nombre": "AllBoysCantera",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+       },
+       "golesLocal": null,
+       "golesVisitante": null,
+       "jugado": false,
+       "aplazado": false,
+       "llaveId": 16,
+       "torneoId": null,
+       "numeroEnLlave": 1,
+       "penalesLocal": null,
+       "penalesVisitante": null
+      },
+      {
+       "id": 997,
+       "jornada": 21,
+       "fase": "REDUCIDO",
+       "fechaHora": "2026-12-16T02:30:00.000Z",
+       "local": {
+        "id": 129,
+        "nombre": "AllBoysCantera",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+       },
+       "visitante": {
+        "id": 126,
+        "nombre": "Vidon Bar CBA",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
+       },
+       "golesLocal": null,
+       "golesVisitante": null,
+       "jugado": false,
+       "aplazado": false,
+       "llaveId": 16,
+       "torneoId": null,
+       "numeroEnLlave": 2,
+       "penalesLocal": null,
+       "penalesVisitante": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ronda": 2,
+   "nombre": "Semifinal",
+   "llaves": []
+  },
+  {
+   "ronda": 3,
+   "nombre": "Final",
+   "llaves": []
+  }
+ ],
+ "ganador": null
+}
