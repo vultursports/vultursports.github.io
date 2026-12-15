@@ -1,5 +1,37 @@
 [
  {
+  "id": "23a5b742-723a-4ec0-9cba-fba3578c231a",
+  "tournament_id": "a6466ae8-6bae-4810-a0d5-997e58ba1621",
+  "team_id": "7c547535-04ac-45a6-9713-5077073d1d54",
+  "player_id": "03198b83-07ce-46f7-9b51-3a8577566bf9",
+  "match_id": "1f8d7ffa-c1cc-4fef-bee4-473039af5903",
+  "sanction_type": "tarjeta_roja",
+  "reason": "Expulsión directa (Tarjeta Roja) reportada en acta oficial",
+  "matches_count": 1,
+  "match_applied_stage": "Fecha 1 (Gr. A)",
+  "match_to_serve_stage": "Fecha 2",
+  "status": "pending",
+  "is_locked": true,
+  "notes": "Asentada automáticamente desde el reporte del partido",
+  "created_at": "2026-12-15T04:24:03.492267+00:00",
+  "updated_at": "2026-12-15T04:24:03.492267+00:00",
+  "player": {
+   "id": "03198b83-07ce-46f7-9b51-3a8577566bf9",
+   "name": "Rey",
+   "teams": {
+    "name": "Zenthor FC",
+    "logo_url": "https://i.ibb.co/XGsFB41/391414.png"
+   },
+   "game_user": "Ezeee_bj28",
+   "photo_url": null,
+   "nationality": "AR"
+  },
+  "team": {
+   "name": "Zenthor FC",
+   "logo_url": "https://i.ibb.co/XGsFB41/391414.png"
+  }
+ },
+ {
   "id": "d52787a6-72a3-4eb9-bab6-2a882ef30cf7",
   "tournament_id": "a6466ae8-6bae-4810-a0d5-997e58ba1621",
   "team_id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
