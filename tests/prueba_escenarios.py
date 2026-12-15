@@ -603,6 +603,23 @@ class EscenariosRobot(unittest.TestCase):
             self.assertIn("lva-test0002", quedan)
             self.assertIn(base["id"], quedan)
 
+    def test_vpn_y_vpug_nos_sacan(self):
+        # Lo mismo en VPN y VPUG: el conector avisa la competencia y se quitan sus partidos sin jugar
+        with Escenario() as e:
+            ps = e.leer("partidos.json")
+            ps += [partido("vpn-test-x", datetime.now(AR) + timedelta(days=2), comp="vpn-test-copa"),
+                   partido("vpug-test-x", datetime.now(AR) + timedelta(days=2), liga="vpug", comp="vpug-test-copa")]
+            e.guardar("partidos.json", ps)
+            antes = len(ps)
+
+            def salida(clave):
+                return lambda previos: {"partidos": list(previos.values()), "tablas": [],
+                                        "sin_nosotros": [f"{clave}-test-copa"]}
+            self.correr(e, {"vpn": FalsoConector(salida("vpn")), "vpug": FalsoConector(salida("vpug"))})
+            ids = {p["id"] for p in e.leer("partidos.json")}
+            self.assertFalse(ids & {"vpn-test-x", "vpug-test-x"})
+            self.assertEqual(len(ids), antes - 2)
+
     def test_vpug_temporada_nueva_no_cuenta_como_falla(self):
         # Empieza una temporada nueva de VPUG con pocos partidos: los de la anterior se conservan
         with Escenario() as e:

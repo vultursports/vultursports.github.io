@@ -49,6 +49,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
     api = cfg["api_base"].rstrip("/")
     club = cfg["club_id"]
     partidos, plantel = [], []
+    sin_nosotros = []   # competencias de las que VPUG nos sacó (sync quita nuestros partidos sin jugar)
     with cliente() as c:
         t, d, tabla = temporada_y_division(c, api, club, cfg["temporada_id"], cfg["division_id"])
         comp_id = f"vpug-{t}-{d}"
@@ -75,6 +76,9 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
             fixture = pedir(c, f"{api}/partidos?temporadaId={t}&divisionId={d}")
             mios = [p for j in fixture["jornadas"] for p in j["partidos"]
                     if club in (p["local"]["id"], p["visitante"]["id"])]
+            # Fixture leído bien y sin ningún partido nuestro: VPUG nos sacó de la división
+            if not mios and sum(len(j["partidos"]) for j in fixture["jornadas"]) >= 6:
+                sin_nosotros.append(comp_id)
             # Partidos sin resultado de cada equipo. Un equipo dado de baja ya no tiene ninguno (VPUG le
             # carga todos los que faltan 1-0 para el rival) mientras nosotros todavía tenemos.
             pendientes: dict = {}
@@ -172,9 +176,11 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
         for n, x in enumerate(lista[:5]) if x["club"]["id"] == club
     ]
     # Partidos de temporadas anteriores: la API solo devuelve los de la temporada actual; se conservan
-    if partidos:
-        partidos += [p for p in partidos_previos.values() if p.get("competencia_id") != comp_id]
+    if partidos or sin_nosotros:
+        # Si nos sacaron también se devuelven los de esta competencia: sync quita solo los sin jugar
+        partidos += [p for p in partidos_previos.values() if p.get("competencia_id") != comp_id or sin_nosotros]
     return {
+        "sin_nosotros": sin_nosotros,
         "destacados": destacados,
         "partidos": partidos,
         "plantel": plantel,
@@ -190,7 +196,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
             "formato": {k: fmt.get(k) for k in ("ascensosDirectos", "ascensos", "descensos")},
             "filas": filas,
             **({"eliminatoria": elim} if elim else {}),
-        }],
+        }] if not sin_nosotros else [],
         "rankings": {
             "id": comp_id,
             "liga": "vpug",

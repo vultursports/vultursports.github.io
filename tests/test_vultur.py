@@ -77,7 +77,7 @@ class WOdeVPUG(unittest.TestCase):
     """VPUG no marca los W.O.: los carga como partidos jugados 1-0 (casos reales de nov. 2026:
     Claypole eSp, CA Colegiales y Familia Torque, dados de baja)."""
 
-    def sincronizar(self, previos=None):
+    def sincronizar(self, previos=None, club=141, todo=False):
         from contextlib import contextmanager
         from datetime import datetime, timedelta, timezone
         from unittest import mock
@@ -116,8 +116,8 @@ class WOdeVPUG(unittest.TestCase):
         with mock.patch.object(vpug, "cliente", cliente), mock.patch.object(vpug, "pedir", pedir), \
                 mock.patch.object(vpug, "_login", lambda c, api: "tok"), mock.patch.object(vpug, "guardar_raw"), \
                 mock.patch.object(vpug, "temporada_y_division", lambda *a: (7, 3, tabla)):
-            res = vpug.sincronizar({"api_base": "x", "club_id": 141, "temporada_id": 7, "division_id": 3}, {}, previos or {})
-        return {p["id"]: p for p in res["partidos"]}
+            res = vpug.sincronizar({"api_base": "x", "club_id": club, "temporada_id": 7, "division_id": 3}, {}, previos or {})
+        return res if todo else {p["id"]: p for p in res["partidos"]}
 
     def test_reconoce_los_wo(self):
         ps = self.sincronizar()
@@ -133,6 +133,16 @@ class WOdeVPUG(unittest.TestCase):
         # Un partido que ya quedó como W.O. se conserva aunque el fixture ya no muestre al rival de baja
         ps2 = self.sincronizar(previos={**ps, "vpug-4": {**ps["vpug-4"], "estado": "wo"}})
         self.assertEqual(ps2["vpug-4"]["estado"], "wo")
+
+    def test_nos_sacan_de_la_division(self):
+        # El fixture se lee bien pero ya no tiene partidos nuestros: se avisa, sin tabla, y se devuelven
+        # los partidos guardados (sync quita los sin jugar)
+        previos = self.sincronizar()
+        res = self.sincronizar(previos=previos, club=999, todo=True)
+        self.assertEqual(res["sin_nosotros"], ["vpug-7-3"])
+        self.assertEqual(res["tablas"], [])
+        self.assertEqual({p["id"] for p in res["partidos"]}, set(previos))
+        self.assertEqual(self.sincronizar(todo=True)["sin_nosotros"], [])
 
 
 class UnionDeNombres(unittest.TestCase):
@@ -408,6 +418,20 @@ class PlayoffsVpn(unittest.TestCase):
         self.assertEqual(t["elim"]["titulo"], "En semifinal")
         self.assertEqual(t["elim"]["rival"]["nombre"], "Equipo 2")
         self.assertFalse(t["arbol"][1]["publicada"])
+
+
+class FixtureLva(unittest.TestCase):
+    def test_orden_de_las_paginas(self):
+        """La página del fixture junta los grupos en una fecha y las llaves van con su nombre (así
+        lo muestra la LVA en Gloria Eterna, 15/12/2026)."""
+        from conectores.lva import orden_fixture, ronda_fixture
+        ms = [{"stage": s, "match_date": f"2026-12-{d:02d}T02:00:00+00:00"} for s, d in
+              [("Fecha 1 (Gr. B)", 1), ("Fecha 1 (Gr. D)", 1), ("Fecha 2 (Gr. A)", 2), ("Octavos de Final", 9),
+               ("Cuartos de Final (Ida)", 10), ("Cuartos de Final (Vuelta)", 10), ("Semifinal (Ida)", 16)]]
+        ms[5]["match_date"] = "2026-12-10T02:30:00+00:00"
+        self.assertEqual(orden_fixture(ms), ["FECHA 1", "FECHA 2", "OCTAVOS DE FINAL", "CUARTOS DE FINAL (IDA)",
+                                             "CUARTOS DE FINAL (VUELTA)", "SEMIFINAL (IDA)"])
+        self.assertEqual(ronda_fixture("Fecha 4 (Gr. D)"), "FECHA 4")
 
 
 class ReducidoVpug(unittest.TestCase):

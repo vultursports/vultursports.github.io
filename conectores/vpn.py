@@ -50,6 +50,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
     tid = cfg["team_id"]
     slug = cfg["team_slug"]
     partidos, tablas, sanciones, destacados = [], [], [], []
+    sin_nosotros = []   # competencias de las que VPN nos sacó (sync quita nuestros partidos sin jugar)
 
     with cliente() as c:
         bid = _build_id(c, com, slug)
@@ -146,6 +147,9 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
 
             mia = next((r for r in st["table"] if r["tid"] == tid), None)
             if not mia:
+                if len(st["table"]) >= 4:   # tabla leída bien y no figuramos: la liga nos sacó
+                    sin_nosotros.append(comp_id)
+                    tablas.pop()            # una tabla sin nosotros no se muestra
                 continue
             nuestros_po = [m for m in llaves if tid in (m["team1"], m["team2"])]
             for m in mia["matches"] + nuestros_po:
@@ -188,6 +192,12 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
         # Temporadas anteriores (todo el historial disponible en VPN). Las cerradas se bajan una
         # sola vez: si ya tenemos partidos guardados de esa temporada, no se vuelven a pedir.
         actuales = {f"vpn-{x['season_id']}" for x in competencias}
+        # El historial del equipo lista todas las temporadas en las que estuvimos: un torneo guardado
+        # con partidos por jugar que ya no figura ahí es uno del que VPN nos sacó.
+        if hist and hist.get("seasons"):
+            en_historial = {f"vpn-{s.get('key')}" for s in hist["seasons"]}
+            sin_nosotros += sorted({p.get("competencia_id") for p in partidos_previos.values()
+                                    if p.get("gf") is None and p.get("competencia_id") not in en_historial} - {None})
         if hist:
             partidos += _historial(c, bid, com, slug, tid, partidos_previos, actuales, hist)
         else:  # sin historial: se conservan los partidos guardados de otras temporadas
@@ -210,7 +220,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
                 print("  aviso VPN habilitados:", e)
         alineacion = _alineacion_oficial(c, bid, com, slug)
     return {"partidos": partidos, "tablas": tablas, "sanciones": sanciones, "titulos": _titulos_vpn(),
-            "destacados": destacados, "alineacion": alineacion}
+            "destacados": destacados, "alineacion": alineacion, "sin_nosotros": sin_nosotros}
 
 
 RONDA_POR_CRUCES = {1: "Final", 2: "Semifinal", 4: "Cuartos de Final", 8: "Octavos de Final",

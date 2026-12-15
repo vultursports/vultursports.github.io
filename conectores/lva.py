@@ -196,7 +196,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
                   and hace_2_semanas < datetime.fromisoformat(m["match_date"]) < datetime.now(timezone.utc)]
         for tid, m in faltan:
             try:
-                _abrir_detalle(pg, tid, m)
+                _abrir_detalle(pg, tid, m, fixture.get(tid) or [])
                 _esperar_estable(pg, respuestas, maximo=15)
             except Exception as e:
                 print("  aviso LVA detalle:", m["home_team"]["name"], "-", m["away_team"]["name"], e)
@@ -294,19 +294,37 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
             "sin_nosotros": sin_nosotros}
 
 
-def _abrir_detalle(pg, tid: str, m: dict) -> None:
-    """Abre en el fixture el "Ver detalles" de un partido: va a su fecha con las flechas y toca el botón
-    de la tarjeta que tiene a los dos equipos."""
-    import re
+def ronda_fixture(stage: str) -> str:
+    """Título de la página del fixture donde está un partido: la LVA junta los grupos en una sola
+    fecha ("Fecha 4 (Gr. D)" está en "FECHA 4") y las llaves van con su nombre ("OCTAVOS DE FINAL")."""
+    return re.sub(r"\s*\(Gr\.?[^)]*\)", "", stage or "").strip().upper()
+
+
+def orden_fixture(matches: list) -> list:
+    """Títulos de las páginas del fixture en el orden en que se recorren con las flechas (por fecha)."""
+    orden = []
+    for x in sorted(matches, key=lambda x: x["match_date"]):
+        r = ronda_fixture(x.get("stage"))
+        if r not in orden:
+            orden.append(r)
+    return orden
+
+
+def _abrir_detalle(pg, tid: str, m: dict, matches: list) -> None:
+    """Abre en el fixture el "Ver detalles" de un partido: va a su fecha (o ronda de la fase
+    eliminatoria) con las flechas y toca el botón de la tarjeta que tiene a los dos equipos."""
     ir(pg, f"{SITIO}/fixture")
     pg.select_option("select", tid)
     pg.wait_for_timeout(2500)
-    meta = int(re.search(r"\d+", m.get("stage") or "").group())
+    orden = orden_fixture(matches)
+    meta = ronda_fixture(m.get("stage"))
     for _ in range(40):
-        actual = int(re.search(r"\d+", pg.locator("main h2").first.inner_text()).group())
+        actual = pg.locator("main h2").first.inner_text().strip().upper()
         if actual == meta:
             break
-        flecha = "chevron-right" if actual < meta else "chevron-left"
+        if actual not in orden or meta not in orden:
+            raise RuntimeError(f"no se encontró la fecha {meta!r} en el fixture (la página muestra {actual!r})")
+        flecha = "chevron-right" if orden.index(actual) < orden.index(meta) else "chevron-left"
         pg.locator(f"main button:has(svg.lucide-{flecha})").first.click()
         pg.wait_for_timeout(1200)
     local, visita = m["home_team"]["name"].strip(), m["away_team"]["name"].strip()
