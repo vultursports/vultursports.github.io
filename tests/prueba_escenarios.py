@@ -547,6 +547,8 @@ class EscenariosRobot(unittest.TestCase):
             # Empieza el torneo siguiente: la tabla final se quita y queda la nueva
             nueva = json.loads(json.dumps(tablas_vpn[0]))
             nueva["id"] = "vpn-test-nuevo"
+            nueva.pop("eliminatoria", None)   # un torneo que recién empieza no tiene playoffs (y si en los datos
+                                              # reales quedamos eliminados, la tarjeta saldría como final)
             self.correr(e, {"vpn": FalsoConector(lambda previos: {"partidos": list(previos.values()), "tablas": [nueva]})})
             self.assertEqual([t["id"] for t in e.leer("tablas.json") if t["liga"] == "vpn"], ["vpn-test-nuevo"])
             e.generar()
