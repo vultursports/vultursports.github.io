@@ -1,6 +1,78 @@
 {
  "a6466ae8-6bae-4810-a0d5-997e58ba1621": [
   {
+   "id": "1f8d7ffa-c1cc-4fef-bee4-473039af5903",
+   "stage": "Fecha 1 (Gr. A)",
+   "match_date": "2026-12-15T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 0,
+   "away_goals": 1,
+   "home_team": {
+    "id": "7c547535-04ac-45a6-9713-5077073d1d54",
+    "name": "Zenthor FC",
+    "logo_url": "https://i.ibb.co/XGsFB41/391414.png"
+   },
+   "away_team": {
+    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
+    "name": "Villa San Carlos",
+    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
+   }
+  },
+  {
+   "id": "48adc7d9-c6a3-434c-b245-0957c9d30ec8",
+   "stage": "Fecha 1 (Gr. C)",
+   "match_date": "2026-12-15T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 3,
+   "away_goals": 0,
+   "home_team": {
+    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
+    "name": "Virge Nes",
+    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
+   },
+   "away_team": {
+    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
+    "name": "Real Pipinho FC",
+    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
+   }
+  },
+  {
+   "id": "0a442a4b-c27f-4028-a98a-d7d8f319d5fb",
+   "stage": "Fecha 1 (Gr. B)",
+   "match_date": "2026-12-15T02:00:00+00:00",
+   "status": "pending_approval",
+   "home_goals": 2,
+   "away_goals": 1,
+   "home_team": {
+    "id": "bbc99d01-38c6-4f53-b3ea-baff9fea9828",
+    "name": "Suda eSports ",
+    "logo_url": "https://i.ibb.co/spKK3VHH/LOGO-SUDA-ESPORTS.png"
+   },
+   "away_team": {
+    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
+    "name": "Club Atlético Libertad eSports",
+    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+   }
+  },
+  {
+   "id": "4b00d0d5-f37e-40dd-b050-d05c6b4c1bb3",
+   "stage": "Fecha 1 (Gr. B)",
+   "match_date": "2026-12-15T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 0,
+   "away_goals": 5,
+   "home_team": {
+    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
+    "name": "Sportivo Oeste",
+    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
+   },
+   "away_team": {
+    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
+    "name": "Deportivo Centro",
+    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
+   }
+  },
+  {
    "id": "19c2d8fe-ef05-41f3-8b8c-3f667b747825",
    "stage": "Fecha 1 (Gr. A)",
    "match_date": "2026-12-15T02:00:00+00:00",
@@ -37,96 +109,6 @@
    }
   },
   {
-   "id": "1f9e0ef8-05e9-4199-a88b-62af835f2dfd",
-   "stage": "Fecha 1 (Gr. D)",
-   "match_date": "2026-12-15T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 4,
-   "away_goals": 1,
-   "home_team": {
-    "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
-    "name": "Inter Regional",
-    "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
-   },
-   "away_team": {
-    "id": "fb3da56f-4504-4f21-b329-78a05f5d1068",
-    "name": "AFA eSports",
-    "logo_url": "https://i.ibb.co/rK804Nsd/d3fcafe7b6abb3c905c9ac622da7f941.jpg"
-   }
-  },
-  {
-   "id": "48adc7d9-c6a3-434c-b245-0957c9d30ec8",
-   "stage": "Fecha 1 (Gr. C)",
-   "match_date": "2026-12-15T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 3,
-   "away_goals": 0,
-   "home_team": {
-    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
-    "name": "Virge Nes",
-    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
-   },
-   "away_team": {
-    "id": "5f5c1c8b-71f9-4b56-9da0-1b4b264908c2",
-    "name": "Real Pipinho FC",
-    "logo_url": "https://i.ibb.co/HLVMSBWw/logos-1795631083941.png"
-   }
-  },
-  {
-   "id": "4b00d0d5-f37e-40dd-b050-d05c6b4c1bb3",
-   "stage": "Fecha 1 (Gr. B)",
-   "match_date": "2026-12-15T02:00:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
-    "name": "Sportivo Oeste",
-    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
-   },
-   "away_team": {
-    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
-    "name": "Deportivo Centro",
-    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
-   }
-  },
-  {
-   "id": "0a442a4b-c27f-4028-a98a-d7d8f319d5fb",
-   "stage": "Fecha 1 (Gr. B)",
-   "match_date": "2026-12-15T02:00:00+00:00",
-   "status": "pending_approval",
-   "home_goals": 2,
-   "away_goals": 1,
-   "home_team": {
-    "id": "bbc99d01-38c6-4f53-b3ea-baff9fea9828",
-    "name": "Suda eSports ",
-    "logo_url": "https://i.ibb.co/spKK3VHH/LOGO-SUDA-ESPORTS.png"
-   },
-   "away_team": {
-    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
-    "name": "Club Atlético Libertad eSports",
-    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
-   }
-  },
-  {
-   "id": "1f8d7ffa-c1cc-4fef-bee4-473039af5903",
-   "stage": "Fecha 1 (Gr. A)",
-   "match_date": "2026-12-15T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 0,
-   "away_goals": 1,
-   "home_team": {
-    "id": "7c547535-04ac-45a6-9713-5077073d1d54",
-    "name": "Zenthor FC",
-    "logo_url": "https://i.ibb.co/XGsFB41/391414.png"
-   },
-   "away_team": {
-    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
-    "name": "Villa San Carlos",
-    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
-   }
-  },
-  {
    "id": "c0ec3a19-a2de-4baf-995e-d607d78283d1",
    "stage": "Fecha 1 (Gr. D)",
    "match_date": "2026-12-15T02:00:00+00:00",
@@ -145,75 +127,21 @@
    }
   },
   {
-   "id": "44d9f8d8-f762-4633-b338-3a23c9e2a3a4",
-   "stage": "Fecha 2 (Gr. D)",
-   "match_date": "2026-12-15T02:30:00+00:00",
-   "status": "pending_approval",
-   "home_goals": 1,
+   "id": "1f9e0ef8-05e9-4199-a88b-62af835f2dfd",
+   "stage": "Fecha 1 (Gr. D)",
+   "match_date": "2026-12-15T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 4,
    "away_goals": 1,
    "home_team": {
-    "id": "40f3981c-4f9e-455d-8ee5-c4db6e34fdb6",
-    "name": "Kiricocho CF",
-    "logo_url": "https://i.ibb.co/DDb3BDtv/logos-1797287814054.png"
-   },
-   "away_team": {
     "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
     "name": "Inter Regional",
     "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
-   }
-  },
-  {
-   "id": "4e599ef4-a185-43c8-aee3-559329de9b11",
-   "stage": "Fecha 2 (Gr. B)",
-   "match_date": "2026-12-15T02:30:00+00:00",
-   "status": "pending_approval",
-   "home_goals": 6,
-   "away_goals": 1,
-   "home_team": {
-    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
-    "name": "Club Atlético Libertad eSports",
-    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
    },
    "away_team": {
-    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
-    "name": "Sportivo Oeste",
-    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
-   }
-  },
-  {
-   "id": "20dd9c87-7282-4433-8552-9f25c22afd3b",
-   "stage": "Fecha 2 (Gr. A)",
-   "match_date": "2026-12-15T02:30:00+00:00",
-   "status": "approved",
-   "home_goals": 1,
-   "away_goals": 0,
-   "home_team": {
-    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
-    "name": "Platinum CA",
-    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
-   },
-   "away_team": {
-    "id": "7c547535-04ac-45a6-9713-5077073d1d54",
-    "name": "Zenthor FC",
-    "logo_url": "https://i.ibb.co/XGsFB41/391414.png"
-   }
-  },
-  {
-   "id": "4cbbd8c9-7246-4e09-9935-b9c9ff6fcdb9",
-   "stage": "Fecha 2 (Gr. B)",
-   "match_date": "2026-12-15T02:30:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
-    "name": "Deportivo Centro",
-    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
-   },
-   "away_team": {
-    "id": "bbc99d01-38c6-4f53-b3ea-baff9fea9828",
-    "name": "Suda eSports ",
-    "logo_url": "https://i.ibb.co/spKK3VHH/LOGO-SUDA-ESPORTS.png"
+    "id": "fb3da56f-4504-4f21-b329-78a05f5d1068",
+    "name": "AFA eSports",
+    "logo_url": "https://i.ibb.co/rK804Nsd/d3fcafe7b6abb3c905c9ac622da7f941.jpg"
    }
   },
   {
@@ -232,6 +160,24 @@
     "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
     "name": "El Salchicha FC",
     "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+   }
+  },
+  {
+   "id": "20dd9c87-7282-4433-8552-9f25c22afd3b",
+   "stage": "Fecha 2 (Gr. A)",
+   "match_date": "2026-12-15T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 0,
+   "home_team": {
+    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
+    "name": "Platinum CA",
+    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
+   },
+   "away_team": {
+    "id": "7c547535-04ac-45a6-9713-5077073d1d54",
+    "name": "Zenthor FC",
+    "logo_url": "https://i.ibb.co/XGsFB41/391414.png"
    }
   },
   {
@@ -289,11 +235,47 @@
    }
   },
   {
-   "id": "40b3a98a-9592-4f20-b42f-da42fbd7ee9b",
-   "stage": "Fecha 3 (Gr. B)",
-   "match_date": "2026-12-15T02:59:00+00:00",
+   "id": "4cbbd8c9-7246-4e09-9935-b9c9ff6fcdb9",
+   "stage": "Fecha 2 (Gr. B)",
+   "match_date": "2026-12-15T02:30:00+00:00",
    "status": "pending_approval",
    "home_goals": 2,
+   "away_goals": 3,
+   "home_team": {
+    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
+    "name": "Deportivo Centro",
+    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
+   },
+   "away_team": {
+    "id": "bbc99d01-38c6-4f53-b3ea-baff9fea9828",
+    "name": "Suda eSports ",
+    "logo_url": "https://i.ibb.co/spKK3VHH/LOGO-SUDA-ESPORTS.png"
+   }
+  },
+  {
+   "id": "44d9f8d8-f762-4633-b338-3a23c9e2a3a4",
+   "stage": "Fecha 2 (Gr. D)",
+   "match_date": "2026-12-15T02:30:00+00:00",
+   "status": "pending_approval",
+   "home_goals": 1,
+   "away_goals": 1,
+   "home_team": {
+    "id": "40f3981c-4f9e-455d-8ee5-c4db6e34fdb6",
+    "name": "Kiricocho CF",
+    "logo_url": "https://i.ibb.co/DDb3BDtv/logos-1797287814054.png"
+   },
+   "away_team": {
+    "id": "1f5956de-2847-48f7-8c59-32c8f68b299a",
+    "name": "Inter Regional",
+    "logo_url": "https://i.ibb.co/BKgQtmMx/logos-1794209843348.png"
+   }
+  },
+  {
+   "id": "4e599ef4-a185-43c8-aee3-559329de9b11",
+   "stage": "Fecha 2 (Gr. B)",
+   "match_date": "2026-12-15T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 6,
    "away_goals": 1,
    "home_team": {
     "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
@@ -301,9 +283,9 @@
     "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
    },
    "away_team": {
-    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
-    "name": "Deportivo Centro",
-    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
+    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
+    "name": "Sportivo Oeste",
+    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
    }
   },
   {
@@ -325,21 +307,21 @@
    }
   },
   {
-   "id": "580e4f83-14e2-4a7c-9abf-03df86b389c3",
-   "stage": "Fecha 3 (Gr. A)",
+   "id": "f0fc17eb-0af0-481c-aac8-fa495cd0afbe",
+   "stage": "Fecha 3 (Gr. C)",
    "match_date": "2026-12-15T02:59:00+00:00",
    "status": "approved",
-   "home_goals": 1,
-   "away_goals": 0,
+   "home_goals": 2,
+   "away_goals": 3,
    "home_team": {
-    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
-    "name": "Villa San Carlos",
-    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
+    "id": "3efe5a08-ccba-43e2-b155-2660e1d20c2d",
+    "name": "CELTA DEL VINO",
+    "logo_url": "https://i.ibb.co/Jh1GmLg/1001525369.png"
    },
    "away_team": {
-    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
-    "name": "Platinum CA",
-    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
+    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
+    "name": "Virge Nes",
+    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
    }
   },
   {
@@ -361,24 +343,6 @@
    }
   },
   {
-   "id": "d1450883-c157-4787-a0bc-0d46ee703b8b",
-   "stage": "Fecha 3 (Gr. B)",
-   "match_date": "2026-12-15T02:59:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
-   "home_team": {
-    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
-    "name": "Sportivo Oeste",
-    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
-   },
-   "away_team": {
-    "id": "bbc99d01-38c6-4f53-b3ea-baff9fea9828",
-    "name": "Suda eSports ",
-    "logo_url": "https://i.ibb.co/spKK3VHH/LOGO-SUDA-ESPORTS.png"
-   }
-  },
-  {
    "id": "9e40e895-31f6-4a12-8822-3949ad1ad27d",
    "stage": "Fecha 3 (Gr. A)",
    "match_date": "2026-12-15T02:59:00+00:00",
@@ -397,24 +361,6 @@
    }
   },
   {
-   "id": "f0fc17eb-0af0-481c-aac8-fa495cd0afbe",
-   "stage": "Fecha 3 (Gr. C)",
-   "match_date": "2026-12-15T02:59:00+00:00",
-   "status": "approved",
-   "home_goals": 2,
-   "away_goals": 3,
-   "home_team": {
-    "id": "3efe5a08-ccba-43e2-b155-2660e1d20c2d",
-    "name": "CELTA DEL VINO",
-    "logo_url": "https://i.ibb.co/Jh1GmLg/1001525369.png"
-   },
-   "away_team": {
-    "id": "40d13f8b-fb72-4642-947b-c8e3c84fe326",
-    "name": "Virge Nes",
-    "logo_url": "https://i.ibb.co/Fk0TVfYR/logos-1794211606552.png"
-   }
-  },
-  {
    "id": "b50b8803-ea3a-43b6-8d3d-bf8a29217601",
    "stage": "Fecha 3 (Gr. D)",
    "match_date": "2026-12-15T02:59:00+00:00",
@@ -430,6 +376,60 @@
     "id": "fb3da56f-4504-4f21-b329-78a05f5d1068",
     "name": "AFA eSports",
     "logo_url": "https://i.ibb.co/rK804Nsd/d3fcafe7b6abb3c905c9ac622da7f941.jpg"
+   }
+  },
+  {
+   "id": "d1450883-c157-4787-a0bc-0d46ee703b8b",
+   "stage": "Fecha 3 (Gr. B)",
+   "match_date": "2026-12-15T02:59:00+00:00",
+   "status": "pending_approval",
+   "home_goals": 1,
+   "away_goals": 5,
+   "home_team": {
+    "id": "95d46ddb-fb8b-45c2-bc5c-9428a1613d14",
+    "name": "Sportivo Oeste",
+    "logo_url": "https://i.ibb.co/qYQW7qMn/logos-1796100642495.png"
+   },
+   "away_team": {
+    "id": "bbc99d01-38c6-4f53-b3ea-baff9fea9828",
+    "name": "Suda eSports ",
+    "logo_url": "https://i.ibb.co/spKK3VHH/LOGO-SUDA-ESPORTS.png"
+   }
+  },
+  {
+   "id": "40b3a98a-9592-4f20-b42f-da42fbd7ee9b",
+   "stage": "Fecha 3 (Gr. B)",
+   "match_date": "2026-12-15T02:59:00+00:00",
+   "status": "approved",
+   "home_goals": 2,
+   "away_goals": 1,
+   "home_team": {
+    "id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
+    "name": "Club Atlético Libertad eSports",
+    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+   },
+   "away_team": {
+    "id": "c446d68b-509c-4270-bdb9-93e00596c682",
+    "name": "Deportivo Centro",
+    "logo_url": "https://i.ibb.co/N209Mfk6/Whats-App-Image-2026-05-08-at-2-19-01-PM.png"
+   }
+  },
+  {
+   "id": "580e4f83-14e2-4a7c-9abf-03df86b389c3",
+   "stage": "Fecha 3 (Gr. A)",
+   "match_date": "2026-12-15T02:59:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 0,
+   "home_team": {
+    "id": "bc3ad404-55b4-4ecc-900e-3a2d03653d1d",
+    "name": "Villa San Carlos",
+    "logo_url": "https://i.ibb.co/Zpgy1B3G/logos-1794209655128.png"
+   },
+   "away_team": {
+    "id": "da895036-1c87-4a74-b1e0-a52138d5c437",
+    "name": "Platinum CA",
+    "logo_url": "https://i.ibb.co/V0PCKLHq/logos-1794889760389.png"
    }
   }
  ],
