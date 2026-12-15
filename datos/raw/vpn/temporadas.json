@@ -63,15 +63,15 @@
    "stats": [
     {
      "label": "PJ",
-     "value": "22"
+     "value": "24"
     },
     {
      "label": "G-E-P",
-     "value": "13-6-3"
+     "value": "14-6-4"
     },
     {
      "label": "Goles",
-     "value": "33:15"
+     "value": "35:17"
     },
     {
      "label": "PTS",
@@ -100,16 +100,18 @@
     "W",
     "D",
     "W",
-    "D"
+    "D",
+    "W",
+    "L"
    ],
-   "formLabel": "22 partidos: 13 ganados, 6 empatados, 3 perdidos",
+   "formLabel": "24 partidos: 14 ganados, 6 empatados, 4 perdidos",
    "lastMatch": null,
    "squadLabel": "17 jugadores utilizados",
    "stars": [
     {
      "key": "goals",
      "label": "Máximo goleador",
-     "value": "10",
+     "value": "12",
      "unit": "G",
      "player": {
       "id": 272943,
@@ -143,7 +145,7 @@
     {
      "key": "motm",
      "label": "Más MVP",
-     "value": "5",
+     "value": "6",
      "unit": "MVP",
      "player": {
       "id": 289726,
@@ -160,7 +162,7 @@
     {
      "key": "appearances",
      "label": "Más partidos",
-     "value": "21",
+     "value": "23",
      "unit": "PJ",
      "player": {
       "id": 277620,
