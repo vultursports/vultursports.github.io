@@ -1,5 +1,101 @@
 [
  {
+  "id": "d52787a6-72a3-4eb9-bab6-2a882ef30cf7",
+  "tournament_id": "a6466ae8-6bae-4810-a0d5-997e58ba1621",
+  "team_id": "56ce4c0f-8b50-495a-b90d-c10edcd985a9",
+  "player_id": "342d5b52-342c-4067-b80e-43df2659d39e",
+  "match_id": "4e599ef4-a185-43c8-aee3-559329de9b11",
+  "sanction_type": "tarjeta_roja",
+  "reason": "Expulsión directa (Tarjeta Roja) reportada en acta oficial",
+  "matches_count": 1,
+  "match_applied_stage": "Fecha 2 (Gr. B)",
+  "match_to_serve_stage": "Fecha 3",
+  "status": "pending",
+  "is_locked": true,
+  "notes": "Asentada automáticamente desde el reporte del partido",
+  "created_at": "2026-12-15T03:02:48.118213+00:00",
+  "updated_at": "2026-12-15T03:02:48.118213+00:00",
+  "player": {
+   "id": "342d5b52-342c-4067-b80e-43df2659d39e",
+   "name": "Demian",
+   "teams": {
+    "name": "Club Atlético Libertad eSports",
+    "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+   },
+   "game_user": "Gummy_message91",
+   "photo_url": null,
+   "nationality": "AR"
+  },
+  "team": {
+   "name": "Club Atlético Libertad eSports",
+   "logo_url": "https://i.ibb.co/Mx4PGmJQ/logos-1796164353725.png"
+  }
+ },
+ {
+  "id": "eb6e194c-c197-4f58-909d-9f1605a1d6b8",
+  "tournament_id": "a6466ae8-6bae-4810-a0d5-997e58ba1621",
+  "team_id": "fb3da56f-4504-4f21-b329-78a05f5d1068",
+  "player_id": "0c25b494-a9a8-47ee-a677-1d525677da35",
+  "match_id": "9bd0b09a-d8c4-4975-b840-955dd58edde6",
+  "sanction_type": "tarjeta_roja",
+  "reason": "Expulsión directa (Tarjeta Roja) reportada en acta oficial",
+  "matches_count": 1,
+  "match_applied_stage": "Fecha 2 (Gr. D)",
+  "match_to_serve_stage": "Fecha 3",
+  "status": "pending",
+  "is_locked": true,
+  "notes": "Asentada automáticamente desde el reporte del partido",
+  "created_at": "2026-12-15T02:55:38.066607+00:00",
+  "updated_at": "2026-12-15T02:55:38.066607+00:00",
+  "player": {
+   "id": "0c25b494-a9a8-47ee-a677-1d525677da35",
+   "name": "Nicolás López",
+   "teams": {
+    "name": "AFA eSports",
+    "logo_url": "https://i.ibb.co/rK804Nsd/d3fcafe7b6abb3c905c9ac622da7f941.jpg"
+   },
+   "game_user": "YT-NiceAim",
+   "photo_url": null,
+   "nationality": "AR"
+  },
+  "team": {
+   "name": "AFA eSports",
+   "logo_url": "https://i.ibb.co/rK804Nsd/d3fcafe7b6abb3c905c9ac622da7f941.jpg"
+  }
+ },
+ {
+  "id": "4a7a4b3e-9247-4099-a57a-30089599ac5e",
+  "tournament_id": "a6466ae8-6bae-4810-a0d5-997e58ba1621",
+  "team_id": "fb3da56f-4504-4f21-b329-78a05f5d1068",
+  "player_id": "0eb29695-3211-47d7-b191-cbb28e8408a6",
+  "match_id": "9bd0b09a-d8c4-4975-b840-955dd58edde6",
+  "sanction_type": "tarjeta_roja",
+  "reason": "Expulsión directa (Tarjeta Roja) reportada en acta oficial",
+  "matches_count": 1,
+  "match_applied_stage": "Fecha 2 (Gr. D)",
+  "match_to_serve_stage": "Fecha 3",
+  "status": "pending",
+  "is_locked": true,
+  "notes": "Asentada automáticamente desde el reporte del partido",
+  "created_at": "2026-12-15T02:55:37.853113+00:00",
+  "updated_at": "2026-12-15T02:55:37.853113+00:00",
+  "player": {
+   "id": "0eb29695-3211-47d7-b191-cbb28e8408a6",
+   "name": "Lucas Proci",
+   "teams": {
+    "name": "AFA eSports",
+    "logo_url": "https://i.ibb.co/rK804Nsd/d3fcafe7b6abb3c905c9ac622da7f941.jpg"
+   },
+   "game_user": "Lucasproci13",
+   "photo_url": null,
+   "nationality": "AR"
+  },
+  "team": {
+   "name": "AFA eSports",
+   "logo_url": "https://i.ibb.co/rK804Nsd/d3fcafe7b6abb3c905c9ac622da7f941.jpg"
+  }
+ },
+ {
   "id": "3b18b7d6-a8ad-4400-8fe2-6d6e9624e00f",
   "tournament_id": "b869d96a-8506-4fd3-b440-f17f2e86681a",
   "team_id": "4958a386-5f8f-4bf0-9703-98b4db969816",
