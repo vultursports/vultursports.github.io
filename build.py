@@ -488,7 +488,11 @@ def fase_eliminatoria(t: dict, partidos_comp: list) -> None:
         e.update(ronda=r, cruce=c, partido=p_liga)
         nos_lado = "a" if c["a"]["nos"] else "b"
         perdimos = c.get("avanza") not in (None, nos_lado)
-        if i + 1 < len(rondas) or perdimos:
+        # La ronda siguiente publicada sin nosotros solo nos deja afuera si ya está completa: VPUG la
+        # arma a medida que se definen las llaves (los lugares que faltan vienen "Por definir").
+        sig = rondas[i + 1] if i + 1 < len(rondas) else None
+        sig_completa = sig is not None and all(x["nombre"] != "Por definir" for cc in sig["cruces"] for x in (cc["a"], cc["b"]))
+        if perdimos or (sig_completa and c.get("avanza") != nos_lado):
             e.update(titulo=f"Eliminados en {r['txt'].lower()}", corto="Eliminados", fuera=True,
                      ronda_corta=corto)
         elif jugado and c.get("avanza") == nos_lado and i == len(t["arbol"]) - 1:

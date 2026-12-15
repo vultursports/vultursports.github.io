@@ -56,6 +56,15 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
         rank = pedir(c, f"{api}/estadisticas/rankings?temporadaId={t}&divisionId={d}")
         guardar_raw("vpug", f"rankings_{t}_{d}", rank)
         nombre = f"{tabla['division']['nombre']} División"
+        # Reducido/playoffs: es público, así que se lee también sin cuenta
+        elim, ronda_de_llave = None, {}
+        try:
+            cuadro = pedir(c, f"{api}/eliminatorias?temporadaId={t}&divisionId={d}")
+            elim, ronda_de_llave = eliminatoria(cuadro, club)
+            if elim:
+                guardar_raw("vpug", f"eliminatorias_{t}_{d}", cuadro)
+        except (ErrorConector, KeyError, TypeError) as e:
+            print("  aviso VPUG eliminatorias:", e)
 
         token = _login(c, api)
         if token:
@@ -85,7 +94,9 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
                     "liga": "vpug",
                     "competencia_id": comp_id,
                     "competencia": nombre,
-                    "jornada": f"Fecha {m['jornada']}" if m.get("fase") == "LIGA" else f"{m.get('fase', '').title()}",
+                    # En el reducido, el nombre de la ronda (así el sitio lo une con su llave del cuadro)
+                    "jornada": f"Fecha {m['jornada']}" if m.get("fase") == "LIGA" else
+                               ronda_de_llave.get(m.get("llaveId")) or f"{m.get('fase', '').title()}",
                     "fecha_utc": m["fechaHora"].replace(".000Z", "Z"),
                     "local": local,
                     "rival": {"nombre": rival["nombre"].strip(), "escudo": rival.get("escudo")},
@@ -178,6 +189,7 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
             "jornadas": f"{tabla.get('jornadasJugadas')}/{tabla.get('jornadasTotales')}",
             "formato": {k: fmt.get(k) for k in ("ascensosDirectos", "ascensos", "descensos")},
             "filas": filas,
+            **({"eliminatoria": elim} if elim else {}),
         }],
         "rankings": {
             "id": comp_id,
@@ -187,6 +199,39 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
             "url_origen": f"{SITIO}/liga/estadisticas",
         },
     }
+
+
+def eliminatoria(cuadro: dict, club: int) -> tuple[list | None, dict]:
+    """Reducido de la división (GET /eliminatorias) con el mismo formato que la fase eliminatoria de
+    la LVA y VPN: rondas en orden, cada una con sus cruces y los partidos de ida y vuelta. VPUG publica
+    el ganador de cada llave (también si se definió por penales); si todavía no, avanza el que aparece
+    en la ronda siguiente. Las rondas que la liga todavía no armó no van: el sitio las dibuja vacías.
+    Devuelve además el nombre de la ronda de cada llave, para nombrar nuestros partidos."""
+    por_definir = {"nombre": "Por definir", "escudo": None, "nos": False}
+    equipo = lambda x: {"nombre": x["nombre"].strip(), "escudo": x.get("escudo"), "nos": x["id"] == club} if x else dict(por_definir)
+    rondas = [r for r in sorted(cuadro.get("rondas") or [], key=lambda r: r["ronda"]) if r.get("llaves")]
+    ronda_de_llave = {l["id"]: r["nombre"] for r in rondas for l in r["llaves"]}
+    lista = []
+    for i, r in enumerate(rondas):
+        siguientes = {(e or {}).get("id") for x in rondas[i + 1:] for l in x["llaves"] for e in (l.get("clubA"), l.get("clubB"))}
+        cruces = []
+        for l in sorted(r["llaves"], key=lambda l: l.get("orden") or 0):
+            a, b = l.get("clubA"), l.get("clubB")
+            ida = lambda x: (x or {}).get("id")
+            ganador = ida(l.get("ganador")) if isinstance(l.get("ganador"), dict) else l.get("ganador")
+            if ganador is None:
+                ganador = next((ida(x) for x in (a, b) if x and ida(x) in siguientes), None)
+            partidos = []
+            for m in sorted(l.get("partidos") or [], key=lambda m: (m.get("numeroEnLlave") or 0, m["fechaHora"])):
+                jugado = bool(m.get("jugado"))
+                a_local = ida(m.get("local")) == ida(a)
+                ga, gb = (m.get("golesLocal"), m.get("golesVisitante")) if a_local else (m.get("golesVisitante"), m.get("golesLocal"))
+                partidos.append({"fecha_utc": m["fechaHora"].replace(".000Z", "Z"),
+                                 "ga": ga if jugado else None, "gb": gb if jugado else None})
+            cruces.append({"a": equipo(a), "b": equipo(b), "partidos": partidos,
+                           "avanza": "a" if a and ganador == ida(a) else ("b" if b and ganador == ida(b) else None)})
+        lista.append({"nombre": r["nombre"], "cruces": cruces})
+    return (lista or None), ronda_de_llave
 
 
 def _stat(j: dict, figura_id) -> dict:

@@ -100,7 +100,7 @@ class WOdeVPUG(unittest.TestCase):
         tabla = {"division": {"nombre": "Tercera"}, "temporada": {"nombre": "2026 T1"}, "filas": [], "formato": {}}
 
         def pedir(c, url):
-            if "/rankings" in url:
+            if "/rankings" in url or "/eliminatorias" in url:
                 return {}
             if "/clubes/" in url:
                 return {}
@@ -408,6 +408,43 @@ class PlayoffsVpn(unittest.TestCase):
         self.assertEqual(t["elim"]["titulo"], "En semifinal")
         self.assertEqual(t["elim"]["rival"]["nombre"], "Equipo 2")
         self.assertFalse(t["arbol"][1]["publicada"])
+
+
+class ReducidoVpug(unittest.TestCase):
+    """Reducido de VPUG (GET /eliminatorias): publica las rondas (también las vacías) y el ganador."""
+
+    def eq(self, i):
+        return {"id": i, "nombre": f"Equipo {i} ", "escudo": None}
+
+    def llave(self, lid, orden, a, b, partidos, ganador=None):
+        return {"id": lid, "orden": orden, "clubA": a and self.eq(a), "clubB": b and self.eq(b), "ganador": ganador,
+                "partidos": [{"id": lid * 10 + n, "fechaHora": f, "local": self.eq(l), "visitante": self.eq(v),
+                              "golesLocal": gl, "golesVisitante": gv, "jugado": gl is not None, "numeroEnLlave": n + 1}
+                             for n, (f, l, v, gl, gv) in enumerate(partidos)]}
+
+    def test_cuadro(self):
+        from conectores.vpug import eliminatoria
+        cuadro = {"rondas": [
+            {"ronda": 1, "nombre": "Cuartos de final", "llaves": [
+                self.llave(13, 1, 3, 10, [("2026-12-16T02:00:00.000Z", 10, 3, 1, 1), ("2026-12-16T02:30:00.000Z", 3, 10, 0, 0)], ganador=10),
+                self.llave(15, 3, 5, 141, [("2026-12-16T02:00:00.000Z", 141, 5, None, None), ("2026-12-16T02:30:00.000Z", 5, 141, None, None)])]},
+            {"ronda": 2, "nombre": "Semifinal", "llaves": [self.llave(17, 1, 10, None, [])]},
+            {"ronda": 3, "nombre": "Final", "llaves": []}]}
+        r, ronda_de = eliminatoria(cuadro, 141)
+        self.assertEqual([x["nombre"] for x in r], ["Cuartos de final", "Semifinal"])   # la final vacía no va
+        self.assertEqual(ronda_de[15], "Cuartos de final")
+        empatada, nuestra = r[0]["cruces"]
+        self.assertEqual(empatada["avanza"], "b")                       # por penales: lo dice VPUG
+        self.assertEqual([(x["ga"], x["gb"]) for x in empatada["partidos"]], [(1, 1), (0, 0)])
+        self.assertTrue(nuestra["b"]["nos"])
+        self.assertEqual(nuestra["a"]["nombre"], "Equipo 5")
+        self.assertIsNone(nuestra["partidos"][0]["ga"])
+        self.assertEqual(r[1]["cruces"][0]["b"]["nombre"], "Por definir")
+        t = {"filas": [], "eliminatoria": r}
+        build.fase_eliminatoria(t, [{"jornada": "Cuartos de final"}])
+        self.assertEqual(t["elim"]["titulo"], "Clasificados a cuartos de final")
+        self.assertEqual(len(t["arbol"]), 2)
+        self.assertEqual(eliminatoria({"rondas": [{"ronda": 1, "nombre": "Final", "llaves": []}]}, 141), (None, {}))
 
 
 class WoLva(unittest.TestCase):
