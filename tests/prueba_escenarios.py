@@ -573,6 +573,36 @@ class EscenariosRobot(unittest.TestCase):
             self.correr(e, {"vpn": FalsoConector(salida)})
             self.assertTrue([t for t in e.leer("tablas.json") if t["id"] == tid])
 
+    def test_la_liga_nos_saca_de_un_torneo(self):
+        # 15/12/2026: la LVA rearmó la Copa Último Tango sin nosotros. Nuestros partidos sin jugar y
+        # la tabla se quitan; si ya habíamos jugado alguno, ese partido y la tabla quedan.
+        with Escenario() as e:
+            ps = e.leer("partidos.json")
+            tablas = e.leer("tablas.json")
+            base = next((t for t in tablas if t["liga"] == "lva"), None)
+            if not base:
+                self.skipTest("sin tabla de la LVA")
+            copa = {**json.loads(json.dumps(base)), "id": "lva-test0001", "competencia": "Copa Prueba"}
+            otra = {**json.loads(json.dumps(base)), "id": "lva-test0002", "competencia": "Copa Jugada"}
+            ps += [partido("lva-test-a", datetime.now(AR) - timedelta(days=1), liga="lva", comp="lva-test0001"),
+                   partido("lva-test-b", datetime.now(AR) + timedelta(days=1), liga="lva", comp="lva-test0001"),
+                   partido("lva-test-c", datetime.now(AR) - timedelta(days=9), liga="lva", comp="lva-test0002", gf=1, gc=0),
+                   partido("lva-test-d", datetime.now(AR) + timedelta(days=1), liga="lva", comp="lva-test0002")]
+            e.guardar("partidos.json", ps)
+            e.guardar("tablas.json", tablas + [copa, otra])
+
+            def salida(previos):
+                return {"partidos": list(previos.values()), "tablas": [t for t in tablas if t["liga"] == "lva"],
+                        "sin_nosotros": ["lva-test0001", "lva-test0002"]}
+            self.correr(e, {"lva": FalsoConector(salida)})
+            ids = {p["id"] for p in e.leer("partidos.json")}
+            self.assertFalse(ids & {"lva-test-a", "lva-test-b", "lva-test-d"})
+            self.assertIn("lva-test-c", ids)
+            quedan = {t["id"] for t in e.leer("tablas.json")}
+            self.assertNotIn("lva-test0001", quedan)
+            self.assertIn("lva-test0002", quedan)
+            self.assertIn(base["id"], quedan)
+
     def test_vpug_temporada_nueva_no_cuenta_como_falla(self):
         # Empieza una temporada nueva de VPUG con pocos partidos: los de la anterior se conservan
         with Escenario() as e:

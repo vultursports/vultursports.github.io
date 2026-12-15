@@ -168,6 +168,15 @@ def main() -> int:
             for pid, v in previos.items():
                 if pid not in nuevos and v.get("gf") is None and v.get("competencia_id") in comps:
                     del partidos[pid]
+            # Torneos en juego de los que la liga nos sacó antes de jugar (ya no figuramos en su
+            # fixture): se borran nuestros partidos sin jugar y, si no jugamos ninguno, también la tabla.
+            for cid in out.get("sin_nosotros") or []:
+                for pid in [k for k, v in partidos.items() if v.get("competencia_id") == cid and v.get("gf") is None]:
+                    print(f"  ya no estamos en {partidos[pid].get('competencia')}: se quita el partido vs {partidos[pid]['rival']['nombre']}")
+                    del partidos[pid]
+                if cid in tablas and not any(v.get("competencia_id") == cid for v in partidos.values()):
+                    print(f"  ya no estamos en {tablas[cid].get('competencia')}: se quita la tabla")
+                    del tablas[cid]
             ahora = ahora_iso()
             publicadas = set()  # tablas de torneos en juego
             for t in out["tablas"]:

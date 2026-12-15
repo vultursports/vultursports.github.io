@@ -114,11 +114,15 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
             if ms:
                 mios[tid] = (nombre, ms)
         guardar_raw("lva", "fixture", {t: fixture.get(t) for t, _ in torneos})
+        # Torneos en juego cuyo fixture se leyó entero y ya no nos incluye: la liga nos sacó (15/12/2026:
+        # la LVA rearmó la Copa Último Tango con otros equipos en nuestro grupo). Con pocos partidos
+        # leídos no se concluye nada (a veces la respuesta llega vacía).
+        sin_nosotros = [f"lva-{t[:8]}" for t, _ in torneos if t not in mios and len(fixture.get(t) or []) >= 6]
         if not mios:
             # Sin torneos nuestros en juego (entre torneos): se conservan los partidos ya guardados
             nav.close()
             _anotar_finalizados(archivo_fin, revisados, nuevos_fin, mios)
-            return {"partidos": list(partidos_previos.values()), "tablas": []}
+            return {"partidos": list(partidos_previos.values()), "tablas": [], "sin_nosotros": sin_nosotros}
 
         team_id = next(m["home_team"]["id"] if nombre_club in m["home_team"]["name"].lower() else m["away_team"]["id"]
                        for _, ms in mios.values() for m in ms)
@@ -286,7 +290,8 @@ def sincronizar(cfg: dict, cfg_club: dict, partidos_previos: dict) -> dict:
         "cumple": x.get("match_to_serve_stage"),
         "vigente": x.get("status") != "served",
     } for x in sanciones_raw.values() if x.get("team_id") == team_id]
-    return {"partidos": partidos, "tablas": tablas, "sanciones": sanciones, "titulos": titulos, "destacados": destacados}
+    return {"partidos": partidos, "tablas": tablas, "sanciones": sanciones, "titulos": titulos, "destacados": destacados,
+            "sin_nosotros": sin_nosotros}
 
 
 def _abrir_detalle(pg, tid: str, m: dict) -> None:
