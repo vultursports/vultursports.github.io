@@ -427,21 +427,21 @@
       "partidos": [
        {
         "fecha_utc": "2026-12-16T02:00:00Z",
-        "ga": null,
-        "gb": null
+        "ga": 1,
+        "gb": 0
        },
        {
         "fecha_utc": "2026-12-16T02:30:00Z",
-        "ga": null,
-        "gb": null
+        "ga": 2,
+        "gb": 1
        }
       ],
-      "avanza": null
+      "avanza": "a"
      }
     ]
    }
   ],
-  "actualizado": "2026-12-16T14:01:34+00:00",
+  "actualizado": "2026-12-16T15:01:14+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -469,7 +469,7 @@
     "pts": 54,
     "zona": "ascenso",
     "pos_fuente": 1,
-    "pos_ant_fuente": 1,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -487,7 +487,7 @@
     "pts": 46,
     "zona": "playoff",
     "pos_fuente": 2,
-    "pos_ant_fuente": 2,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -505,7 +505,7 @@
     "pts": 46,
     "zona": "playoff",
     "pos_fuente": 3,
-    "pos_ant_fuente": 3,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -523,7 +523,7 @@
     "pts": 41,
     "zona": "playoff",
     "pos_fuente": 4,
-    "pos_ant_fuente": 4,
+    "pos_ant_fuente": null,
     "es_vultur": true,
     "mov": 0
    },
@@ -541,9 +541,9 @@
     "pts": 41,
     "zona": "playoff",
     "pos_fuente": 5,
-    "pos_ant_fuente": 6,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 1
+    "mov": 2
    },
    {
     "pos": 6,
@@ -559,9 +559,9 @@
     "pts": 38,
     "zona": "playoff",
     "pos_fuente": 6,
-    "pos_ant_fuente": 7,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 1
+    "mov": -1
    },
    {
     "pos": 7,
@@ -577,9 +577,9 @@
     "pts": 38,
     "zona": "playoff",
     "pos_fuente": 7,
-    "pos_ant_fuente": 5,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -2
+    "mov": -1
    },
    {
     "pos": 8,
@@ -595,9 +595,9 @@
     "pts": 33,
     "zona": "playoff",
     "pos_fuente": 8,
-    "pos_ant_fuente": 10,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 2
+    "mov": 0
    },
    {
     "pos": 9,
@@ -613,9 +613,9 @@
     "pts": 33,
     "zona": "playoff",
     "pos_fuente": 9,
-    "pos_ant_fuente": 8,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -1
+    "mov": 0
    },
    {
     "pos": 10,
@@ -631,9 +631,9 @@
     "pts": 32,
     "zona": null,
     "pos_fuente": 10,
-    "pos_ant_fuente": 9,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -1
+    "mov": 0
    },
    {
     "pos": 11,
@@ -649,7 +649,7 @@
     "pts": 32,
     "zona": null,
     "pos_fuente": 11,
-    "pos_ant_fuente": 11,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -667,9 +667,9 @@
     "pts": 25,
     "zona": null,
     "pos_fuente": 12,
-    "pos_ant_fuente": 12,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 13,
@@ -685,9 +685,9 @@
     "pts": 24,
     "zona": null,
     "pos_fuente": 13,
-    "pos_ant_fuente": 13,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
     "pos": 14,
@@ -703,9 +703,9 @@
     "pts": 21,
     "zona": null,
     "pos_fuente": 14,
-    "pos_ant_fuente": 16,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 2
+    "mov": 1
    },
    {
     "pos": 15,
@@ -721,9 +721,9 @@
     "pts": 20,
     "zona": null,
     "pos_fuente": 15,
-    "pos_ant_fuente": 15,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 16,
@@ -739,9 +739,9 @@
     "pts": 20,
     "zona": null,
     "pos_fuente": 16,
-    "pos_ant_fuente": 14,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -2
+    "mov": 1
    },
    {
     "pos": 17,
@@ -757,9 +757,9 @@
     "pts": 18,
     "zona": null,
     "pos_fuente": 17,
-    "pos_ant_fuente": 17,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -3
    },
    {
     "pos": 18,
@@ -775,9 +775,9 @@
     "pts": 14,
     "zona": null,
     "pos_fuente": 18,
-    "pos_ant_fuente": 18,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 19,
@@ -793,9 +793,9 @@
     "pts": 13,
     "zona": null,
     "pos_fuente": 19,
-    "pos_ant_fuente": 19,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
     "pos": 20,
@@ -811,7 +811,7 @@
     "pts": 9,
     "zona": null,
     "pos_fuente": 20,
-    "pos_ant_fuente": 20,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -829,7 +829,7 @@
     "pts": 0,
     "zona": null,
     "pos_fuente": 21,
-    "pos_ant_fuente": 21,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    }
@@ -1066,7 +1066,7 @@
         "gb": 4
        }
       ],
-      "avanza": null
+      "avanza": "b"
      },
      {
       "a": {
@@ -1091,7 +1091,7 @@
         "gb": 2
        }
       ],
-      "avanza": null
+      "avanza": "b"
      },
      {
       "a": {
@@ -1116,7 +1116,7 @@
         "gb": 1
        }
       ],
-      "avanza": null
+      "avanza": "b"
      },
      {
       "a": {
@@ -1141,12 +1141,67 @@
         "gb": 1
        }
       ],
+      "avanza": "b"
+     }
+    ]
+   },
+   {
+    "nombre": "Semifinal",
+    "cruces": [
+     {
+      "a": {
+       "nombre": "Dream Team UY",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/04e7ded69bee611c0ffffbbfc66110e4_thumb.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "CANBA",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/bb1c99f47cb1a92f6ad2d2ddc98ea1ac_thumb.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-17T02:00:00Z",
+        "ga": null,
+        "gb": null
+       },
+       {
+        "fecha_utc": "2026-12-17T02:30:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
+      "avanza": null
+     },
+     {
+      "a": {
+       "nombre": "CSyD La Mochila",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/d3166b2edd2249cae271d840f042341e_thumb.png",
+       "nos": false
+      },
+      "b": {
+       "nombre": "Ricura fc",
+       "escudo": "https://media.virtualpronetwork.com/teamlogos/afc5da505482eeba5db386a5a8793f31_thumb.png",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-17T02:00:00Z",
+        "ga": null,
+        "gb": null
+       },
+       {
+        "fecha_utc": "2026-12-17T02:30:00Z",
+        "ga": null,
+        "gb": null
+       }
+      ],
       "avanza": null
      }
     ]
    }
   ],
-  "actualizado": "2026-12-16T14:02:08+00:00",
+  "actualizado": "2026-12-16T15:01:48+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
@@ -1668,7 +1723,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-16T13:02:59+00:00",
+  "actualizado": "2026-12-16T15:03:17+00:00",
   "desde": "2026-12-01T15:02:54+00:00"
  }
 ]

@@ -264,10 +264,14 @@
       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
      },
      "sembradoB": 7,
-     "ganador": null,
-     "estado": "PENDIENTE",
-     "globalA": null,
-     "globalB": null,
+     "ganador": {
+      "id": 129,
+      "nombre": "AllBoysCantera",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+     },
+     "estado": "DEFINIDO",
+     "globalA": 3,
+     "globalB": 1,
      "partidos": [
       {
        "id": 996,
@@ -284,9 +288,9 @@
         "nombre": "AllBoysCantera",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 0,
+       "golesVisitante": 1,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 16,
        "torneoId": null,
@@ -309,9 +313,9 @@
         "nombre": "Vidon Bar CBA",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-708-1793160433231.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 2,
+       "golesVisitante": 1,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 16,
        "torneoId": null,
