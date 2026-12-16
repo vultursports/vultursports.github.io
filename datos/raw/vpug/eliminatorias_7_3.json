@@ -42,8 +42,8 @@
      "sembradoB": 10,
      "ganador": null,
      "estado": "PENDIENTE",
-     "globalA": null,
-     "globalB": null,
+     "globalA": 4,
+     "globalB": 3,
      "partidos": [
       {
        "id": 990,
@@ -60,9 +60,9 @@
         "nombre": "Attlas eSports",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 3,
+       "golesVisitante": 4,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 13,
        "torneoId": null,
