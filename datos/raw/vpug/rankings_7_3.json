@@ -38,6 +38,17 @@
    "partidos": 10
   },
   {
+   "id": 1480,
+   "jugador": "Nicolas Agustin Greco",
+   "club": {
+    "id": 116,
+    "nombre": "Attlas eSports",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
+   },
+   "valor": 8,
+   "partidos": 11
+  },
+  {
    "id": 992,
    "jugador": "Adrian Riveros",
    "club": {
@@ -46,7 +57,7 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
    },
    "valor": 7,
-   "partidos": 11
+   "partidos": 13
   },
   {
    "id": 1788,
@@ -57,18 +68,7 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
    },
    "valor": 7,
-   "partidos": 12
-  },
-  {
-   "id": 793,
-   "jugador": "AgusLepra97",
-   "club": {
-    "id": 135,
-    "nombre": "DeportivoFumeta",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-793-1793215711655.webp"
-   },
-   "valor": 6,
-   "partidos": 5
+   "partidos": 14
   }
  ],
  "asistidores": [
@@ -103,7 +103,7 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
    },
    "valor": 8,
-   "partidos": 14
+   "partidos": 15
   },
   {
    "id": 1841,
@@ -113,8 +113,8 @@
     "nombre": "ALMA CRIOLLA",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
    },
-   "valor": 7,
-   "partidos": 13
+   "valor": 8,
+   "partidos": 15
   },
   {
    "id": 1407,

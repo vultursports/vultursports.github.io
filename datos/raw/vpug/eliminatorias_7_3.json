@@ -40,9 +40,13 @@
       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp"
      },
      "sembradoB": 10,
-     "ganador": null,
-     "estado": "PENDIENTE",
-     "globalA": 4,
+     "ganador": {
+      "id": 116,
+      "nombre": "Attlas eSports",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
+     },
+     "estado": "DEFINIDO",
+     "globalA": 7,
      "globalB": 3,
      "partidos": [
       {
@@ -85,9 +89,9 @@
         "nombre": "Interior SAD",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-162-1793991899619.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 3,
+       "golesVisitante": 0,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 13,
        "torneoId": null,
@@ -112,10 +116,14 @@
       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
      },
      "sembradoB": 9,
-     "ganador": null,
-     "estado": "PENDIENTE",
-     "globalA": null,
-     "globalB": null,
+     "ganador": {
+      "id": 124,
+      "nombre": "ALMA CRIOLLA",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
+     },
+     "estado": "DEFINIDO",
+     "globalA": 6,
+     "globalB": 1,
      "partidos": [
       {
        "id": 992,
@@ -132,9 +140,9 @@
         "nombre": "ALMA CRIOLLA",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 0,
+       "golesVisitante": 3,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 14,
        "torneoId": null,
@@ -157,9 +165,9 @@
         "nombre": "NHP 20",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 3,
+       "golesVisitante": 1,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 14,
        "torneoId": null,
