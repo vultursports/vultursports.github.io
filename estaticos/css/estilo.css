@@ -1049,3 +1049,6 @@ a, button, label, summary { -webkit-tap-highlight-color: transparent; }
 /* Memoria: las secciones fuera de pantalla no se dibujan hasta que se llega a ellas (el contenido es el
    mismo; en la página de un jugador con muchos partidos ahorra ~20 MB). "auto" recuerda el alto real. */
 .pagina section { content-visibility: auto; contain-intrinsic-size: auto 500px; }
+/* Excepciones: content-visibility recorta lo que sobresale de la sección. La placa de cada estante de la
+   vitrina cuelga debajo, y las líneas del cuadro de llaves salen de cada ronda hacia la siguiente. */
+.pagina section.estante, .pagina section.bk-ronda { content-visibility: visible; contain-intrinsic-size: none; }
