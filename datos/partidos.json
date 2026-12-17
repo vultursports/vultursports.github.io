@@ -47174,7 +47174,7 @@
   }
  },
  {
-  "id": "vpug-1014",
+  "id": "vpug-1028",
   "liga": "vpug",
   "competencia_id": "vpug-7-3",
   "competencia": "Tercera División",
@@ -47182,13 +47182,13 @@
   "fecha_utc": "2026-12-18T02:00:00Z",
   "local": true,
   "rival": {
-   "nombre": "Attlas eSports",
-   "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
+   "nombre": "AllBoysCantera",
+   "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
   },
   "gf": null,
   "gc": null,
   "estado": "programado",
-  "url_origen": "https://vpugvirtualprouruguaygaming.com/partidos/1014",
+  "url_origen": "https://vpugvirtualprouruguaygaming.com/partidos/1028",
   "temporada": {
    "clave": "vpug-7-3",
    "nombre": "Tercera División 2026 T1"
@@ -47196,7 +47196,7 @@
   "stats": []
  },
  {
-  "id": "vpug-1015",
+  "id": "vpug-1029",
   "liga": "vpug",
   "competencia_id": "vpug-7-3",
   "competencia": "Tercera División",
@@ -47204,13 +47204,13 @@
   "fecha_utc": "2026-12-18T02:30:00Z",
   "local": false,
   "rival": {
-   "nombre": "Attlas eSports",
-   "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
+   "nombre": "AllBoysCantera",
+   "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
   },
   "gf": null,
   "gc": null,
   "estado": "programado",
-  "url_origen": "https://vpugvirtualprouruguaygaming.com/partidos/1015",
+  "url_origen": "https://vpugvirtualprouruguaygaming.com/partidos/1029",
   "temporada": {
    "clave": "vpug-7-3",
    "nombre": "Tercera División 2026 T1"

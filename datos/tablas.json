@@ -450,9 +450,9 @@
        "nos": false
       },
       "b": {
-       "nombre": "Vultur Sports",
-       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp",
-       "nos": true
+       "nombre": "ALMA CRIOLLA",
+       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp",
+       "nos": false
       },
       "partidos": [
        {
@@ -470,14 +470,14 @@
      },
      {
       "a": {
-       "nombre": "ALMA CRIOLLA",
-       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp",
-       "nos": false
-      },
-      "b": {
        "nombre": "AllBoysCantera",
        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp",
        "nos": false
+      },
+      "b": {
+       "nombre": "Vultur Sports",
+       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp",
+       "nos": true
       },
       "partidos": [
        {
@@ -496,7 +496,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-17T14:01:12+00:00",
+  "actualizado": "2026-12-17T14:58:56+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -1256,7 +1256,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-17T14:01:43+00:00",
+  "actualizado": "2026-12-17T14:59:29+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
