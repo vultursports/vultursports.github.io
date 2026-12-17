@@ -1,5 +1,69 @@
 [
  {
+  "id": "60edf01c-ace9-4da2-a93c-c26332e0bcad",
+  "tournament_id": "a6466ae8-6bae-4810-a0d5-997e58ba1621",
+  "team_id": "b8fac8be-876f-4324-b35d-640bb12d2f9e",
+  "player_id": "978c940d-df47-4649-8ad4-39c798f86e3c",
+  "match_id": "beddd886-0fd1-4fb5-9a02-5ffe67bda7c9",
+  "sanction_type": "tarjeta_roja",
+  "reason": "Expulsión directa (Tarjeta Roja) reportada en acta oficial",
+  "matches_count": 1,
+  "match_applied_stage": "Cuartos de Final (Vuelta)",
+  "match_to_serve_stage": "Semifinal",
+  "status": "served",
+  "is_locked": true,
+  "notes": "Asentada automáticamente desde el reporte del partido",
+  "created_at": "2026-12-17T19:28:43.224771+00:00",
+  "updated_at": "2026-12-17T19:35:25.544+00:00",
+  "player": {
+   "id": "978c940d-df47-4649-8ad4-39c798f86e3c",
+   "name": "Angelgiles",
+   "teams": {
+    "name": "BOCA JUNIORS",
+    "logo_url": "https://i.ibb.co/20SsMf6P/logos-1794210110578.png"
+   },
+   "game_user": "angelgiles_",
+   "photo_url": null,
+   "nationality": "AR"
+  },
+  "team": {
+   "name": "BOCA JUNIORS",
+   "logo_url": "https://i.ibb.co/20SsMf6P/logos-1794210110578.png"
+  }
+ },
+ {
+  "id": "a39448a9-4126-4d14-9bca-25a6f1f74597",
+  "tournament_id": "a6466ae8-6bae-4810-a0d5-997e58ba1621",
+  "team_id": "b8fac8be-876f-4324-b35d-640bb12d2f9e",
+  "player_id": "978c940d-df47-4649-8ad4-39c798f86e3c",
+  "match_id": "6397c53c-b199-40bd-975a-2cdcb04de472",
+  "sanction_type": "tarjeta_roja",
+  "reason": "Expulsión directa (Tarjeta Roja) reportada en acta oficial",
+  "matches_count": 1,
+  "match_applied_stage": "Cuartos de Final (Ida)",
+  "match_to_serve_stage": "Semifinal",
+  "status": "served",
+  "is_locked": true,
+  "notes": "Asentada automáticamente desde el reporte del partido",
+  "created_at": "2026-12-17T19:27:46.720431+00:00",
+  "updated_at": "2026-12-17T19:35:26.347+00:00",
+  "player": {
+   "id": "978c940d-df47-4649-8ad4-39c798f86e3c",
+   "name": "Angelgiles",
+   "teams": {
+    "name": "BOCA JUNIORS",
+    "logo_url": "https://i.ibb.co/20SsMf6P/logos-1794210110578.png"
+   },
+   "game_user": "angelgiles_",
+   "photo_url": null,
+   "nationality": "AR"
+  },
+  "team": {
+   "name": "BOCA JUNIORS",
+   "logo_url": "https://i.ibb.co/20SsMf6P/logos-1794210110578.png"
+  }
+ },
+ {
   "id": "23a5b742-723a-4ec0-9cba-fba3578c231a",
   "tournament_id": "a6466ae8-6bae-4810-a0d5-997e58ba1621",
   "team_id": "7c547535-04ac-45a6-9713-5077073d1d54",
