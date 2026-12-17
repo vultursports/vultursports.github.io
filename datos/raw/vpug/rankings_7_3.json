@@ -23,8 +23,8 @@
     "nombre": "Vultur Sports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp"
    },
-   "valor": 14,
-   "partidos": 15
+   "valor": 18,
+   "partidos": 17
   },
   {
    "id": 923,
@@ -124,8 +124,8 @@
     "nombre": "Vultur Sports",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp"
    },
-   "valor": 6,
-   "partidos": 14
+   "valor": 7,
+   "partidos": 16
   }
  ]
 }
