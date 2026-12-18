@@ -109,5 +109,10 @@
   "nombre": "PROMOCION 1ra VS 2da",
   "con_vultur": false,
   "completo": false
+ },
+ "b869d96a-8506-4fd3-b440-f17f2e86681a": {
+  "nombre": "Gloria Eterna",
+  "con_vultur": true,
+  "completo": false
  }
 }
