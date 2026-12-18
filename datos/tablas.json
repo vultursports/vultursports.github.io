@@ -143,7 +143,7 @@
    },
    {
     "pos": 9,
-    "equipo": "NHP 20",
+    "equipo": "CSyD HAGAN CASO",
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp",
     "pj": 19,
     "g": 10,
@@ -155,7 +155,7 @@
     "pts": 35,
     "zona": "reducido",
     "es_vultur": false,
-    "mov": 0
+    "mov": null
    },
    {
     "pos": 10,
@@ -370,7 +370,7 @@
        "nos": false
       },
       "b": {
-       "nombre": "NHP 20",
+       "nombre": "CSyD HAGAN CASO",
        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-153-1793999278932.webp",
        "nos": false
       },
@@ -496,7 +496,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-18T19:01:12+00:00",
+  "actualizado": "2026-12-18T20:17:02+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -1256,7 +1256,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-18T19:01:44+00:00",
+  "actualizado": "2026-12-18T20:17:35+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
