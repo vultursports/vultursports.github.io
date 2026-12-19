@@ -496,7 +496,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-19T17:01:04+00:00",
+  "actualizado": "2026-12-19T18:01:05+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -524,7 +524,7 @@
     "pts": 54,
     "zona": "ascenso",
     "pos_fuente": 1,
-    "pos_ant_fuente": 1,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -542,7 +542,7 @@
     "pts": 46,
     "zona": "playoff",
     "pos_fuente": 2,
-    "pos_ant_fuente": 2,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -560,7 +560,7 @@
     "pts": 46,
     "zona": "playoff",
     "pos_fuente": 3,
-    "pos_ant_fuente": 3,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -578,7 +578,7 @@
     "pts": 41,
     "zona": "playoff",
     "pos_fuente": 4,
-    "pos_ant_fuente": 4,
+    "pos_ant_fuente": null,
     "es_vultur": true,
     "mov": 0
    },
@@ -596,9 +596,9 @@
     "pts": 41,
     "zona": "playoff",
     "pos_fuente": 5,
-    "pos_ant_fuente": 6,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 1
+    "mov": 2
    },
    {
     "pos": 6,
@@ -614,9 +614,9 @@
     "pts": 38,
     "zona": "playoff",
     "pos_fuente": 6,
-    "pos_ant_fuente": 7,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 1
+    "mov": -1
    },
    {
     "pos": 7,
@@ -632,9 +632,9 @@
     "pts": 38,
     "zona": "playoff",
     "pos_fuente": 7,
-    "pos_ant_fuente": 5,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -2
+    "mov": -1
    },
    {
     "pos": 8,
@@ -650,9 +650,9 @@
     "pts": 33,
     "zona": "playoff",
     "pos_fuente": 8,
-    "pos_ant_fuente": 10,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 2
+    "mov": 0
    },
    {
     "pos": 9,
@@ -668,9 +668,9 @@
     "pts": 33,
     "zona": "playoff",
     "pos_fuente": 9,
-    "pos_ant_fuente": 8,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -1
+    "mov": 0
    },
    {
     "pos": 10,
@@ -686,9 +686,9 @@
     "pts": 32,
     "zona": null,
     "pos_fuente": 10,
-    "pos_ant_fuente": 9,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -1
+    "mov": 0
    },
    {
     "pos": 11,
@@ -704,7 +704,7 @@
     "pts": 32,
     "zona": null,
     "pos_fuente": 11,
-    "pos_ant_fuente": 11,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -722,9 +722,9 @@
     "pts": 25,
     "zona": null,
     "pos_fuente": 12,
-    "pos_ant_fuente": 12,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 13,
@@ -740,9 +740,9 @@
     "pts": 24,
     "zona": null,
     "pos_fuente": 13,
-    "pos_ant_fuente": 13,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
     "pos": 14,
@@ -758,9 +758,9 @@
     "pts": 21,
     "zona": null,
     "pos_fuente": 14,
-    "pos_ant_fuente": 16,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 2
+    "mov": 1
    },
    {
     "pos": 15,
@@ -776,9 +776,9 @@
     "pts": 20,
     "zona": null,
     "pos_fuente": 15,
-    "pos_ant_fuente": 15,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 16,
@@ -794,9 +794,9 @@
     "pts": 20,
     "zona": null,
     "pos_fuente": 16,
-    "pos_ant_fuente": 14,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": -2
+    "mov": 1
    },
    {
     "pos": 17,
@@ -812,9 +812,9 @@
     "pts": 18,
     "zona": null,
     "pos_fuente": 17,
-    "pos_ant_fuente": 17,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -3
    },
    {
     "pos": 18,
@@ -830,9 +830,9 @@
     "pts": 14,
     "zona": null,
     "pos_fuente": 18,
-    "pos_ant_fuente": 18,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": 1
    },
    {
     "pos": 19,
@@ -848,9 +848,9 @@
     "pts": 13,
     "zona": null,
     "pos_fuente": 19,
-    "pos_ant_fuente": 19,
+    "pos_ant_fuente": null,
     "es_vultur": false,
-    "mov": 0
+    "mov": -1
    },
    {
     "pos": 20,
@@ -866,7 +866,7 @@
     "pts": 9,
     "zona": null,
     "pos_fuente": 20,
-    "pos_ant_fuente": 20,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    },
@@ -884,7 +884,7 @@
     "pts": 0,
     "zona": null,
     "pos_fuente": 21,
-    "pos_ant_fuente": 21,
+    "pos_ant_fuente": null,
     "es_vultur": false,
     "mov": 0
    }
@@ -1256,7 +1256,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-19T17:01:38+00:00",
+  "actualizado": "2026-12-19T18:01:38+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {
