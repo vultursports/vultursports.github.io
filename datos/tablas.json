@@ -457,16 +457,16 @@
       "partidos": [
        {
         "fecha_utc": "2026-12-18T02:00:00Z",
-        "ga": null,
-        "gb": null
+        "ga": 1,
+        "gb": 2
        },
        {
         "fecha_utc": "2026-12-18T02:30:00Z",
-        "ga": null,
-        "gb": null
+        "ga": 0,
+        "gb": 2
        }
       ],
-      "avanza": null
+      "avanza": "b"
      },
      {
       "a": {
@@ -482,11 +482,41 @@
       "partidos": [
        {
         "fecha_utc": "2026-12-18T02:00:00Z",
+        "ga": 1,
+        "gb": 0
+       },
+       {
+        "fecha_utc": "2026-12-18T02:30:00Z",
+        "ga": 1,
+        "gb": 0
+       }
+      ],
+      "avanza": "a"
+     }
+    ]
+   },
+   {
+    "nombre": "Final",
+    "cruces": [
+     {
+      "a": {
+       "nombre": "ALMA CRIOLLA",
+       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp",
+       "nos": false
+      },
+      "b": {
+       "nombre": "AllBoysCantera",
+       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp",
+       "nos": false
+      },
+      "partidos": [
+       {
+        "fecha_utc": "2026-12-23T02:00:00Z",
         "ga": null,
         "gb": null
        },
        {
-        "fecha_utc": "2026-12-18T02:30:00Z",
+        "fecha_utc": "2026-12-23T02:30:00Z",
         "ga": null,
         "gb": null
        }
@@ -496,7 +526,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-21T17:01:09+00:00",
+  "actualizado": "2026-12-21T18:01:13+00:00",
   "desde": "2026-11-25T21:38:12+00:00"
  },
  {
@@ -1256,7 +1286,7 @@
     ]
    }
   ],
-  "actualizado": "2026-12-21T17:01:41+00:00",
+  "actualizado": "2026-12-21T18:01:47+00:00",
   "desde": "2026-11-25T21:38:48+00:00"
  },
  {

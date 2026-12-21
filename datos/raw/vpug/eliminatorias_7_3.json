@@ -350,10 +350,14 @@
       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
      },
      "sembradoB": 4,
-     "ganador": null,
-     "estado": "PENDIENTE",
-     "globalA": null,
-     "globalB": null,
+     "ganador": {
+      "id": 124,
+      "nombre": "ALMA CRIOLLA",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
+     },
+     "estado": "DEFINIDO",
+     "globalA": 1,
+     "globalB": 4,
      "partidos": [
       {
        "id": 1026,
@@ -370,9 +374,9 @@
         "nombre": "Attlas eSports",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 2,
+       "golesVisitante": 1,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 31,
        "torneoId": null,
@@ -395,9 +399,9 @@
         "nombre": "ALMA CRIOLLA",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 0,
+       "golesVisitante": 2,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 31,
        "torneoId": null,
@@ -422,10 +426,14 @@
       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp"
      },
      "sembradoB": 8,
-     "ganador": null,
-     "estado": "PENDIENTE",
-     "globalA": null,
-     "globalB": null,
+     "ganador": {
+      "id": 129,
+      "nombre": "AllBoysCantera",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+     },
+     "estado": "DEFINIDO",
+     "globalA": 2,
+     "globalB": 0,
      "partidos": [
       {
        "id": 1028,
@@ -442,9 +450,9 @@
         "nombre": "AllBoysCantera",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 0,
+       "golesVisitante": 1,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 32,
        "torneoId": null,
@@ -467,9 +475,9 @@
         "nombre": "Vultur Sports",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-141-1793989433023.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 1,
+       "golesVisitante": 0,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 32,
        "torneoId": null,
@@ -484,7 +492,80 @@
   {
    "ronda": 3,
    "nombre": "Final",
-   "llaves": []
+   "llaves": [
+    {
+     "id": 37,
+     "orden": 1,
+     "clubA": {
+      "id": 124,
+      "nombre": "ALMA CRIOLLA",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
+     },
+     "sembradoA": 4,
+     "clubB": {
+      "id": 129,
+      "nombre": "AllBoysCantera",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+     },
+     "sembradoB": 6,
+     "ganador": null,
+     "estado": "PENDIENTE",
+     "globalA": null,
+     "globalB": null,
+     "partidos": [
+      {
+       "id": 1038,
+       "jornada": 24,
+       "fase": "REDUCIDO",
+       "fechaHora": "2026-12-23T02:00:00.000Z",
+       "local": {
+        "id": 129,
+        "nombre": "AllBoysCantera",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+       },
+       "visitante": {
+        "id": 124,
+        "nombre": "ALMA CRIOLLA",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
+       },
+       "golesLocal": null,
+       "golesVisitante": null,
+       "jugado": false,
+       "aplazado": false,
+       "llaveId": 37,
+       "torneoId": null,
+       "numeroEnLlave": 1,
+       "penalesLocal": null,
+       "penalesVisitante": null
+      },
+      {
+       "id": 1039,
+       "jornada": 25,
+       "fase": "REDUCIDO",
+       "fechaHora": "2026-12-23T02:30:00.000Z",
+       "local": {
+        "id": 124,
+        "nombre": "ALMA CRIOLLA",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
+       },
+       "visitante": {
+        "id": 129,
+        "nombre": "AllBoysCantera",
+        "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+       },
+       "golesLocal": null,
+       "golesVisitante": null,
+       "jugado": false,
+       "aplazado": false,
+       "llaveId": 37,
+       "torneoId": null,
+       "numeroEnLlave": 2,
+       "penalesLocal": null,
+       "penalesVisitante": null
+      }
+     ]
+    }
+   ]
   }
  ],
  "ganador": null

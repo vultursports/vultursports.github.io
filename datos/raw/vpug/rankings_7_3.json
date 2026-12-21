@@ -27,6 +27,17 @@
    "partidos": 17
   },
   {
+   "id": 1480,
+   "jugador": "Nicolas Agustin Greco",
+   "club": {
+    "id": 116,
+    "nombre": "Attlas eSports",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
+   },
+   "valor": 9,
+   "partidos": 13
+  },
+  {
    "id": 923,
    "jugador": "Jesus Castellanos",
    "club": {
@@ -36,17 +47,6 @@
    },
    "valor": 8,
    "partidos": 10
-  },
-  {
-   "id": 1480,
-   "jugador": "Nicolas Agustin Greco",
-   "club": {
-    "id": 116,
-    "nombre": "Attlas eSports",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
-   },
-   "valor": 8,
-   "partidos": 11
   },
   {
    "id": 992,
@@ -68,7 +68,7 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
    },
    "valor": 7,
-   "partidos": 14
+   "partidos": 16
   }
  ],
  "asistidores": [
@@ -95,6 +95,17 @@
    "partidos": 12
   },
   {
+   "id": 1841,
+   "jugador": "Hernan Dominguez ",
+   "club": {
+    "id": 124,
+    "nombre": "ALMA CRIOLLA",
+    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
+   },
+   "valor": 9,
+   "partidos": 17
+  },
+  {
    "id": 661,
    "jugador": "Agustin Jimenez",
    "club": {
@@ -103,18 +114,7 @@
     "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-661-1793146787035.webp"
    },
    "valor": 8,
-   "partidos": 15
-  },
-  {
-   "id": 1841,
-   "jugador": "Hernan Dominguez ",
-   "club": {
-    "id": 124,
-    "nombre": "ALMA CRIOLLA",
-    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
-   },
-   "valor": 8,
-   "partidos": 15
+   "partidos": 17
   },
   {
    "id": 1407,

@@ -47185,15 +47185,35 @@
    "nombre": "AllBoysCantera",
    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 0,
+  "gc": 1,
+  "estado": "finalizado",
   "url_origen": "https://vpugvirtualprouruguaygaming.com/partidos/1028",
   "temporada": {
    "clave": "vpug-7-3",
    "nombre": "Tercera División 2026 T1"
   },
-  "stats": []
+  "stats": [],
+  "equipo_stats": {
+   "nosotros": {
+    "tiros": 3,
+    "pases": 162,
+    "pases_int": 192,
+    "entradas": 6,
+    "entradas_int": 18,
+    "atajadas": 2,
+    "nota": null
+   },
+   "rival": {
+    "tiros": 3,
+    "pases": 111,
+    "pases_int": 139,
+    "entradas": 7,
+    "entradas_int": 27,
+    "atajadas": 3,
+    "nota": null
+   }
+  }
  },
  {
   "id": "vpug-1029",
@@ -47207,14 +47227,34 @@
    "nombre": "AllBoysCantera",
    "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
   },
-  "gf": null,
-  "gc": null,
-  "estado": "programado",
+  "gf": 0,
+  "gc": 1,
+  "estado": "finalizado",
   "url_origen": "https://vpugvirtualprouruguaygaming.com/partidos/1029",
   "temporada": {
    "clave": "vpug-7-3",
    "nombre": "Tercera División 2026 T1"
   },
-  "stats": []
+  "stats": [],
+  "equipo_stats": {
+   "nosotros": {
+    "tiros": 6,
+    "pases": 203,
+    "pases_int": 250,
+    "entradas": 7,
+    "entradas_int": 33,
+    "atajadas": 0,
+    "nota": null
+   },
+   "rival": {
+    "tiros": 11,
+    "pases": 151,
+    "pases_int": 190,
+    "entradas": 5,
+    "entradas_int": 32,
+    "atajadas": 2,
+    "nota": null
+   }
+  }
  }
 ]
