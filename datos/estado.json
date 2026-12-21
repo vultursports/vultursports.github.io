@@ -1,35 +1,35 @@
 {
  "ligas": {
   "vpug": {
-   "intento": "2026-12-21T02:01:21+00:00",
-   "ok": "2026-12-21T02:01:36+00:00",
+   "intento": "2026-12-21T03:01:32+00:00",
+   "ok": "2026-12-21T03:01:47+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 23,
    "tablas": 1
   },
   "vpn": {
-   "intento": "2026-12-21T02:01:36+00:00",
-   "ok": "2026-12-21T02:02:10+00:00",
+   "intento": "2026-12-21T03:01:47+00:00",
+   "ok": "2026-12-21T03:02:21+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 183,
    "tablas": 1
   },
   "lva": {
-   "intento": "2026-12-21T02:02:10+00:00",
+   "intento": "2026-12-21T03:02:21+00:00",
    "ok": "2026-12-21T01:02:10+00:00",
    "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ligavirtualargentina.com/fixture\", waiting until \"networkidle\"\n",
-   "fallos_seguidos": 1,
+   "fallos_seguidos": 2,
    "partidos": 175,
    "tablas": 0
   }
  },
- "sync": "2026-12-21T02:04:22+00:00",
+ "sync": "2026-12-21T03:04:32+00:00",
  "fuentes": {
   "ea": {
-   "intento": "2026-12-21T02:04:16+00:00",
-   "ok": "2026-12-21T02:04:22+00:00",
+   "intento": "2026-12-21T03:04:27+00:00",
+   "ok": "2026-12-21T03:04:32+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 33
