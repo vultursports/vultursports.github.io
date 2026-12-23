@@ -1947,24 +1947,6 @@
    }
   },
   {
-   "id": "bf63be34-a9ca-4146-af89-00d1f620e4d7",
-   "stage": "Cuartos de Final (Vuelta)",
-   "match_date": "2026-12-16T02:30:00+00:00",
-   "status": "approved",
-   "home_goals": 1,
-   "away_goals": 0,
-   "home_team": {
-    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
-    "name": "El Salchicha FC",
-    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
-   },
-   "away_team": {
-    "id": "ec11a322-04f7-4e49-b325-3d06e6a3f716",
-    "name": "Hiroshimaa",
-    "logo_url": "https://i.ibb.co/cK8ZhSp1/logos-1794857365238.png"
-   }
-  },
-  {
    "id": "0a62a829-4290-4857-a0bb-403b443405c8",
    "stage": "Cuartos de Final (Vuelta)",
    "match_date": "2026-12-16T02:30:00+00:00",
@@ -2001,6 +1983,24 @@
    }
   },
   {
+   "id": "bf63be34-a9ca-4146-af89-00d1f620e4d7",
+   "stage": "Cuartos de Final (Vuelta)",
+   "match_date": "2026-12-16T02:30:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 0,
+   "home_team": {
+    "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
+    "name": "El Salchicha FC",
+    "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+   },
+   "away_team": {
+    "id": "ec11a322-04f7-4e49-b325-3d06e6a3f716",
+    "name": "Hiroshimaa",
+    "logo_url": "https://i.ibb.co/cK8ZhSp1/logos-1794857365238.png"
+   }
+  },
+  {
    "id": "0b539d13-1fdf-448b-a622-47690bac8f91",
    "stage": "Cuartos de Final (Vuelta)",
    "match_date": "2026-12-16T02:30:00+00:00",
@@ -2019,24 +2019,6 @@
    }
   },
   {
-   "id": "df91772f-3005-48c4-acc4-0fe0f31b5ee1",
-   "stage": "Semifinal (Ida)",
-   "match_date": "2026-12-18T02:00:00+00:00",
-   "status": "approved",
-   "home_goals": 1,
-   "away_goals": 0,
-   "home_team": {
-    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
-    "name": "Centenario eSports",
-    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
-   },
-   "away_team": {
-    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
-    "name": "800Dolares Fc",
-    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
-   }
-  },
-  {
    "id": "b12482c9-c370-4c8e-bb83-add022a96bcb",
    "stage": "Semifinal (Ida)",
    "match_date": "2026-12-18T02:00:00+00:00",
@@ -2052,6 +2034,24 @@
     "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
     "name": "El Salchicha FC",
     "logo_url": "https://i.ibb.co/PGcFj4C9/logos-1794859314614.png"
+   }
+  },
+  {
+   "id": "df91772f-3005-48c4-acc4-0fe0f31b5ee1",
+   "stage": "Semifinal (Ida)",
+   "match_date": "2026-12-18T02:00:00+00:00",
+   "status": "approved",
+   "home_goals": 1,
+   "away_goals": 0,
+   "home_team": {
+    "id": "55c42666-1d72-42d5-b21f-2cdc425764db",
+    "name": "Centenario eSports",
+    "logo_url": "https://i.ibb.co/rKhDP4LG/logos-1795204521602.png"
+   },
+   "away_team": {
+    "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
+    "name": "800Dolares Fc",
+    "logo_url": "https://i.ibb.co/HDHFLfDs/logos-1795191826854.png"
    }
   },
   {
@@ -2094,8 +2094,8 @@
    "id": "a21c6c70-6b16-4e0a-8e37-fb285d43590f",
    "stage": "Final (Ida)",
    "match_date": "2026-12-23T02:00:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
+   "status": "approved",
+   "home_goals": 1,
    "away_goals": 0,
    "home_team": {
     "id": "97ccc669-4177-4d00-ab9b-0344c27af640",
@@ -2112,9 +2112,9 @@
    "id": "4d1ec615-09ea-4b7a-a3c0-15c32c069e58",
    "stage": "Final (Vuelta)",
    "match_date": "2026-12-23T02:30:00+00:00",
-   "status": "scheduled",
-   "home_goals": 0,
-   "away_goals": 0,
+   "status": "approved",
+   "home_goals": 2,
+   "away_goals": 2,
    "home_team": {
     "id": "54a7a0fd-9964-48df-bd6c-4689f710b380",
     "name": "El Salchicha FC",
