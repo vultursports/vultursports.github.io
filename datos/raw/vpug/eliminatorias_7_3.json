@@ -508,10 +508,14 @@
       "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
      },
      "sembradoB": 6,
-     "ganador": null,
-     "estado": "PENDIENTE",
-     "globalA": null,
-     "globalB": null,
+     "ganador": {
+      "id": 129,
+      "nombre": "AllBoysCantera",
+      "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+     },
+     "estado": "DEFINIDO",
+     "globalA": 0,
+     "globalB": 2,
      "partidos": [
       {
        "id": 1038,
@@ -528,9 +532,9 @@
         "nombre": "ALMA CRIOLLA",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/pedido-723-1793189228356.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 1,
+       "golesVisitante": 0,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 37,
        "torneoId": null,
@@ -553,9 +557,9 @@
         "nombre": "AllBoysCantera",
         "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
        },
-       "golesLocal": null,
-       "golesVisitante": null,
-       "jugado": false,
+       "golesLocal": 0,
+       "golesVisitante": 1,
+       "jugado": true,
        "aplazado": false,
        "llaveId": 37,
        "torneoId": null,
@@ -568,5 +572,9 @@
    ]
   }
  ],
- "ganador": null
+ "ganador": {
+  "id": 129,
+  "nombre": "AllBoysCantera",
+  "escudo": "https://nkqjsmxxmrodientlnlh.supabase.co/storage/v1/object/public/escudos/club-129-1793990175527.webp"
+ }
 }
