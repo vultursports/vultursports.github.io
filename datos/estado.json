@@ -1,35 +1,35 @@
 {
  "ligas": {
   "vpug": {
-   "intento": "2026-12-24T06:00:51+00:00",
-   "ok": "2026-12-24T06:01:35+00:00",
+   "intento": "2026-12-24T07:00:44+00:00",
+   "ok": "2026-12-24T07:01:28+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 23,
    "tablas": 1
   },
   "vpn": {
-   "intento": "2026-12-24T06:01:35+00:00",
-   "ok": "2026-12-24T05:02:01+00:00",
-   "error": "https://virtualpronetwork.com/uy/teams/vultur-sports -> HTTP 404",
-   "fallos_seguidos": 1,
+   "intento": "2026-12-24T07:01:28+00:00",
+   "ok": "2026-12-24T07:02:00+00:00",
+   "error": null,
+   "fallos_seguidos": 0,
    "partidos": 183,
    "tablas": 1
   },
   "lva": {
-   "intento": "2026-12-24T06:01:40+00:00",
-   "ok": "2026-12-24T06:01:47+00:00",
+   "intento": "2026-12-24T07:02:00+00:00",
+   "ok": "2026-12-24T07:02:07+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 175,
    "tablas": 0
   }
  },
- "sync": "2026-12-24T06:01:54+00:00",
+ "sync": "2026-12-24T07:02:12+00:00",
  "fuentes": {
   "ea": {
-   "intento": "2026-12-24T06:01:47+00:00",
-   "ok": "2026-12-24T06:01:53+00:00",
+   "intento": "2026-12-24T07:02:07+00:00",
+   "ok": "2026-12-24T07:02:12+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 35
