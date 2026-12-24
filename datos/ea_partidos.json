@@ -13005,5 +13005,300 @@
     "nota": 6.63
    }
   }
+ },
+ "275480958520085": {
+  "id": "275480958520085",
+  "fecha_utc": "2026-12-24T01:40:10Z",
+  "gf": 3,
+  "gc": 0,
+  "goles_jugadores": [
+   0,
+   1
+  ],
+  "goles_recibidos": [
+   0,
+   1
+  ],
+  "minutos": 46,
+  "abandono": false,
+  "rival": {
+   "nombre": "Lizzard CF",
+   "ea_id": "483772"
+  },
+  "jugadores": [
+   {
+    "alias": "barryncarp",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 10,
+    "pases_int": 10,
+    "entradas": 1,
+    "entradas_int": 1,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 7.3,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "VSP-Ch4cKaL",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 8,
+    "pases_int": 9,
+    "entradas": 0,
+    "entradas_int": 1,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.5,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Santu_Joker",
+    "pos": "forward",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 8,
+    "pases_int": 11,
+    "entradas": 1,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.2,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "SoldierJah22",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 5,
+    "pases_int": 6,
+    "entradas": 2,
+    "entradas_int": 4,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.7,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "PipaMaidana",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 11,
+    "pases_int": 14,
+    "entradas": 0,
+    "entradas_int": 0,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.8,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Bsperanza93",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 6,
+    "pases_int": 8,
+    "entradas": 0,
+    "entradas_int": 1,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 4.3,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "xRagnar-_zZ",
+    "pos": "forward",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 1,
+    "pases": 9,
+    "pases_int": 10,
+    "entradas": 0,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 5.8,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "MARCHMELLOYT",
+    "pos": "goalkeeper",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 2,
+    "pases_int": 2,
+    "entradas": 0,
+    "entradas_int": 0,
+    "atajadas": 1,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.6,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "Sonlucki",
+    "pos": "midfielder",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 9,
+    "pases_int": 9,
+    "entradas": 0,
+    "entradas_int": 0,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.9,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "tiro_loko12",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 6,
+    "pases_int": 6,
+    "entradas": 0,
+    "entradas_int": 0,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 6.4,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "alias": "LUCASFC2719",
+    "pos": "defender",
+    "goles": 0,
+    "asistencias": 0,
+    "tiros": 0,
+    "pases": 4,
+    "pases_int": 7,
+    "entradas": 0,
+    "entradas_int": 0,
+    "atajadas": 0,
+    "rojas": 0,
+    "mom": false,
+    "nota": 5.3,
+    "segundos": 2768,
+    "atajadas_tipo": {},
+    "eventos": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "equipo": {
+   "nosotros": {
+    "tiros": 1,
+    "pases": 78,
+    "pases_int": 92,
+    "entradas": 4,
+    "entradas_int": 11,
+    "atajadas": 1,
+    "nota": 6.25
+   },
+   "rival": {
+    "tiros": 1,
+    "pases": 15,
+    "pases_int": 17,
+    "entradas": 2,
+    "entradas_int": 2,
+    "atajadas": 0,
+    "nota": 6.96
+   }
+  }
  }
 }
