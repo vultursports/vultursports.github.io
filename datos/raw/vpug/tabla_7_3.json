@@ -5,7 +5,7 @@
   "numero": 1,
   "nombre": "2026 · Temporada 1",
   "estado": "EN_CURSO",
-  "mercadoAbierto": false
+  "mercadoAbierto": true
  },
  "division": {
   "id": 3,
