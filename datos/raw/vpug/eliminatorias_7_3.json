@@ -48,6 +48,7 @@
      "estado": "DEFINIDO",
      "globalA": 7,
      "globalB": 3,
+     "mejorDeTres": false,
      "partidos": [
       {
        "id": 990,
@@ -126,6 +127,7 @@
      "estado": "DEFINIDO",
      "globalA": 6,
      "globalB": 1,
+     "mejorDeTres": false,
      "partidos": [
       {
        "id": 992,
@@ -204,6 +206,7 @@
      "estado": "DEFINIDO",
      "globalA": 1,
      "globalB": 5,
+     "mejorDeTres": false,
      "partidos": [
       {
        "id": 994,
@@ -282,6 +285,7 @@
      "estado": "DEFINIDO",
      "globalA": 3,
      "globalB": 1,
+     "mejorDeTres": false,
      "partidos": [
       {
        "id": 996,
@@ -366,6 +370,7 @@
      "estado": "DEFINIDO",
      "globalA": 1,
      "globalB": 4,
+     "mejorDeTres": false,
      "partidos": [
       {
        "id": 1026,
@@ -444,6 +449,7 @@
      "estado": "DEFINIDO",
      "globalA": 2,
      "globalB": 0,
+     "mejorDeTres": false,
      "partidos": [
       {
        "id": 1028,
@@ -528,6 +534,7 @@
      "estado": "DEFINIDO",
      "globalA": 0,
      "globalB": 2,
+     "mejorDeTres": false,
      "partidos": [
       {
        "id": 1038,

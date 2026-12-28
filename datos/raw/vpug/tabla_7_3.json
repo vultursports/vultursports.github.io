@@ -43,6 +43,7 @@
    "dg": 21,
    "descuento": 0,
    "pts": 50,
+   "anuladoPorWo": false,
    "zona": "ASCENSO"
   },
   {
@@ -61,6 +62,7 @@
    "dg": 24,
    "descuento": 0,
    "pts": 46,
+   "anuladoPorWo": false,
    "zona": "ASCENSO"
   },
   {
@@ -79,6 +81,7 @@
    "dg": 22,
    "descuento": 0,
    "pts": 46,
+   "anuladoPorWo": false,
    "zona": "REDUCIDO"
   },
   {
@@ -97,6 +100,7 @@
    "dg": 19,
    "descuento": 0,
    "pts": 38,
+   "anuladoPorWo": false,
    "zona": "REDUCIDO"
   },
   {
@@ -115,6 +119,7 @@
    "dg": 4,
    "descuento": 0,
    "pts": 37,
+   "anuladoPorWo": false,
    "zona": "REDUCIDO"
   },
   {
@@ -133,6 +138,7 @@
    "dg": 10,
    "descuento": 0,
    "pts": 36,
+   "anuladoPorWo": false,
    "zona": "REDUCIDO"
   },
   {
@@ -151,6 +157,7 @@
    "dg": 9,
    "descuento": 0,
    "pts": 36,
+   "anuladoPorWo": false,
    "zona": "REDUCIDO"
   },
   {
@@ -169,6 +176,7 @@
    "dg": 9,
    "descuento": 0,
    "pts": 35,
+   "anuladoPorWo": false,
    "zona": "REDUCIDO"
   },
   {
@@ -187,6 +195,7 @@
    "dg": 8,
    "descuento": 0,
    "pts": 35,
+   "anuladoPorWo": false,
    "zona": "REDUCIDO"
   },
   {
@@ -205,6 +214,7 @@
    "dg": -6,
    "descuento": 0,
    "pts": 29,
+   "anuladoPorWo": false,
    "zona": "REDUCIDO"
   },
   {
@@ -223,6 +233,7 @@
    "dg": -10,
    "descuento": 0,
    "pts": 29,
+   "anuladoPorWo": false,
    "zona": null
   },
   {
@@ -241,6 +252,7 @@
    "dg": -2,
    "descuento": 0,
    "pts": 28,
+   "anuladoPorWo": false,
    "zona": null
   },
   {
@@ -259,6 +271,7 @@
    "dg": -8,
    "descuento": 0,
    "pts": 23,
+   "anuladoPorWo": false,
    "zona": null
   },
   {
@@ -277,6 +290,7 @@
    "dg": -14,
    "descuento": 0,
    "pts": 22,
+   "anuladoPorWo": false,
    "zona": null
   },
   {
@@ -295,6 +309,7 @@
    "dg": -8,
    "descuento": 0,
    "pts": 15,
+   "anuladoPorWo": false,
    "zona": null
   },
   {
@@ -313,6 +328,7 @@
    "dg": -10,
    "descuento": 0,
    "pts": 15,
+   "anuladoPorWo": false,
    "zona": null
   },
   {
@@ -331,6 +347,7 @@
    "dg": -7,
    "descuento": 0,
    "pts": 10,
+   "anuladoPorWo": false,
    "zona": null
   },
   {
@@ -349,6 +366,7 @@
    "dg": -17,
    "descuento": 0,
    "pts": 3,
+   "anuladoPorWo": false,
    "zona": "DESCENSO"
   },
   {
@@ -367,6 +385,7 @@
    "dg": -22,
    "descuento": 0,
    "pts": 3,
+   "anuladoPorWo": false,
    "zona": "DESCENSO"
   },
   {
@@ -385,6 +404,7 @@
    "dg": -22,
    "descuento": 0,
    "pts": 3,
+   "anuladoPorWo": false,
    "zona": "DESCENSO"
   }
  ],
