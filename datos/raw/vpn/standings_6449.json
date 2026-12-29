@@ -4741,7 +4741,10 @@
   "my_vpn.board_want_to_join_hint": "Solicitudes por responder",
   "my_vpn.board_ea_club": "Club de EA",
   "my_vpn.board_ea_linked": "Vinculado",
-  "my_vpn.board_ea_not_linked": "Sin vincular"
+  "my_vpn.board_ea_not_linked": "Sin vincular",
+  "virtual_team_no_invites": "Este equipo se arma con el draft de su liga, así que no puede invitar jugadores.",
+  "invitations.virtual_team_no_invites": "Este equipo se arma con el draft de su liga, así que no puedes unirte por invitación. Puedes rechazarla.",
+  "invite_only_draft_squads": "Solo eres capitán de equipos de draft. Se arman con el draft de su liga, así que no pueden invitar jugadores."
  },
  "league": {
   "url": "liga-argentina-4ta-division",
@@ -92498,7 +92501,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1798574477037,
+ "now": 1798578070219,
  "language": "es",
  "groups": [
   {
