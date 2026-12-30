@@ -1,8 +1,30 @@
 {
  "total": 0,
- "highlights": [],
+ "highlights": [
+  {
+   "label": "Premios individuales",
+   "value": "1"
+  }
+ ],
  "eraLabel": null,
  "competitions": [],
  "titles": [],
- "legends": []
+ "legends": [
+  {
+   "player": {
+    "id": 277620,
+    "username": "MichaelGB1981",
+    "href": "/uy/users/michaelgb1981",
+    "avatarUrl": "https://media.virtualpronetwork.com/avatars/avatar.png",
+    "premium": false,
+    "country": {
+     "name": "Uruguay",
+     "flagUrl": "https://media.virtualpronetwork.com/flags/uy.png"
+    }
+   },
+   "titles": 0,
+   "awards": 1,
+   "summary": "0 títulos, 1 premios individuales"
+  }
+ ]
 }
