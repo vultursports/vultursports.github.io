@@ -1,35 +1,35 @@
 {
  "ligas": {
   "vpug": {
-   "intento": "2026-12-31T22:00:44+00:00",
-   "ok": "2026-12-31T22:01:01+00:00",
+   "intento": "2026-12-31T23:00:45+00:00",
+   "ok": "2026-12-31T23:01:29+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 23,
    "tablas": 1
   },
   "vpn": {
-   "intento": "2026-12-31T22:01:01+00:00",
+   "intento": "2026-12-31T23:01:29+00:00",
    "ok": "2026-12-31T22:01:33+00:00",
-   "error": null,
-   "fallos_seguidos": 0,
+   "error": "https://virtualpronetwork.com/_next/data/LVim96qo-CqvMT3IavmFE/uy/teams/vultur-sports/matches.json?communitySlug=uy&id=vultur-sports&tab=matches&view=results&comp=6236&page=1 -> HTTP 404",
+   "fallos_seguidos": 1,
    "partidos": 183,
    "tablas": 1
   },
   "lva": {
-   "intento": "2026-12-31T22:01:33+00:00",
-   "ok": "2026-12-31T22:01:42+00:00",
+   "intento": "2026-12-31T23:01:42+00:00",
+   "ok": "2026-12-31T23:01:51+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 175,
    "tablas": 0
   }
  },
- "sync": "2026-12-31T22:01:49+00:00",
+ "sync": "2026-12-31T23:01:57+00:00",
  "fuentes": {
   "ea": {
-   "intento": "2026-12-31T22:01:42+00:00",
-   "ok": "2026-12-31T22:01:49+00:00",
+   "intento": "2026-12-31T23:01:51+00:00",
+   "ok": "2026-12-31T23:01:57+00:00",
    "error": null,
    "fallos_seguidos": 0,
    "partidos": 35
