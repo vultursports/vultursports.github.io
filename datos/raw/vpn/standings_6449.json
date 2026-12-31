@@ -4818,7 +4818,24 @@
   "my_vpn.user_exceded_teams_community": "Ese jugador ya está en un equipo de esta comunidad, y no permite más de uno.",
   "my_vpn.league_registration_closed": "El plazo de inscripción de la competición está cerrado.",
   "my_vpn.roster_limit": "Esta plantilla ya está completa.",
-  "my_vpn.player_already_in_league": "Ese jugador ya juega en esta competición."
+  "my_vpn.player_already_in_league": "Ese jugador ya juega en esta competición.",
+  "discord.verified": "Verificado",
+  "discord.not_linked": "Sin vincular",
+  "discord.link": "Vincular Discord",
+  "discord.go_link": "Vincular mi Discord",
+  "discord.change": "Usar otra cuenta",
+  "discord.unlink": "Desvincular",
+  "discord.unlink_confirm": "¿Desvincular tu cuenta de Discord?",
+  "discord.card_hint": "Algunas competiciones solo aceptan capitanes con el Discord vinculado. Tu nombre de Discord se muestra en tu perfil público.",
+  "discord.link_hint": "Iniciarás sesión en Discord. Solo leemos tu ID y tu nombre de usuario.",
+  "discord.held": "No puedes desvincularlo mientras participes en {competitions}, que exige Discord. Sí puedes cambiar a otra cuenta.",
+  "discord.load_failed": "No se pudo cargar el estado de tu Discord. Recarga la página.",
+  "discord.cancelled": "Tu Discord no se ha vinculado. Puedes volver a intentarlo cuando quieras.",
+  "discord.linking": "Vinculando tu cuenta de Discord…",
+  "discord.back_to_settings": "Volver a ajustes",
+  "discord.failed": "Algo falló con Discord. Inténtalo de nuevo.",
+  "discord.members_title": "Verificación de Discord",
+  "discord.role_registrant": "Inscribe al club"
  },
  "league": {
   "url": "liga-argentina-4ta-division",
@@ -92575,7 +92592,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1798675289363,
+ "now": 1798678894754,
  "language": "es",
  "groups": [
   {
