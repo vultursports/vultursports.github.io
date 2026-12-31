@@ -2600,6 +2600,7 @@
   "settings.avatar_check_status_skip": "Sin comprobar",
   "close": "Cerrar",
   "try_again": "Intentar de nuevo",
+  "player_has_active_bid": "Este jugador ya recibió pujas y no se puede eliminar.",
   "position_locked_active_draft": "No puedes cambiar tu posición mientras formes parte de una sesión de draft activa.",
   "drop_request_player_not_in_team": "Ese jugador no está en la plantilla del equipo para esta temporada.",
   "league_has_an_active_session": "Hay una sesión de draft en curso en esta competición, así que ahora no se pueden modificar las inscripciones.",
@@ -4847,7 +4848,12 @@
   "team_discord_required": "Esta competición exige tener el Discord vinculado. Faltan: {users}.",
   "user_register_discord_required": "Esta competición exige que los capitanes tengan su Discord vinculado. Vincula el tuyo antes de postularte.",
   "my_vpn.captain_discord_required": "{user} tiene que vincular antes su Discord, en Ajustes → Perfil: una competición de esta plantilla lo exige a los capitanes.",
-  "my_vpn.rejoin_discord_required": "Volverías como capitán, y una competición en la que está este equipo exige que los capitanes tengan Discord vinculado."
+  "my_vpn.rejoin_discord_required": "Volverías como capitán, y una competición en la que está este equipo exige que los capitanes tengan Discord vinculado.",
+  "competitions.free_agent_you_are_in": "Estás registrado como agente libre",
+  "competitions.free_agent_withdraw": "Retirarme",
+  "competitions.free_agent_withdraw_title": "¿Retirarte como agente libre?",
+  "competitions.free_agent_withdraw_confirm": "Los clubes no podrán elegirte en {competition}. Puedes volver a registrarte mientras la inscripción esté abierta.",
+  "competitions.free_agent_withdraw_failed": "No se pudo retirar tu registro. Inténtalo de nuevo."
  },
  "league": {
   "url": "liga-argentina-4ta-division",
@@ -92604,7 +92610,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1798693298313,
+ "now": 1798696876191,
  "language": "es",
  "groups": [
   {
