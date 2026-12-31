@@ -4835,7 +4835,19 @@
   "discord.back_to_settings": "Volver a ajustes",
   "discord.failed": "Algo falló con Discord. Inténtalo de nuevo.",
   "discord.members_title": "Verificación de Discord",
-  "discord.role_registrant": "Inscribe al club"
+  "discord.role_registrant": "Inscribe al club",
+  "discord.team_missing": "Esta competición exige que todos los capitanes de la plantilla base del club, y quien lo inscribe, tengan su Discord vinculado. Faltan: {users}.",
+  "discord_link_unavailable": "Ahora mismo no se puede vincular Discord. Inténtalo más tarde.",
+  "discord_link_expired": "Este intento de vinculación caducó o ya se usó. Empieza de nuevo.",
+  "discord_link_failed": "Discord no confirmó tu cuenta. Inténtalo de nuevo.",
+  "discord_account_taken": "Esa cuenta de Discord ya está vinculada a otra cuenta de VPN. Desvincúlala allí primero o usa otra.",
+  "discord_unlink_in_competition": "No puedes desvincular Discord mientras participes en {competitions}, que lo exige.",
+  "discord_not_linked": "Esta cuenta no tiene ningún Discord vinculado.",
+  "discord_name_linked": "El nombre de Discord de una cuenta vinculada no se puede editar a mano.",
+  "team_discord_required": "Esta competición exige tener el Discord vinculado. Faltan: {users}.",
+  "user_register_discord_required": "Esta competición exige que los capitanes tengan su Discord vinculado. Vincula el tuyo antes de postularte.",
+  "my_vpn.captain_discord_required": "{user} tiene que vincular antes su Discord, en Ajustes → Perfil: una competición de esta plantilla lo exige a los capitanes.",
+  "my_vpn.rejoin_discord_required": "Volverías como capitán, y una competición en la que está este equipo exige que los capitanes tengan Discord vinculado."
  },
  "league": {
   "url": "liga-argentina-4ta-division",
@@ -92592,7 +92604,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1798678894754,
+ "now": 1798682474818,
  "language": "es",
  "groups": [
   {
