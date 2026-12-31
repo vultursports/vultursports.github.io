@@ -4853,7 +4853,23 @@
   "competitions.free_agent_withdraw": "Retirarme",
   "competitions.free_agent_withdraw_title": "¿Retirarte como agente libre?",
   "competitions.free_agent_withdraw_confirm": "Los clubes no podrán elegirte en {competition}. Puedes volver a registrarte mientras la inscripción esté abierta.",
-  "competitions.free_agent_withdraw_failed": "No se pudo retirar tu registro. Inténtalo de nuevo."
+  "competitions.free_agent_withdraw_failed": "No se pudo retirar tu registro. Inténtalo de nuevo.",
+  "competitions.coins_price": "{coins} VPN Coins",
+  "competitions.free_agent_fee_note": "No reembolsable. Los capitanes se registran como agentes libres antes de postularse.",
+  "competitions.free_agent_cost": "Costo",
+  "competitions.free_agent_your_coins": "Tus VPN Coins",
+  "competitions.free_agent_coins_missing": "Te faltan {coins} VPN Coins.",
+  "competitions.free_agent_get_coins": "Comprar coins",
+  "competitions.free_agent_coins_left": "Te quedarán {coins} VPN Coins.",
+  "competitions.free_agent_no_refund": "No reembolsable: si te retiras, no se devuelven los coins.",
+  "competitions.free_agent_pay": "Registrarme por {coins} coins",
+  "competitions.free_agent_withdraw_no_refund": "Los VPN Coins pagados al registrarte no se devuelven, y volver a registrarte cuesta otros {coins}.",
+  "competitions.captain_free_agent_first": "Para postularte como capitán, regístrate primero como agente libre. Cuesta {coins} VPN Coins.",
+  "competitions.captain_sign_up_first": "Registrarme como agente libre",
+  "registration_coins_fee_changed": "El precio ha cambiado. Revísalo y confirma de nuevo.",
+  "captain_free_agent_required": "Regístrate como agente libre antes de postularte como capitán.",
+  "insufficient_balance": "No tienes suficientes VPN Coins.",
+  "wallet.type.spend_competition_fee": "Inscripción a competición"
  },
  "league": {
   "url": "liga-argentina-4ta-division",
@@ -92610,7 +92626,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1798736489605,
+ "now": 1798740039422,
  "language": "es",
  "groups": [
   {
