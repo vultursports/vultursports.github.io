@@ -5138,6 +5138,7 @@
    "bid_extend_threshold_minutes": 5,
    "bid_extend_minutes": 10,
    "extra_budget_pct": 0,
+   "registration_coins_fee": 0,
    "timezone": "America/Buenos_Aires",
    "created": "2026-10-20T22:29:24.000Z",
    "modified": "2026-11-11T05:32:12.000Z",
@@ -5147,8 +5148,14 @@
    "primary_color": null,
    "secondary_color": null,
    "font_color": null,
-   "cover_photo": null
+   "cover_photo": null,
+   "StoreProduct": {
+    "price": 650,
+    "currency": "USD"
+   },
+   "schedule": []
   },
+  "schedule": [],
   "standingsZones": [
    {
     "id": 82,
@@ -92714,7 +92721,7 @@
  ],
  "playoffs": null,
  "calendar": null,
- "now": 1798826469837,
+ "now": 1798830093130,
  "language": "es",
  "groups": [
   {
